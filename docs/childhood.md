@@ -194,7 +194,7 @@ were always rooms available for us.
 
 As a sixth-grader, I really felt special, and I didn't really ask who
 our benefactor was and why he was helping us every summer. Only now,
-after asking my sister I found out the full story and it's better than
+after asking my sister, I found out the full story and it's better than
 I remembered. I had always assumed prof. Puiu was a former doctoral
 student of my dad. It turns out that his PhD dissertation was in
 Romanian literature, while my dad only advised theses in Slavic
@@ -202,8 +202,7 @@ languages. No, his thesis was on Miron Costin, and after he graduated
 he was so confident in the value of his contribution that he went
 straight to the Romanian Academy Publishing House with his
 manuscript, uninvited. It so happened that my mom took his manuscript
-and called him back after two weeks to let him know that she will
-personally fight for its publication. This amazed Mr. Puiu to no end,
+and called him back after two weeks to let him know that she would personally fight for its publication. This amazed Mr. Puiu to no end,
 used as he was to only obtain anything by connections. After the book
 came out he offered to use his connections in the Tourism office to
 add us to that VIP list every summer. 
