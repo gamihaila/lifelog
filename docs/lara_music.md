@@ -38,12 +38,12 @@ She helped me master English like no teacher could ever hope to. She
 called me her "little Romanian boy", and taught me to call her "my
 girlie-worlie". She taught me to take it slow and allow unlimited time
 to just enjoy being in the moment, whether lingering in bed while
-listeing to classical music, taking a long bath, or going for a long
+listening to classical music, taking a long bath, or going for a long
 bike ride by the shore of Lake Ontario. "You don't have to always be
 rushing to get somewhere at a fixed time, just delight in the simple
 pleasure of continuing your current activity, whatever that is, for as
 long as you still enjoy it." This simple advice stayed with me after
-all these years, and I heed it everytime I go to the
+all these years, and I heed it every time I go to the
 gym. Surprisingly, this has never caused me to be late for anything: I
 simply allow myself plenty of time to never feel rushed. I find that
 it is never a waste of time, on the contrary, it feels like I'm
@@ -52,6 +52,6 @@ showers at the gym and I find that I've had my best ideas there,
 rather than in my office at work, for example. It is an underrated
 luxury to be able to stay somewhere as long as you want.
 
-Thinking back at our time together, I realize now that she was
+Thinking back on our time together, I realize now that she was
 essentially teaching me how to be free and how to love every minute of
 it. I'm still not done learning.

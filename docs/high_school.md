@@ -44,21 +44,19 @@ frying electronic components.
 
 It wasn't easy to pick between Mathematics and Physics, though. I had
 a very good private tutor for Physics, a full professor at the
-Polythechnics Institute, who was coming to our apartment twice a week
+Polytechnics Institute, who was coming to our apartment twice a week
 for a two-hour session each time. We would both sit down at the table
 in my bedroom and go over various topics from the high school
 curriculum, each time getting considerably beyond the textbook. He had
 a talent to appeal to my intuition analyzing everyday situations. He
 would dictate to me problems he invented on the spot, and I remember
-eagerly extracting the essential components of each problem. His
-favorite were scaffolding structures for which I had to calculate how
+eagerly extracting the essential components of each problem. His favorites were scaffolding structures for which I had to calculate how
 gravity was decomposed over the various beams. As we were
 simultaneously covering vector spaces in Math, I found these problems
-particularly enagaging. When we got to Electricity and modeling
+particularly engaging. When we got to Electricity and modeling
 cathode tubes, he asked me to draw the curve that would be described
 by the electron beam with a sine signal of period T on the x axis and
-another sine signal with period T/2 on the y axis. A beautiful eight
-shape emerged. He then told me that this was one of the many Lisajoux
+another sine signal with period T/2 on the y axis. A beautiful figure-eight shape emerged. He then told me that this was one of the many Lissajous
 figures. Later on, in the lab I was able to actually generate those on
 the school oscilloscope and show them to my classmates. Enormously
 satisfying to see these figures in real life.
