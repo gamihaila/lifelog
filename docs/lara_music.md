@@ -43,8 +43,8 @@ bike ride by the shore of Lake Ontario. "You don't have to always be
 rushing to get somewhere at a fixed time, just delight in the simple
 pleasure of continuing your current activity, whatever that is, for as
 long as you still enjoy it." This simple advice stayed with me after
-all these years, and I heed it every time I go to the
-gym. Surprisingly, this has never caused me to be late for anything: I
+all these years, and I heed it every time I go to the gym.
+Surprisingly, this has never caused me to be late for anything: I
 simply allow myself plenty of time to never feel rushed. I find that
 it is never a waste of time, on the contrary, it feels like I'm
 actually spending negative time, if that makes sense. I take long
