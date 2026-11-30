@@ -185,32 +185,48 @@ the Tourism Office, and asked to speak with the Chief of Protocol.
 What's that, you ask? It's the person in charge of coordinating hotel
 assignments for VIPs (usually party officials and other very important
 people). In the case of my dad, his name was placed on that list by a
-former doctoral student of his who was now a professor at the
-University of Constanța. He was our connection since his appointment,
-which removed the anxiety of hunting for hotel availability months in
-advance that regular citizens had to resign themselves to. Every year
-we just showed up unannounced, and, no matter how fully booked the
-hotels were, there were always rooms available for us. As a
-sixth-grader, I really felt special.
+certain Mr. Enache Puiu, a professor at the University of
+Constanța. He was our connection since his appointment, which removed
+the anxiety of hunting for hotel availability months in advance that
+regular citizens had to resign themselves to. Every year we just had
+to call him, and, no matter how fully booked the hotels were, there
+were always rooms available for us.
+
+As a sixth-grader, I really felt special, and I didn't really ask who
+our benefactor was and why he was helping us every summer. Only now,
+after asking my sister I found out the full story and it's better than
+I remembered. I had always assumed prof. Puiu was a former doctoral
+student of my dad. It turns out that his PhD dissertation was in
+Romanian literature, while my dad only advised theses in Slavic
+languages. No, his thesis was on Miron Costin, and after he graduated
+he was so confident in the value of his contribution that he went
+straight to the Romanian Academy Publishing House with his
+manuscript, uninvited. It so happened that my mom took his manuscript
+and called him back after two weeks to let him know that she will
+personally fight for its publication. This amazed Mr. Puiu to no end,
+used as he was to only obtain anything by connections. After the book
+came out he offered to use his connections in the Tourism office to
+add us to that VIP list every summer. 
 
 So, after spending a few minutes in the Tourism Office, my dad emerged
-victorious with a reservation at Hotel Riviera, the best hotel in Mamaia,
-usually reserved for foreign tourists. We were overjoyed! We walked to
-the hotel and checked into a large room on the tenth floor overlooking the beach, and then my sister and I went downstairs to hang out for a bit in
-the luxurious hotel lobby. At the reception they had shelves on top of
-shelves chock-full of Toblerone chocolate prisms, Tic Tacs of every
-imaginable flavor and color, and other Western candies, the likes of
-which we only saw in American movies and never in regular stores. I
-was entranced, like Charlie from the Willy Wonka movie. When I asked
-my sister to buy me some, though, I was suddenly brought back to
-reality: these items could only be purchased with hard currency,
-dollars, deutschmarks, or the like, not for our Romanian lei! Imagine,
-to have them right there, but to not be able to buy them. It was a
-slap in the face, a grim reminder that we were second-rate citizens in
-our own country. I was aware of this system of shops, named Comturist,
-from Bucharest, but at least there the access was restricted at the
-door, here the merchandise was on full display in the open, right
-under my nose.
+victorious with a reservation at Hotel Riviera, the best hotel in
+Mamaia, usually reserved for foreign tourists. We were overjoyed! We
+walked to the hotel and checked into a large room on the tenth floor
+overlooking the beach, and then my sister and I went downstairs to
+hang out for a bit in the luxurious hotel lobby. At the reception they
+had shelves on top of shelves chock-full of Toblerone chocolate
+prisms, Tic Tacs of every imaginable flavor and color, and other
+Western candies, the likes of which we only saw in American movies and
+never in regular stores. I was entranced, like Charlie from the Willy
+Wonka movie. When I asked my sister to buy me some, though, I was
+suddenly brought back to reality: these items could only be purchased
+with hard currency, dollars, deutschmarks, or the like, not for our
+Romanian lei! Imagine, to have them right there, but to not be able to
+buy them. It was a slap in the face, a grim reminder that we were
+second-rate citizens in our own country. I was aware of this system of
+shops, named Comturist, from Bucharest, but at least there the access
+was restricted at the door, here the merchandise was on full display
+in the open, right under my nose.
 
 In the hotel's dining hall, we had an assigned time slot when we could
 have our meals, and an assigned table. We sat down for breakfast the
