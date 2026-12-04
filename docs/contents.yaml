@@ -107,6 +107,9 @@ chapters:
   - file: apple.md
     title: Apple Cupertino
 
+  - file: jury_duty.md
+    title: Jury Duty
+
 back_matter:
   - file: about.md
     title: About the Author
