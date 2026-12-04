@@ -10,10 +10,11 @@ So I immediately registered on the online portal of the Superior Court
 of Santa Clara County and filled out the required information. Most
 people look for a way to get out of jury duty; I was actually looking
 forward to it. I was always fascinated by courtroom drama, starting
-with Twelve Angry Men, and, more recently with such hits as My Cousin Vinny. Also, my years serving on the invention disclosure
-committee at IBM and preparing patent applications with dual-degreed
-IP attorneys gave me an additional appreciation for the parallels
-between law and mathematics, especially logic and probability theory.
+with Twelve Angry Men, and, more recently with such hits as My Cousin
+Vinny. Also, my years serving on the invention disclosure committee at
+IBM and preparing patent applications with dual-degreed IP attorneys
+gave me an additional appreciation for the parallels between law and
+mathematics, especially logic and probability theory.
 
 On the appointed day the portal said I should be on standby and check
 at noon to see if I'm needed in court. I went to work as usual. Just
@@ -37,19 +38,21 @@ selection: I wasn't called in the first few batches, but I was able to
 watch the qualification questions and see the kinds of answers the
 candidate jurors were giving. I couldn't help but notice how some of
 them were giving answers that would increase their chances of being
-sent home. Others had legitimate excuses. Every time a few of them were
-eliminated, I was hoping to be selected. By the third day, I had
+sent home. Others had legitimate excuses. Every time a few of them
+were eliminated, I was hoping to be selected. By the third day, I had
 almost lost hope. Just at the end, though, someone said they were not
 willing to give a guilty verdict to a hypothetical mother who stole
 formula to feed her baby because she didn't have enough money to pay
 for it. This disqualified her, and I was called to replace her. I was
 overjoyed, and gave all the expected answers when my turn came. By
-then I had already checked Apple's policy for civic service and found out that I would continue to be paid as a full-time employee for the
+then I had already checked Apple's policy for civic service and found
+out that I would continue to be paid as a full-time employee for the
 entire duration of the proceedings. Not all companies are this
 generous, I would find out later when chatting with my fellow jurors.
 
 Without going into any of the specifics of the case, I can say that I
-thoroughly enjoyed both the prosecution and the defense attorneys' speeches, the objections, whether sustained or overruled by the judge,
+thoroughly enjoyed both the prosecution and the defense attorneys'
+speeches, the objections, whether sustained or overruled by the judge,
 the long sequence of witnesses and their testimonies, and our own
 deliberations, at the end. It was just like watching a carefully
 choreographed and rehearsed play, but better, because it had real
