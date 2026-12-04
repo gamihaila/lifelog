@@ -7,17 +7,16 @@ routine". Don't get me wrong, I love my job, but that's not to say I
 wouldn't appreciate a change of scenery once in a while.
 
 So I immediately registered on the online portal of the Superior Court
-of Santa Clara County and filled up the required information. Most
-people look for a way to get out of jury duty, I was actually looking
+of Santa Clara County and filled out the required information. Most
+people look for a way to get out of jury duty; I was actually looking
 forward to it. I was always fascinated by courtroom drama, starting
-with Twelve Angry Men, and, more recently with such hits like My
-Cousin Vinny. Also, my years serving on the invention disclosure
+with Twelve Angry Men, and, more recently with such hits as My Cousin Vinny. Also, my years serving on the invention disclosure
 committee at IBM and preparing patent applications with dual-degreed
 IP attorneys gave me an additional appreciation for the parallels
 between law and mathematics, especially logic and probability theory.
 
-On the appointed day the portal said I should be on stand-by and check
-at noon to see if I'm needed in court I went to work as usual. Just
+On the appointed day the portal said I should be on standby and check
+at noon to see if I'm needed in court. I went to work as usual. Just
 before lunch I checked the portal, and, sure enough, I was expected in
 court at 2 pm sharp. I notified my manager, called Grațiela, and came
 home for lunch and to pick up my jury duty card. I was excited, like
@@ -28,7 +27,7 @@ to anyone about the specifics of the case, no matter how curious they
 were.
 
 But let me start with the beginning. In that first afternoon, after
-waiting for about an hour in the jurors assembly room, we were finaly
+waiting for about an hour in the jurors assembly room, we were finally
 called into the courtroom. The moment I stepped in, I was entranced:
 it was a beautiful room, with comfortable armchairs, and a massive
 wood desk for the judge and a large juror box with even more
@@ -38,21 +37,19 @@ selection: I wasn't called in the first few batches, but I was able to
 watch the qualification questions and see the kinds of answers the
 candidate jurors were giving. I couldn't help but notice how some of
 them were giving answers that would increase their chances of being
-sent home. Others had legitimate excuses. Everytime a few of them were
+sent home. Others had legitimate excuses. Every time a few of them were
 eliminated, I was hoping to be selected. By the third day, I had
 almost lost hope. Just at the end, though, someone said they were not
-willing to give a guilty sentence to a hypothetical mother who stole
+willing to give a guilty verdict to a hypothetical mother who stole
 formula to feed her baby because she didn't have enough money to pay
 for it. This disqualified her, and I was called to replace her. I was
 overjoyed, and gave all the expected answers when my turn came. By
-then I had already checked Apple's policy for civic service and found
-out that I will continue to be paid as a full-time employee for the
+then I had already checked Apple's policy for civic service and found out that I would continue to be paid as a full-time employee for the
 entire duration of the proceedings. Not all companies are this
 generous, I would find out later when chatting with my fellow jurors.
 
 Without going into any of the specifics of the case, I can say that I
-thourougly enjoyed both the prosecution and the defense attorney
-speeches, the objections, whether sustained or overulled by the judge,
+thoroughly enjoyed both the prosecution and the defense attorneys' speeches, the objections, whether sustained or overruled by the judge,
 the long sequence of witnesses and their testimonies, and our own
 deliberations, at the end. It was just like watching a carefully
 choreographed and rehearsed play, but better, because it had real
