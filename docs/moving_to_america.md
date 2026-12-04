@@ -280,7 +280,7 @@ After a couple of days though we were finally allowed to take Maria
 home! We were overjoyed, but also terrified, there she was, a tiny
 human, entirely dependent on us.
 
-We had no idea how to care for a baby. Fortunately Grațiela's mom was
+We had no idea how to care for a baby. Fortunately, Grațiela's mom was
 there to help us, and she was doing a lot, but ultimately we all
 shared the sleepless nights without really knowing what to do to calm
-Maria down. She seemed unconsolable no matter what we tried. 
+Maria down. She seemed inconsolable no matter what we tried. 
