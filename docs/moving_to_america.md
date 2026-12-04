@@ -283,4 +283,4 @@ human, entirely dependent on us.
 We had no idea how to care for a baby. Fortunately, Grațiela's mom was
 there to help us, and she was doing a lot, but ultimately we all
 shared the sleepless nights without really knowing what to do to calm
-Maria down. She seemed inconsolable no matter what we tried. 
+Maria down. She seemed inconsolable no matter what we tried.
