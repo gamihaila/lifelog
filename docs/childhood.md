@@ -301,11 +301,11 @@ school, everyone was calling us "husband and wife". I didn't mind,
 come to think of it, I kind of liked that.
 
 I was overjoyed for every chance to spend time alone with her, and I
-was constantly dreaming about placing my arm around her and maybe try
+was constantly dreaming about placing my arm around her and maybe trying
 to kiss her, but never quite mustering the courage. She must have felt
 the tension, because one day, after finishing her homework, we got up
 from my desk and *she* started chasing *me*, daringly, until she
-cornered me on the wall. She was staring defiantly straight into my
+cornered me against the wall. She was staring defiantly straight into my
 eyes with a look that said, without words, "I'm ready for anything,
 are you? Let's see what you're made of." I froze. For all my fantasies
 of kissing her, when her face was right in front of me, her defiant
@@ -320,14 +320,13 @@ music started she came to me and put her arms around my neck inviting
 me to slow dance with her. Seeing this the other boy promptly left the
 party. I was officially her boyfriend at that point!
 
-
 One afternoon, when I got out to meet some friends in front of my
-building, one of them said that he has a message to me from her. "She
+building, one of them said that he had a message for me from her. "She
 said she'll be waiting for you in front of the pastry shop at the
 market at 4". I suspected that was a prank, but I was so infatuated
 with her that I didn't want to take any chances; come to think of it,
 I wanted to believe she actually said that. So of course I went there
-an waited in vain for her, while my classmates were hiding in the
+and waited in vain for her, while my classmates were hiding in the
 bushes and laughing quietly at my stupidity.
 
 We continued to "go out" for another year or so, in the most innocent
@@ -336,7 +335,7 @@ then. Although we grew apart, I have fond memories of her, how she
 used to ask me "who's the prettiest girl between me and X", going
 through all the pretty girls in our class. "You are, of course, by
 far!", I would tell her every single time, just like the Magic Mirror
-in Snow White. I was lying, of course. Everytime we were walking in
+in Snow White. I was lying, of course. Every time we were walking in
 the park, we were holding hands and making up a story of us being
 cousins, just in case people around us gave us strange looks. More
 than once we took the bus to downtown and visited the Cișmigiu
