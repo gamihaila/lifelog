@@ -40,17 +40,15 @@ I would gradually find out the struggles she's been through in her
 life. Like many Native American people, she explained to me, she had
 extra challenges around alcohol, since her people did not build up a
 resistance like the Europeans did. Her entire family had struggled
-with addiction at one point or another, and were at different stages
-of recovery. Lara herself had given up alcohol just a few years before
+with addiction at one point or another, and was at different stages of recovery. Lara herself had given up alcohol just a few years before
 I met her, and was regularly attending AA meetings ever since. She
 also attended other addiction recovery support meetings, as addiction
 never seemed to be confined to one single aspect. Most often she would
 mention the SLAA meetings and she would openly admit to me that she
 was "addicted to love", just like the character portrayed by Marisa
 Tomei in the "She Came to Me" movie, many years later. She had spent
-an unhealty amount of time on phone dating services, where she had
-encountered a large number of men, some of which she had ended up
-dating. She had seen it all, heard all the possible life stories from
+an unhealthy amount of time on phone dating services, where she had
+encountered a large number of men, some of whom she had ended up dating. She had seen it all, heard all the possible life stories from
 these men, and that explains why she became such a good
 listener. After many years of this she had had enough of it and turned
 to SLAA to help her break out, she confessed to me. It was after this
@@ -59,11 +57,11 @@ but didn't press her. I waited for her to continue.
 
 "One late evening, as I was drifting to sleep, I heard a voice. It
 seemed very real, not like a dream at all, like a presence in my
-bedroom. It felt very much like God speaking to me.", she recounted.
+bedroom. It felt very much like God speaking to me," she recounted.
 
-"What did He say to you?", I asked her, stunned by her confession.
+"What did He say to you?" I asked her, stunned by her confession.
 
-"I love you! And that is all the love you will ever need.", she
+"I love you! And that is all the love you will ever need," she
 said. "This is how I was able to break away from my addiction", she
 continued, and I believed her.
 
