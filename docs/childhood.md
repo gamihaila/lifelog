@@ -298,7 +298,11 @@ the morning (we had afternoon classes that year). During one of her
 visits I even cooked french fries for her, not knowing that some of
 our schoolmates were listening outside our apartment. When we got to
 school, everyone was calling us "husband and wife". I didn't mind,
-come to think of it, I kind of liked that. She challenged me on countless staring contests in class during recess. I was entranced, staring into her big brown eyes, under the pretense that that was just a game. In fact, I loved her looking into my eyes for as long as she wanted, and giving me the excuse to do the same. 
+come to think of it, I kind of liked that. She challenged me to
+countless staring contests in class during recess. I was entranced,
+staring into her big brown eyes, under the pretense that that was just
+a game. In fact, I loved her looking into my eyes for as long as she
+wanted, and giving me the excuse to do the same.
 
 I was overjoyed for every chance to spend time alone with her, and I
 was constantly dreaming about placing my arm around her and maybe
@@ -318,8 +322,9 @@ all times.
 When her birthday came, she had a party at her place and invited most
 of our schoolmates, including another boy who liked her. But when the
 music started she came to me and put her arms around my neck inviting
-me to slow dance with her on ABBA's Chiquitita. Seeing this the other boy promptly left the
-party. I was officially her boyfriend at that point!
+me to slow dance with her on ABBA's *Chiquitita*. Seeing this the
+other boy promptly left the party. I was officially her boyfriend at
+that point!
 
 One afternoon, when I got out to meet some friends in front of my
 building, one of them said that he had a message for me from her. "She
