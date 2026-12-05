@@ -298,7 +298,7 @@ the morning (we had afternoon classes that year). During one of her
 visits I even cooked french fries for her, not knowing that some of
 our schoolmates were listening outside our apartment. When we got to
 school, everyone was calling us "husband and wife". I didn't mind,
-come to think of it, I kind of liked that. She challenged me on countless staring contests in class during recess. I was entranced, staring into her big brown eyes, under the pretense that that was just a game. In fact, I loved her looking into my eyes for as long as she wanted, and giving me the excuse to do the same. 
+come to think of it, I kind of liked that. She challenged me to countless staring contests in class during recess. I was entranced, staring into her big brown eyes, under the pretense that that was just a game. In fact, I loved her looking into my eyes for as long as she wanted, and giving me the excuse to do the same.
 
 I was overjoyed for every chance to spend time alone with her, and I
 was constantly dreaming about placing my arm around her and maybe
