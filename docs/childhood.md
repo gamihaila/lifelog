@@ -301,18 +301,19 @@ school, everyone was calling us "husband and wife". I didn't mind,
 come to think of it, I kind of liked that.
 
 I was overjoyed for every chance to spend time alone with her, and I
-was constantly dreaming about placing my arm around her and maybe trying
-to kiss her, but never quite mustering the courage. She must have felt
-the tension, because one day, after finishing her homework, we got up
-from my desk and *she* started chasing *me*, daringly, until she
-cornered me against the wall. She was staring defiantly straight into my
-eyes with a look that said, without words, "I'm ready for anything,
-are you? Let's see what you're made of." I froze. For all my fantasies
-of kissing her, when her face was right in front of me, her defiant
-eyes wide open, her lips bare inches away from mine, I panicked and
-ran away. I was in sixth grade, what could I possibly have done with
-her? After this incident, she didn't have anything to fear from me,
-she had asserted her upper hand: she was in control at all times.
+was constantly dreaming about placing my arm around her and maybe
+trying to kiss her, but never quite mustering the courage. She must
+have felt the tension, because one day, after finishing her homework,
+we got up from my desk and *she* started chasing *me*, daringly, until
+she cornered me against the wall. She was staring defiantly straight
+into my eyes with a look that said, without words, "I'm ready for
+anything, are you? Let's see what you're made of." I froze. For all my
+fantasies of kissing her, when her face was right in front of me, her
+defiant eyes wide open, her lips bare inches away from mine, I
+panicked and ran away. I was in sixth grade, what could I possibly
+have done with her? After this incident, she didn't have anything to
+fear from me, she had asserted her upper hand: she was in control at
+all times.
 
 When her birthday came, she had a party at her place and invited most
 of our schoolmates, including another boy who liked her. But when the
@@ -330,18 +331,17 @@ and waited in vain for her, while my classmates were hiding in the
 bushes and laughing quietly at my stupidity.
 
 We continued to "go out" for another year or so, in the most innocent
-way possible, of course, we were barely in seventh grade by
-then. Although we grew apart, I have fond memories of her, how she
-used to ask me "who's the prettiest girl between me and X", going
-through all the pretty girls in our class. "You are, of course, by
-far!", I would tell her every single time, just like the Magic Mirror
-in Snow White. I was lying, of course. Every time we were walking in
-the park, we were holding hands and making up a story of us being
-cousins, just in case people around us gave us strange looks. More
-than once we took the bus to downtown and visited the Cișmigiu
-Gardens; I even rented a rowboat and took her for a ride under the
-willow branches on the small artificial Cișmigiu Lake. We were in
-seventh grade.
+way possible, of course, we were barely in seventh grade by then.
+Although we grew apart, I have fond memories of her, how she used to
+ask me "who's the prettiest girl between me and X", going through all
+the pretty girls in our class. "You are, of course, by far!", I would
+tell her every single time, just like the Magic Mirror in Snow White.
+I was lying, of course. Every time we were walking in the park, we
+were holding hands and making up a story of us being cousins, just in
+case people around us gave us strange looks. More than once we took
+the bus to downtown and visited the Cișmigiu Gardens; I even rented a
+rowboat and took her for a ride under the willow branches on the small
+artificial Cișmigiu Lake. We were in seventh grade.
 
 ...
 
