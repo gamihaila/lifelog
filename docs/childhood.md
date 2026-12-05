@@ -322,9 +322,9 @@ all times.
 When her birthday came, she had a party at her place and invited most
 of our schoolmates, including another boy who liked her. But when the
 music started she came to me and put her arms around my neck inviting
-me to slow dance with her on ABBA's Chiquitita. Seeing this the other
-boy promptly left the party. I was officially her boyfriend at that
-point!
+me to slow dance with her on ABBA's *Chiquitita*. Seeing this the
+other boy promptly left the party. I was officially her boyfriend at
+that point!
 
 One afternoon, when I got out to meet some friends in front of my
 building, one of them said that he had a message for me from her. "She
