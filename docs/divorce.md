@@ -49,7 +49,7 @@ you. It was not about you.", he continued.
 you'll never have to go through what I did. I don't wish that to
 anyone. Goodbye!"
 
-I never spoke to him again. 
+I never spoke to him again.
 
 Thinking about it now, I realize she was right, I never truly loved
 her, I was simply used to her and too scared of being alone. All these
@@ -109,12 +109,12 @@ Ioana and I had visited them several times at their home (Jan drove)
 and we befriended their college-aged daughter, and she visited us in
 Toronto a few times too. His name was Costi Eliat, and he was a
 mechanical engineer, working in a management position in a die
-foundry. Hearing about Jan's Aerospace engineering degree, he had even
+foundry. Hearing about Jan's aerospace engineering degree, he had even
 offered him a job in the same factory, so Jan was now working for
 him. Hearing my cough on the phone and knowing that I was alone now,
-him and his wife invited me to their home to take care of me, as they
+he and his wife invited me to their home to take care of me, as they
 would for a son; I didn't know how to thank them, it was so
-unexpected.  He got into his car, and an hour later he was at my
+unexpected. He got into his car, and an hour later he was at my
 door. I packed a few things and went with him to Oakville. They put me
 in their daughter's bedroom (she was away for college), and brought me
 tea, medicine, and food for a few days, until I got better. I will
@@ -122,7 +122,7 @@ never forget them! While caring for me, though, they asked what
 happened with my marriage. I told them everything. I expected them to
 be sympathetic, but I did not expect Costi's reaction:
 
-"Change the locks on your door immediatelly after you get back
+"Change the locks on your door immediately after you get back
 home. And I don't want to see Jan's face ever again. I'll fire him
 right away! And to think I got him a job and he took it, while he was
 involved with your wife."
@@ -137,7 +137,7 @@ working for me, sorry.", he explained.
 
 There was nothing I could say to make him change his mind. He also
 said he was going to call all the other factory owners in the area to
-tell them to now hire him if they still want to do business
+tell them to not hire him if they still want to do business
 together. Boy, as much as I disliked my rival, I didn't want this to
 happen to him. I don't know if Costi followed through in the end, and
 I didn't ask.
