@@ -29,6 +29,28 @@ course. Nobody owns anyone. She used to be mine by choice, all these
 years, and now she wasn't. As simple as that! I couldn't even be angry
 at her.
 
+The next day I called Jan from the wall phone in my shared office at
+school (I was alone in the room at the time).
+
+"Hi, Jan, it's me, Ioana told me everything", I opened.
+
+"Yes, I know", he said.
+
+"How could you? You were my closest friend in Toronto. How could you
+look me in the eye and pretend you're my friend all this time?", I
+asked him, more puzzled than angry.
+
+"I didn't want to, George, but she wouldn't let me stay away from
+you. She would get mad at me whenever I said anything. Believe me, it
+was painful for me too. For what it's worth, nobody meant to mock
+you. It was not about you.", he continued.
+
+"I guess", I conceded. "She never belonged to me. Well, I just hope
+you'll never have to go through what I did. I don't wish that to
+anyone. Goodbye!"
+
+I never spoke to him again. 
+
 Thinking about it now, I realize she was right, I never truly loved
 her, I was simply used to her and too scared of being alone. All these
 years I didn't give her what she needed and that was what created the
@@ -79,15 +101,56 @@ small detail that I was in a foreign country, still relatively a
 newcomer, with basically no friends and no family. And what did I know
 about the dating protocol in Canada anyway?
 
-I started spending a lot of time in bookstores, especially the shiny
-new Chapters bookstore on Bloor Street, which had comfortable
-armchairs one could sit in for hours. While browsing aimlessly I found
-the Self-Help section and one title caught my attention: "Divorce for
-Beginners: How to Get Unhitched Without the Hitches", by Cathy
-Hopkins. It was a cartoon book that used humor to discuss the
-practical aspects of getting it together after a divorce. It was just
-what I needed! Humor is what I always fell back on, and it has never
-failed me.
+I'm not sure if it was caused by stress, but it so happens that I got
+really sick right after that, high fever and coughing constantly.
+First time getting sick without anybody around. Luckily, a married
+Romanian friend from Oakville, older than me, called me on the phone.
+Ioana and I had visited them several times at their home (Jan drove)
+and we befriended their college-aged daughter, and she visited us in
+Toronto a few times too. His name was Costi Eliat, and he was a
+mechanical engineer, working in a management position in a die
+foundry. Hearing about Jan's Aerospace engineering degree, he had even
+offered him a job in the same factory, so Jan was now working for
+him. Hearing my cough on the phone and knowing that I was alone now,
+him and his wife invited me to their home to take care of me, as they
+would for a son; I didn't know how to thank them, it was so
+unexpected.  He got into his car, and an hour later he was at my
+door. I packed a few things and went with him to Oakville. They put me
+in their daughter's bedroom (she was away for college), and brought me
+tea, medicine, and food for a few days, until I got better. I will
+never forget them! While caring for me, though, they asked what
+happened with my marriage. I told them everything. I expected them to
+be sympathetic, but I did not expect Costi's reaction:
+
+"Change the locks on your door immediatelly after you get back
+home. And I don't want to see Jan's face ever again. I'll fire him
+right away! And to think I got him a job and he took it, while he was
+involved with your wife."
+
+"No, please, don't do that, I don't want you to", I said, sorry for
+sharing too much, but how could I have hidden this information from
+him?
+
+"I appreciate your attitude, George, but this is a matter of
+principle: I can't have an employee with such low moral standards
+working for me, sorry.", he explained.
+
+There was nothing I could say to make him change his mind. He also
+said he was going to call all the other factory owners in the area to
+tell them to now hire him if they still want to do business
+together. Boy, as much as I disliked my rival, I didn't want this to
+happen to him. I don't know if Costi followed through in the end, and
+I didn't ask.
+
+After I got back to Toronto, I started spending a lot of time in
+bookstores, especially the shiny new Chapters bookstore on Bloor
+Street, which had comfortable armchairs one could sit in for
+hours. While browsing aimlessly I found the Self-Help section and one
+title caught my attention: "Divorce for Beginners: How to Get
+Unhitched Without the Hitches", by Cathy Hopkins. It was a cartoon
+book that used humor to discuss the practical aspects of getting it
+together after a divorce. It was just what I needed! Humor is what I
+always fell back on, and it has never failed me.
 
 Now that I was feeling a little better I thought to contact my former
 University of Bucharest schoolmate Dana, who was doing a PhD in Paris.
