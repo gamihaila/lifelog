@@ -27,7 +27,13 @@ chapters:
     title: University
 
   - file: ioana.md
-    title: A Fateful Choice
+    title: Meeting Ioana
+
+  - file: back_and_forth.md
+    title: Back and Forth
+
+  - file: first_marriage.md
+    title: First Marriage
 
   - file: revolution.md
     title: Revolution
