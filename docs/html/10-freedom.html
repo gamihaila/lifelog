@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 08, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>Freedom &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="09-revolution.html">&larr; Revolution<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="11-first_jobs.html">First Jobs &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>Freedom</h1>
+<p>In the first few days after the Revolution, in January 1990, there
+were checkpoints at every street corner and every subway entrance,
+staffed by civilians with Kalashnikov rifles and tricolored arm bands.
+Everywhere we went we could see bullet holes in the apartment
+buildings, occasionally a burned car here and there, sometimes traces
+of blood on the sidewalks. It was like in a post-apocalyptic movie,
+only it was all too real. Ioana&rsquo;s former bedroom, in her parents&rsquo;
+apartment, had a bullet hole in the window and a chipped wall next to
+her bed. That was the very bed we used to spend Sunday afternoons in
+together not that long before. It was a chilling sight.</p>
+<p>One morning, while Ioana and I were drinking our coffees in our new
+apartment, we heard our doorbell. We were not expecting anyone, so we
+looked at each other confused for a few seconds. Then we opened the
+door. It was Dana, with a terrified look on her face.</p>
+<p>&ldquo;Dana, what&rsquo;s wrong, what happened?&rdquo;, Ioana said, while closing the
+door after Dana got in.</p>
+<p>&ldquo;Dad was arrested! We got out of our apartment this morning for a
+walk, and we got stopped at a checkpoint. They asked to see our papers
+and when they saw my Dad&rsquo;s ID, one of them recognized his name and
+started yelling: Brothers, here, this is a Communist Party Central
+Committee member, arrest him!&rdquo;, said Dana, breathless. &ldquo;They let me
+go, and I came straight here, I don&rsquo;t know where else to go, I don&rsquo;t
+know if they stormed our apartment, my Mom and my sister are there&hellip;&rdquo;</p>
+<p>&ldquo;Oh, Dana, everything is going to be alright, it&rsquo;s probably a
+misunderstanding. You&rsquo;re welcome to stay here for as long as you need,
+of course. Call your Mom from our phone.&rdquo;, I said, with Ioana backing
+me up with her eyes.</p>
+<p>&ldquo;Yes, Dana, they&rsquo;ll have to let him go, you&rsquo;ll see. He didn&rsquo;t do
+anything wrong.&rdquo;, Ioana said.</p>
+<p>We did our best to reassure Dana, even though at the time nobody had
+any idea how things were going to turn out. Dana called her mom, and
+eventually went back home. A few days later her dad was released. In
+all the confusion, the civilian vigilantes were not apprised of the
+political reality: the former party leaders were still in power, many
+of them running for office through the National Salvation Front, which
+went on to win election after election.</p>
+<p>&hellip;</p>
+<p>Now that the revolution was over, the country was beginning a dramatic
+transition to a market economy. In the days that followed, the city
+slowly came back to life, but it was a different city now, operating
+by different rules that nobody had quite figured out yet. The first
+private shops appeared almost overnight, and they would only accept
+hard currency — dollars, deutschmarks, anything but lei. The reason
+was simple: from one day to the next, the leu was losing value so fast
+that no shopkeeper could keep up with changing the prices. Salaries
+were still being paid in lei, of course, and the state kept raising
+them to keep pace with inflation, which only made the inflation worse.
+The numbers grew surreal. A bottle of Coca-Cola cost 1,000 lei. A loaf
+of bread, 2,000. Not long before, a decent monthly salary had been
+2,000 lei. Currency exchange offices sprouted on every street corner.</p>
+<p>At the university, where I was working as a TA alongside my final year
+of studies, payday brought its own particular absurdity. The
+hyperinflation had outpaced the supply of banknotes, and one month the
+cashier paid us in bills that had sand on them, they had been pulled
+from a batch already set aside for recycling, destined to be pulped or
+burned. That was our salary: stacks of nearly worthless notes that
+smelled of the furnace they had narrowly escaped.</p>
+<p>At the time we were in the senior year at the university, and many of
+our schoolmates were in a state of agitation about some of our
+professors who used to be in the department&rsquo;s political leadership
+under the former regime. They were calling into question whether they
+should still be allowed to teach. In this state of turmoil it was very
+hard to continue the day-to-day learning, so more and more students
+were demanding a freeze of the academic year. It seemed to me that the
+most vocal were the students with the lowest grades who were hoping
+for a re-do of all their exams of the year. Regardless, something
+needed to be done, the uncertainty was weighing hard on everybody,
+students and teachers alike. So, the department&rsquo;s leadership agreed to
+meet with a delegation of our cohort to discuss the proposal. I was
+asked to be part of the delegation together with three of the best
+students in the class.</p>
+<p>So, one fine day we were invited to an office to meet with the
+department head and some other professors to make our case. We
+explained that our cohort members want to cancel the current classes,
+wipe out the records for the first semester and start again the senior
+year in the Fall. Aside from contesting the political past of some of
+the professors, we invoked our plans to organize into a Student Union
+to better represent the students&rsquo; interests. The department head
+listened to our arguments and then said:</p>
+<p>&ldquo;I agree with your desire to organize, it makes sense. However, are
+you sure you understand the consequences of freezing the academic
+year? Aside from creating chaos for the faculty it would mean that
+your graduation will be delayed by one year. During this year other
+students from other universities will graduate and will get jobs. You
+will be left behind, with your parents having to support you for an
+extra year. Think of all your colleagues who come from lower income
+families all over the country, can you in good conscience force this
+upon them?&rdquo;</p>
+<p>He was right, of course. We hadn&rsquo;t thought of that. See, we were so
+young that we were happily willing to waste one year, it felt like we
+had an unlimited number of years in front of us, so one year hardly
+mattered. So we went back to our fellow students and explained it to
+them that all the grades stood and we just have to get back to work
+and graduate. The Student Union did get organized, but I didn&rsquo;t have
+any interest in participating. I was busy with classes and the
+undergraduate research I was involved in. Also, I was planning to
+enroll in the fifth year, which was some sort of Masters program.</p>
+<p>So, after a few more months we all graduated. We were the first cohort
+to graduate after the Revolution, so we were no longer required to
+take the government assigned positions like in the previous years. A
+brief explanation is in order: see, during the Communist regime, all
+education was completely free of charge for everyone, including
+college, provided that one passed the competitive admissions exam. In
+exchange, all college graduates were required to work for the first
+three years in a state-assigned position, usually somewhere in an
+underserved village or small town. The list of jobs was made available
+to the whole graduating class but the assignments were given in
+descending order of the GPAs, so the higher achieving students were
+able to pick the best of the available options. The only exception to
+the strict order was to allow a student to claim a job close to a
+spouse, if both were graduating at the same time. This little
+exception was the subject of quite a bit of gossip among students
+whenever anyone got married. We were not spared, of course. I know
+because I happen to have this gossip on record, on our VHS wedding
+tape from the previous summer, in 1989.</p>
+<p>So anyway, since the regime had fallen, the old rules no longer
+applied. Still, the list of available jobs was still provided and we
+still had the cohort-wide meeting where we were allowed to pick one,
+if we so wanted, still in descending order of our GPAs. However, a few
+weeks before this scheduled meeting, our whole class was invited for
+interviews at the coveted Research Institute for Informatics, close to
+our University building.</p>
+<p>The entire class of 25 graduating students went to the interview. They
+kept us waiting for about an hour; the interviewers were busy watching
+a soccer game on TV. Finally, they called us in, one by one. When my
+turn came, I went in: in the conference room there were a handful of
+full-time researchers and software engineers, asking questions. They
+asked me a bunch of questions about our classes and then asked me if I
+did any coding for fun. I told them about my Tetris implementation and
+they were apparently pretty impressed, because they hired me. They
+also hired three of my colleagues, including Dana (yes, that Dana!).
+Everyone else was dismissed.</p>
+<p>Going back to that meeting for picking from the state jobs. The time
+came and we were all gathered together in a large class. We were
+called in GPA order to express our options. The four of us who made
+the cut at the Research Institute declined, of course. The best jobs
+from that list were three teaching positions at the prestigious
+Informatics High School in Bucharest. My wife, having one of the
+highest GPAs, was able to get one of them. We were overjoyed with our
+unexpected success: imagine securing good positions, in the city, just
+as we were graduating. Contrast that with the previous graduating
+classes who had to take undesirable jobs far away from home and work
+there for three years before being able to look for another job!</p>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="09-revolution.html">&larr; Revolution<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="11-first_jobs.html">First Jobs &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 08, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>

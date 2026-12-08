@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 08, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>Divorce &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="15-graduate_school.html">&larr; Graduate School<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="17-claudia.html">The Comet &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>Divorce</h1>
+<p>It was the spring of 1996. One sunny weekend day, as I was strolling
+with my wife in Lakeshore Park in Toronto, I asked her, for the
+millionth time, if there was anything going on between her and our
+friend Jan.</p>
+<p>&ldquo;What if there was?&rdquo; was her answer.</p>
+<p>&ldquo;Oh, that&rsquo;s new,&rdquo; I thought to myself, &ldquo;she always denied before.&rdquo; &ldquo;So
+it is true, after all?&rdquo; I asked.</p>
+<p>&ldquo;Yes,&rdquo; she finally admitted.</p>
+<p>&ldquo;Okay, so now what? Where do we go from here?&rdquo;</p>
+<p>&ldquo;I don&rsquo;t quite know,&rdquo; she said, &ldquo;I still have feelings for you.&rdquo;</p>
+<p>&ldquo;Well, then, can&rsquo;t you break up with him and we try to fix our
+marriage?&rdquo;</p>
+<p>&ldquo;Unfortunately, no, I don&rsquo;t think I can,&rdquo; she replied.</p>
+<p>&ldquo;Come on, whose girl are you?&rdquo;, I tried to lighten up the mood,
+reminding her how she always answered &ldquo;Yours!&rdquo; for the past ten years.</p>
+<p>&ldquo;I&rsquo;m mine!&rdquo;, Ioana replied this time. Not someone else&rsquo;s, her own
+girl, standing on her own two feet. I was struck by her answer, but
+couldn&rsquo;t help but appreciate its truth. She was her own person, of
+course. Nobody owns anyone. She used to be mine by choice, all these
+years, and now she wasn&rsquo;t. As simple as that! I couldn&rsquo;t even be angry
+at her.</p>
+<p>The next day I called Jan from the wall phone in my shared office at
+school (I was alone in the room at the time).</p>
+<p>&ldquo;Hi, Jan, it&rsquo;s me, Ioana told me everything&rdquo;, I opened.</p>
+<p>&ldquo;Yes, I know&rdquo;, he said.</p>
+<p>&ldquo;How could you? You were my closest friend in Toronto. How could you
+look me in the eye and pretend you&rsquo;re my friend all this time?&rdquo;, I
+asked him, more puzzled than angry.</p>
+<p>&ldquo;I didn&rsquo;t want to, George, but she wouldn&rsquo;t let me stay away from you.
+She would get mad at me whenever I said anything. Believe me, it was
+painful for me too. For what it&rsquo;s worth, nobody meant to mock you. It
+was not about you.&rdquo;, he continued.</p>
+<p>&ldquo;I guess&rdquo;, I conceded. &ldquo;She never belonged to me. Well, I just hope
+you&rsquo;ll never have to go through what I did. I don&rsquo;t wish that to
+anyone. Goodbye!&rdquo;</p>
+<p>I never spoke to him again.</p>
+<p>Thinking about it now, I realize she was right, I never truly loved
+her, I was simply used to her and too scared of being alone. All these
+years I didn&rsquo;t give her what she needed and that was what created the
+cracks in our union, which slowly deepened right before my eyes. Her
+affair was never the cause of our troubles, it was its consequence.</p>
+<p>Only later did I realize that I was well into the classic &ldquo;five stages
+of grief.&rdquo; Having finished the denial and anger stages, I was entering
+the bargaining stage. I actually pleaded with her to stay with me:
+&ldquo;Take some time to reflect on this, please.&rdquo; I took the Greyhound bus
+to Hamilton to stay with her sister and her husband for a few days, in
+order to give her some space. It didn&rsquo;t help.</p>
+<p>When I came back, she was already packed and ready to move out. We sat
+down on the couch in our living room and hugged for a long time. Then
+she left for good.</p>
+<p>I remember I had to pick up something from some Romanian family the
+next day, and I was in complete shock. Life was continuing its course
+but I felt completely disoriented. Although I had been expecting this
+for a long time already, when it finally happened it felt as if I had
+been hit by a truck. I was trying really hard not to cry; I was in
+some stranger&rsquo;s house, they didn&rsquo;t know anything. When I finally got
+home I got into bed and sobbed, crying myself to sleep.</p>
+<p>I awoke the next day with a strange feeling: I was on my own, for the
+first time in years. I went for a long walk downtown, and as I was
+wandering aimlessly I saw a poster for a David Copperfield magic show.
+That&rsquo;s when it hit me: I can just buy a ticket and go, on an impulse,
+without asking anybody! So I went. The show exceeded all my
+expectations: I had seen David Copperfield on TV many times, but
+seeing his magic acts up close and personal was a completely different
+feeling! Once it was over, I was feeling a lot better and I started
+looking for more shows to go to.</p>
+<p>After a few more days, as I was adjusting to my new status, I tried
+really hard to see the bright side of this: now that it had happened
+it was no longer a looming threat, and it felt easier to bear,
+somehow. I started thinking of the positives: I was no longer required
+to tell anybody what time I&rsquo;d be home, I could go and do whatever I
+wanted, I could meet whomever I wanted, make new friends and even date
+again.</p>
+<p>That prospect was a bit scary though: aside from Ioana I had never
+really dated anyone before, and I was now 29 years old. I had not had
+a new girlfriend for the past ten years, in fact. Add to that the
+small detail that I was in a foreign country, still relatively a
+newcomer, with basically no friends and no family. And what did I know
+about the dating protocol in Canada anyway?</p>
+<p>I&rsquo;m not sure if it was caused by stress, but it so happens that I got
+really sick right after that, high fever and coughing constantly.
+First time getting sick without anybody around. Luckily, a married
+Romanian friend from Oakville, older than me, called me on the phone.
+Ioana and I had visited them several times at their home (Jan drove)
+and we befriended their college-aged daughter, and she visited us in
+Toronto a few times too. His name was Costi Eliat, and he was a
+mechanical engineer, working in a management position in a die
+foundry. Hearing about Jan&rsquo;s aerospace engineering degree, he had even
+offered him a job in the same factory, so Jan was now working for him.
+Hearing my cough on the phone and knowing that I was alone now, he and
+his wife invited me to their home to take care of me, as they would
+for a son; I didn&rsquo;t know how to thank them, it was so unexpected. He
+got into his car, and an hour later he was at my door. I packed a few
+things and went with him to Oakville. They put me in their daughter&rsquo;s
+bedroom (she was away for college), and brought me tea, medicine, and
+food for a few days, until I got better. I will never forget them!
+While caring for me, though, they asked what happened with my
+marriage. I told them everything. I expected them to be sympathetic,
+but I did not expect Costi&rsquo;s reaction:</p>
+<p>&ldquo;Change the locks on your door immediately after you get back home.
+And I don&rsquo;t want to see Jan&rsquo;s face ever again. I&rsquo;ll fire him right
+away! And to think I got him a job and he took it, while he was
+involved with your wife.&rdquo;</p>
+<p>&ldquo;No, please, don&rsquo;t do that, I don&rsquo;t want you to&rdquo;, I said, sorry for
+sharing too much, but how could I have hidden this information from
+him?</p>
+<p>&ldquo;I appreciate your attitude, George, but this is a matter of
+principle: I can&rsquo;t have an employee with such low moral standards
+working for me, sorry.&rdquo;, he explained.</p>
+<p>There was nothing I could say to make him change his mind. He also
+said he was going to call all the other factory owners in the area to
+tell them to not hire him if they still want to do business together.
+Boy, as much as I disliked my rival, I didn&rsquo;t want this to happen to
+him. I don&rsquo;t know if Costi followed through in the end, and I didn&rsquo;t
+ask.</p>
+<p>After I got back to Toronto, I started spending a lot of time in
+bookstores, especially the shiny new Chapters bookstore on Bloor
+Street, which had comfortable armchairs one could sit in for hours.
+While browsing aimlessly I found the Self-Help section and one title
+caught my attention: &ldquo;Divorce for Beginners: How to Get Unhitched
+Without the Hitches&rdquo;, by Cathy Hopkins. It was a cartoon book that
+used humor to discuss the practical aspects of getting it together
+after a divorce. It was just what I needed! Humor is what I always
+fell back on, and it has never failed me.</p>
+<p>Now that I was feeling a little better I thought to contact my former
+University of Bucharest schoolmate Dana, who was doing a PhD in Paris.
+So I wrote her an email to let her know Ioana had left me and asked
+her if we could talk. In 1996 international phone calls were expensive
+and there was no WhatsApp. But there was a live chat terminal-based
+Unix program called &ldquo;talk,&rdquo; and it was free. So Dana wrote back to me
+and we set up a time when we could both log in and have a live text
+session. This was an exciting new development at the time, being able
+to text in real time for free over the Atlantic!</p>
+<p>So, at the appointed time we started our &ldquo;talk&rdquo; session. After a few
+pleasantries, I went straight into the heart of the matter:</p>
+<p>&ldquo;Dana, did you know that I had a big crush on you all through
+college?&rdquo;</p>
+<p>&ldquo;Yes, I know,&rdquo; she said, &ldquo;it was hard not to notice, but what did you
+expect me to do about it? You were always with Ioana.&rdquo;</p>
+<p>She was right. Even though I was very attracted to her I never dared
+to tell her. She seemed completely out of reach for me. She had a
+boyfriend too. Also, I liked her so much I was never able to have a
+relaxed conversation with her; I just froze in front of her.</p>
+<p>What happened later took me by surprise, to say the least. After we
+exhausted the subject of my infatuation with her, Dana said out of the
+blue:</p>
+<p>&ldquo;Why don&rsquo;t you come over to Paris for an internship at INRIA? It would
+take your mind off of things.&rdquo;</p>
+<p>&ldquo;How would I do that?&rdquo; I asked. &ldquo;I don&rsquo;t know anyone there.&rdquo;</p>
+<p>&ldquo;No, but they know you.&rdquo;</p>
+<p>&ldquo;Huh, you&rsquo;re kidding, right?&rdquo;</p>
+<p>&ldquo;No, I&rsquo;m not. It so happens that your PhD advisor came last month and
+gave a talk about your research at INRIA. I was there in the room, and
+my advisor asked a lot of questions. I can let him know that you are
+available for a possible internship, if you want.&rdquo;</p>
+<p>&ldquo;Wow, that would be fantastic, thanks Dana!&rdquo; I said.</p>
+<p>A few weeks later I got an official invitation letter from Patrick
+Valduriez, and I started booking my flights and accommodation in
+Paris. I decided to use this opportunity to also visit my parents in
+Bucharest before Paris.</p>
+<p>So in the course of a few weeks after Ioana left, I received the
+official divorce papers (no-fault divorce with no communal property to
+divide), signed them, and was getting ready for my trip to Europe!</p>
+<p>It happened that Ioana was also going on vacation to Bucharest at the
+same time and we figured out that while we were both there we should
+set things straight with the Romanian authorities too. You see, even
+though we were already divorced in Canada, it turns out that in
+Romania we were still legally married. I suppose we could have applied
+to get our Canadian divorce papers translated and notarized in
+Romania, but that was a lengthy process. The easiest way, by far, was
+to file for divorce with the Bucharest Family Court, especially since
+our marriage was registered there. So we went in front of a judge for
+a preliminary hearing. I remember we were very civil to each other, to
+the point that the judge was genuinely puzzled why we were there: &ldquo;Are
+you really sure you want to do this? You seem to be on such good terms
+with each other. Please take some time and maybe you can reconsider.&rdquo;
+We didn&rsquo;t want to complicate matters so we didn&rsquo;t mention that we were
+already divorced in Canada, and left her office after she set the date
+for a follow-up hearing. As this date was after we were due back in
+Toronto, I gave power of attorney to my sister, and Ioana to her dad.
+So six months later, my sister and Ioana&rsquo;s dad got us divorced by
+proxy.</p>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="15-graduate_school.html">&larr; Graduate School<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="17-claudia.html">The Comet &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 08, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>

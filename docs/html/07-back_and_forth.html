@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 08, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>Back and Forth &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="06-ioana.html">&larr; Meeting Ioana<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="08-first_marriage.html">First Marriage &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>Back and Forth</h1>
+<p>After that party, I stopped seeing Ioana. I spent that summer alone,
+trying to make sense of the situation. I didn&rsquo;t have any other friends
+around, everyone was gone on trips to the mountains or the beach. I
+was pretty miserable and lonely for weeks, and part of me really
+wanted this to be over and to go back to the way we were.</p>
+<p>I forget now who called whom first, maybe I called her, maybe she did,
+but somehow we spoke on the phone and agreed to meet in secret. Why in
+secret, you ask? Well, by now I had told my family that we broke up
+after that party and they were supportive of my decision. Not trying
+to influence me, but defintelly agreeing with me that that was a valid
+reason to break our engagement.</p>
+<p>To get a sense of my state of mind at the time, here is a small detail
+from that day: just before going out to meet Ioana I decided to get a
+clean shave to look my best. In my haste, I got several cuts on my
+neck and didn&rsquo;t have time to stop the bleeding properly. I just ran
+out the door so as to not be late. I picked her up from the bus stop
+(she took the bus to a station half-way between our buildings), and we
+started walking on back streets, careful to avoid the main sidewalks
+where we could run into an aquaintance or family member. Yes, we were
+that paranoid, because we didn&rsquo;t want our families to find out we were
+seeing each other again. Ioana saw my cuts and gently cleaned them
+with her handkerchief. We cried, hugged, kissed, and, of course, made
+up.</p>
+<p>After this episode, we broke up and made up a few more times for
+stupid reasons that I don&rsquo;t quite recall, and every time I had a
+strange satisfaction on my bus ride home that we were no longer tied
+to each other and I was free. On one of these occasions, on our way
+back from school we sat down again on our favorite park bench and had
+a long talk. I told her gently that I&rsquo;m not mad at her, but that we
+shouldn&rsquo;t be seeing each other anymore, the engagement was off. I was
+bracing myself for tears, but I wasn&rsquo;t expecting what came next:
+between sobs, she started telling me that she could no longer feel the
+left side of her face, and indeed it seemed immobile to me too, like a
+partial paralysis. She was panicking, and I didn&rsquo;t know what to do
+either, other than try to calm her down by taking it all back. After a
+while she calmed down somewhat, and went home.</p>
+<p>The next day, at school, she was better, and told me something along
+these lines:</p>
+<p>&ldquo;George, when I met you, you were an immature, silly boy. I made you
+into who you are now. You are my creation. I couldn&rsquo;t stand the
+thought that another girl would get you now and reap the fruits of all
+my hard work. It wouldn&rsquo;t be fair!&rdquo;</p>
+<p>Listening to her I had a weird feeling of deja-vu, vaguely remembering
+that Elena might have said something similar to me back in seventh
+grade. In some fundamental way, it was true, I suppose, we are all the
+end product of all the people we interact with. All past experiences
+shape us one way or another. But I never thought that Ioana was
+deliberately educating me, turning me into boyfriend material. Could
+that be true? Nah, that can&rsquo;t be, I was telling myself, there is so
+much more to my inner life that Ioana can&rsquo;t possibly have access to,
+right? For my part, I knew I can only observe the outward
+manifestation of a tiny fraction of Ioana&rsquo;s full personality, and by
+analogy I was assuming the same must be true for her, or anyone else
+for that matter, regardless of how close. But what I took from her
+words was that she was really serious about wanting to be with me. I
+suppose I was flattered by her determination, so we got back together.
+I was weak and lonely, after spending the summer alone.</p>
+<p>In retrospect, Ioana&rsquo;s behavior at my party gave me a perfect excuse
+to back out of our engagement, but I was too scared to give up on
+Ioana and risk ending up alone: college was drawing to an end, Dana
+was still unavailable, and nobody else seemed open to a relationship
+with me (there might have been some, but none of the ones I liked).
+Why the urgency to get married before graduating, you ask? Well, you
+have to understand, that at that point everyone&rsquo;s future was extremely
+uncertain, who knew in what remote little town I would end up for the
+first three years of government-assigned workplace, and who would I
+find there to marry? I didn&rsquo;t believe in the cliche propaganda movies
+where the young university graduate goes to his post in the
+countryside and marries the beautiful young veterinary doctor.</p>
+<p>I remember one day in junior year at college, when Ioana was absent
+for some reason, one of the three Danas in our group (nicknamed &ldquo;The
+Cat&rdquo; because of her feline personality) mentioned that she would like
+it if someone walked her home to her dorm, because lately there were
+some troublemakers around her building and she wanted to avoid them. I
+was, around that time, fantasizing about getting away from Ioana, so I
+volunteered.</p>
+<p>We took the subway together to her campus in Grozăvești and I walked
+her to her building. There wasn&rsquo;t anyone suspicious around, so I
+started saying my goodbyes when she invited me to her room. Now, I
+have to say, I had never considered her as a potential partner, but
+something in the way she looked at me intrigued me so I went in with
+her. She mentioned casually that her roommate was out of town,
+visiting her parents. I got the hint and I started to flirt with her
+gently, complimenting her on her outfit and looking into her eyes, and
+she was responding playfully. The tension was palpable. It was at this
+point when she suddenly stopped me, and said, with a serious look on
+her face:</p>
+<p>&ldquo;George, I want you to think really hard if this is what you really
+want. I mean, are you sure you&rsquo;d rather have me than Ioana?&rdquo;</p>
+<p>&ldquo;I&rsquo;m not sure of anything anymore, Dana. Ioana and I are kind of on
+the outs at the moment&rdquo; (this was after the birthday incident)</p>
+<p>&ldquo;I think you&rsquo;ll get back together, George. She loves you. I wouldn&rsquo;t
+want to come between you, unless you&rsquo;re really sure&rdquo; she continued,
+calmly.</p>
+<p>&ldquo;I understand, Dana. You&rsquo;re right&rdquo;, I conceded, and kissed her
+goodbye.</p>
+<p>On the way home I thought really hard about Ioana. Sure, we had our
+issues, but I was very attached to her, every time I thought of
+breaking up I couldn&rsquo;t go through with it. I had become so used to
+her, we had all this history together, it seemed impossible to get
+away. I remember one Sunday afternoon I called her to say I was not
+sure if I can come over this time (we were seeing each other every
+weekend, usually just hanging out in her bedroom, while her parents
+were taking an afternoon nap in their room). Ioana got really sad and
+started telling me that of course I shouldn&rsquo;t feel obligated to visit,
+if I didn&rsquo;t feel like it anymore. She was hurt. What was I thinking?
+We were definitely past that.</p>
+<p>This wasn&rsquo;t the last hiccup we had on the way to our eventual
+marriage.</p>
+<p>It was the finals week in Spring of 1989. I was preparing for the
+exams the only way I knew how, by transcribing and expanding on the
+lecture notes I had scribbled in class, when I received a phone call:
+it was Dana, who was doing the same and wanted to ask me if it would
+be alright if she came by so we can compare our notes and fill in
+whatever gaps either of us had. &ldquo;Of course, you can come over
+anytime&rdquo;, I answered, happy for such an unexpected visit. In less than
+an hour, Dana showed up at my door. My mom opened up and invited her
+in. It so happened that we also received some grocery delivery and had
+to go pick it up from downstairs (we lived on the third floor). To my
+Mom&rsquo;s surprise, Dana insisted to come with us and help carry it
+upstairs, not letting my mom pick up anything heavy. &ldquo;What a well
+brought-up girl&rdquo;, my mom would remark afterwards to me, &ldquo;I would have
+thought that she would be spoiled, coming from such a highly placed
+family.&rdquo; Anyway, after we brought all the groceries in, Dana came into
+my room and we sat down at my table and studied together for the exam
+for a good couple of hours. It really helped, as the subject was quite
+difficult. At some point, Ioana called to ask me how the studying is
+going and I didn&rsquo;t see any reason to lie to her, after all, we were
+all friends. Ioana pretended to be nonchalant about it, and even
+chatted a bit with Dana on the phone about the upcoming exam.</p>
+<p>The next day, we were lining up for the oral examination, in
+alphabetical order by last name. Dana went in the first batch. I went
+in some time afterwards, picked the question from a basket with folded
+papers, luckily it was something familiar, and went to the blackboard
+to solve it. After I was done, I walked out and saw Ioana walking in.
+Outside, all the students who finished were celebrating, happy that it
+was all over (it was the last exam of the week). At one point Dana
+suggested we all go have fancy profiterole ice creams at Athenee
+Palace Cafe, a ten minute walk from the University building. Without
+thinking much, I joined them. When we got back, the professor was out
+in the hallway talking to the remaining students. Something bad had
+happened: Ioana went in, and immediately after picking her exam
+question had panicked and had to be taken out of the room. The
+professor was kind enough and told her to come the following week to
+take the exam again. Ioana had since gone home. I called her as soon
+as I got home, but she was upset with me because I wasn&rsquo;t there when
+she needed me and our colleagues had told her I went out with Dana to
+have ice cream. How was I supposed to know this was going to happen?
+After all, we were gone less than 30 minutes altogether. Eventually,
+she calmed down, but she held a grudge for a long time after that.</p>
+<p>One Sunday afternoon, in Ioana&rsquo;s room, we were listening to a tape
+with Joe Dassin. At some point, his famous song &ldquo;Ça va pas changer le
+monde&rdquo; came on, just as Ioana was casually mentioning that Dana told
+her she just broke up with her boyfriend. I&rsquo;m not proud to admit, but
+at that moment, listening to the song lyrics I was daydreaming about
+how it wouldn&rsquo;t be the end of the world if I left Ioana and went
+straight to Dana to tell her how I felt. Dana was always joking that
+she would only accept a marriage proposal if it was delivered by a man
+riding a white horse. &ldquo;Ah, if only I could borrow a white horse from
+somewhere&rdquo;, I remember thinking, &ldquo;how hard could that be?&rdquo;. I wasn&rsquo;t
+serious about the horse, but I was really thinking about my chances
+with Dana.</p>
+<p>Unfortunately, this is not how love works in real life. I just didn&rsquo;t
+have enough connection with Dana, I was just infatuated with her from
+a distance. Dana was friendly enough with me, though, she didn&rsquo;t have
+any problem taking me to her apartment occasionally when the
+opportunity presented itself and Ioana wasn&rsquo;t around. Once such
+occasion was when I participated in a coding contest and we were given
+a one hour lunch break: Dana invited me to her place, a five minute
+walk from the university building, and even cooked a chicken leg for
+me. Even though the chicken leg was slightly undercooked, I loved
+eating it with her. Alas, even then I didn&rsquo;t tell her anything,
+although she could easily figure it out herself, as she would tell me
+many years later.</p>
+<p>The closest I ever felt Dana was at a party at one of our schoolmates&rsquo;
+house. Ioana was there too, but at some point, after dancing with her,
+I invited Dana to dance with me. It was a slow dance, and I didn&rsquo;t
+think much of it until Dana started twisting my hair gently in the
+back of my neck, unseen by anyone, but unmistakably felt by me. I
+didn&rsquo;t know what to make of this, I couldn&rsquo;t believe she was actually
+doing this. I tried to talk to her afterwards but she asked me to keep
+quiet, and that was that. Nothing ever came out of this one moment, it
+was just a fleeting acknowledgment of our spark, nothing more. It felt
+like she wanted me to know she noticed my torment.</p>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="06-ioana.html">&larr; Meeting Ioana<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="08-first_marriage.html">First Marriage &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 08, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>
