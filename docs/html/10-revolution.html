@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 08, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>Revolution &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="09-first_marriage.html">&larr; First Marriage<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="11-freedom.html">Freedom &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>Revolution</h1>
+<p>A few months after we moved into our apartment, in December 1989 we
+started hearing news of unrest in the Eastern Bloc countries bordering
+Romania, and rumors of street protests in the western part of the
+country, namely in the city of Timișoara.</p>
+<p>The official news was tightly controlled, as always. Romanian national
+television reported that a small group of hooligans in Timișoara had
+caused some disturbances and had been promptly dealt with. That was
+all. But those of us who had shortwave radios were listening to Radio
+Free Europe, which was telling a very different story: that people had
+actually taken to the streets in large numbers, that there had been
+shooting, that the protests were spreading. We listened in secret, as
+we always had, keeping the volume low. Radio Free Europe had been our
+window to the outside world for years — the one source of news that
+didn&rsquo;t go through the regime&rsquo;s filters — and now it was telling us
+that something unprecedented was happening just a few hundred
+kilometers away.</p>
+<p>The university received orders to establish ID checkpoints at the
+entrances. We were called to staff them. We didn&rsquo;t think much about
+it; we just complied. Winter break came, and we booked a trip to
+Brașov, in the mountains. We reserved a room in a downtown hotel, even
+though I had cousins living there. They were living in a one-bedroom
+apartment and had a five-year-old son, so they didn&rsquo;t really have room
+for guests.</p>
+<p>On the taxi ride to the train station, the driver brought up the
+situation in Timișoara openly, which we thought was rather risky. At
+the time we were trained not to engage in any kind of political
+discussion with strangers as anybody could have been an informant for
+the secret police, the fierce Securitate. We did talk about it among
+ourselves once we stepped out of the cab, but we didn&rsquo;t really think
+anything could possibly come out of it — the Communist Party&rsquo;s grip on
+the country seeming utterly unbreakable. In any event, this wasn&rsquo;t
+going to impact our vacation plans, right?</p>
+<p>So we got on the train as planned, checked into our hotel in Brașov,
+and had a great couple of days visiting the city and hiking in the
+mountains with my cousin&rsquo;s family. The third day, though, as we woke
+up and started sightseeing, we saw a large group of men marching on
+the main street and chanting &ldquo;Cowards! Come join us, come join us!
+Bread, bread!&rdquo; On the side of the street, a dilapidated streetcar. I
+pulled out my camera and started taking pictures. Around City Hall, a
+long line of armed soldiers was being deployed. The protesters kept
+chanting &ldquo;Join us, soldiers, you are on our side, join us!&rdquo; I took
+more pictures of the terrified soldiers, standing with their
+Kalashnikov rifles pointing upwards. In the trees people had hung
+shoes. It looked surreal; we couldn&rsquo;t believe what we were seeing.</p>
+<p>It was finally happening! Now the whole town square was filled with
+people, and more soldiers were arriving in trucks. I decided we needed
+to retreat; it was getting serious. I took my wife by the hand and we
+started walking towards our hotel. When we got into the lobby, a pair
+of officers in police uniforms greeted us. They asked for our IDs,
+wrote our names down, and asked what we were doing there. &ldquo;We are
+university students, from Bucharest, on vacation, staying in the
+hotel,&rdquo; I said. He pointed to my camera. &ldquo;Can I see that?&rdquo; one of them
+asked, and as I handed it over, he opened it up and pulled the film
+out of its case, exposing all of it to light. &ldquo;Now go!&rdquo; he barked.</p>
+<p>We just got to our room when we heard the first gunshots. We froze,
+thinking of all the people we had just seen, thinking they were dead
+now. I decided we should get away. We packed our backpacks and started
+walking towards my cousin&rsquo;s apartment near the train station. We had
+just started walking when we heard more gunshots. Not looking back, we
+walked as fast as we could and finally got inside. We spent the night
+there.</p>
+<p>When we woke up and got out, we saw that people were taking their TVs
+and propping them on their windows. We looked up and saw a group of
+unfamiliar people on TV shouting &ldquo;Brothers, we won! The dictator
+fled!&rdquo;</p>
+<p>We decided to go back home. We walked to the train station and there
+we saw a bunch of kids running around with newspapers. They were
+distributing them free of charge. We picked one: big headlines about
+the dictator fleeing with his helicopter from the Central Committee
+building roof. He was still at large, his whereabouts unknown!</p>
+<p>When the train arrived in Bucharest, we encountered a very different
+city from the one we just left a few days before: people were walking
+around with tri-colored ribbons around their arms, some carrying flags
+with a hole in the middle where the communist symbols used to be,
+others had guns. There were checkpoints everywhere. We were carrying a
+heavy blanket we received as a gift from my cousins, and we must have
+looked suspicious, maybe people thought we were hiding rifles in the
+blanket.</p>
+<p>Finally, we made it home to my parents&rsquo; apartment. My Dad urged us to
+go protect the University building, and we went. When we arrived
+there, there were a bunch of students and professors already
+discussing how to organize a National Salvation Front unit. A stranger
+barged in and asked if anyone wanted guns. We didn&rsquo;t want any. There
+wasn&rsquo;t much to do there for us, we weren&rsquo;t interested in joining any
+political groups at that time, so we left after an hour or so.</p>
+<p>On our way home we heard distant gunshots. We didn&rsquo;t know what was
+going on, there were many rumors being spread around, allegedly there
+were foreign &ldquo;terrorists&rdquo;. Nobody knew who was fighting, and for what.
+At home, the people on TV were urging the population to come in large
+numbers and defend the Free Romanian Television. There were army
+generals as well as political dissidents, known from Radio Free
+Europe. And many people went there and were killed, nobody knows by
+whom, to this day.</p>
+<p>On the third day, the news came that the dictator and his wife had
+been apprehended: the helicopter pilot had betrayed them. There was a
+brief televised trial, with an unknown judge and no jury, just some
+random prosecutor and a default defense attorney. The dictator kept
+insisting this is a coup, instigated by foreign agents, and he will
+only answer to the Grand National Assembly (which had been dissolved).
+The main accusation brought against him was of genocide against his
+own people. The defense attorney made a feeble attempt to invoke his
+clients&rsquo; insanity, which was dismissed by the accused. After a very
+short deliberation, the judge read the sentence, final and with no
+right to appeal: capital punishment for both, with immediate
+execution. They were immediately escorted out and shot by a military
+execution squad.</p>
+<p>Somehow, after this, all the &ldquo;terrorist&rdquo; activity immediately ceased,
+and a new interim government was formed. Endless discussions on TV
+about who was responsible for the deaths during the Revolution didn&rsquo;t
+lead to any answers.</p>
+<p>I have mixed feelings about all that had happened: of course I was
+happy the totalitarian regime was over, but something about the way
+the trial was carried out didn&rsquo;t seem right. It felt like all the
+blame was placed on a single individual and his wife. He was
+definitely guilty, don&rsquo;t get me wrong, but there were plenty of people
+in his entourage who were just as guilty, and nothing happened to
+them. It felt like he was summarily executed so that he cannot talk.</p>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="09-first_marriage.html">&larr; First Marriage<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="11-freedom.html">Freedom &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 08, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>
