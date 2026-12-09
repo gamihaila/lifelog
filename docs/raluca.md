@@ -1,17 +1,17 @@
 
-Before leaving I called all my Romanian friends and asked around if
-anyone had any packages they wanted me to bring to Romania, as it was
-customary every time one of us was going back home. One of these
-families, a young couple by the name of Răzvan and Corina, invited me
-over to talk. Răzvan was a formar classmate of Jan from the
-Polytechnic Institute, as it turns out, and we remained friends
-despite everything that happened. It was a weird time, our common
-friends were trying hard to not take sides, but inevitably they split
-up into camps. Anyway, Răzvan's wife, Corina, was feeling particularly
-bad about the circurmstances of my divorce and told me she has a girl
-friend in Bucharest she would be happy to introduce me to, a 24 year
-old girl named Raluca. I wasn't very thrilled at being set up but
-Corina came up with an idea to make it less awkward:
+Before my trip to Romania I had called all my Romanian friends and
+asked around if anyone had any packages they wanted me to bring to
+Romania, as it was customary every time one of us was going back
+home. One of these families, a young couple by the name of Răzvan and
+Corina, invited me over to talk. Răzvan was a formar classmate of Jan
+from the Polytechnic Institute, as it turns out, and we remained
+friends despite everything that happened. It was a weird time, our
+common friends were trying hard to not take sides, but inevitably they
+split up into camps. Anyway, Răzvan's wife, Corina, was feeling
+particularly bad about the circurmstances of my divorce and told me
+she has a girl friend in Bucharest she would be happy to introduce me
+to, a 24 year old girl named Raluca. I wasn't very thrilled at being
+set up but Corina came up with an idea to make it less awkward:
 
 "Here is a bracelet I bought for my friend. I'll put it in a small bag
 for her. When you get to Bucharest, give her a call and tell her you
@@ -92,8 +92,7 @@ I remember having mixed feelings about that letter, reading it over
 and over again in my dorm room in Paris. Raluca was a nice girl, and
 we did have some good moments together, but I didn't really feel too
 strong of a connection, and I didn't want to give her false hopes. I
-sent her a polite reply without making any promises. As it turns out,
-the next summer, when I went back to Romania, I did meet with her
-once, but now I was even less into her and she was feeling the same
-way. We stayed friends, no hard feelings.
-
+sent her a polite reply without making any promises. The next summer,
+when I went back to Romania, I did meet with her once, but now I was
+even less into her and she was feeling the same way. We stayed
+friends, no hard feelings.
