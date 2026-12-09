@@ -1,17 +1,16 @@
-
 Before my trip to Romania I had called all my Romanian friends and
 asked around if anyone had any packages they wanted me to bring to
 Romania, as it was customary every time one of us was going back
 home. One of these families, a young couple by the name of Răzvan and
-Corina, invited me over to talk. Răzvan was a formar classmate of Jan
+Corina, invited me over to talk. Răzvan was a former classmate of Jan
 from the Polytechnic Institute, as it turns out, and we remained
 friends despite everything that happened. It was a weird time, our
 common friends were trying hard to not take sides, but inevitably they
 split up into camps. Anyway, Răzvan's wife, Corina, was feeling
-particularly bad about the circurmstances of my divorce and told me
-she has a girl friend in Bucharest she would be happy to introduce me
-to, a 24 year old girl named Raluca. I wasn't very thrilled at being
-set up but Corina came up with an idea to make it less awkward:
+particularly bad about the circumstances of my divorce and told me she
+has a girl friend in Bucharest she would be happy to introduce me to,
+a 24-year-old girl named Raluca. I wasn't very thrilled at being set
+up but Corina came up with an idea to make it less awkward:
 
 "Here is a bracelet I bought for my friend. I'll put it in a small bag
 for her. When you get to Bucharest, give her a call and tell her you
@@ -22,12 +21,12 @@ I had to admit that wasn't a bad idea. I wasn't getting my hopes up
 for this unknown girl, but in any case, I thought, what do I have to
 lose. So, once home, after I got over my jet lag, I dialed her phone
 number. Her brother answered, and I asked to speak with Raluca. She
-sounded friendly enough on the phone and we agreed to meet so I can
+sounded friendly enough on the phone and we agreed to meet so I could
 bring her the gift from her friend in Toronto. Brilliant excuse. She
 gave me her address and I took the subway there. She lived with her
 parents and her brother in a typical apartment building, not that
 different from my parents'. She was rather short, much shorter than
-me, slender, and quite cute; not a beauty, but defintelly
+me, slender, and quite cute; not a beauty, but definitely
 attractive. She invited me in, and we had a pleasant chat about her
 friend and life in Toronto. Then, unexpectedly she said:
 
@@ -38,14 +37,14 @@ I didn't have other plans, and I was happy for the invitation. So, the
 coming Saturday evening I bought a gift and went to her party. She had
 a bunch of her friends over, cousins and former schoolmates. She was
 obviously unattached. At one point, she invited me to the balcony for
-some fresh air. We were alone in the balcony, surrounded by the sweet
+some fresh air. We were alone on the balcony, surrounded by the sweet
 summer air pregnant with linden trees blossom aromas. She was smiling
 at me, and I must have been looking very intently into her eyes
 because she asked me:
 
 "What is it?"
 
-"I want to kiss you.", I answered honestly.
+"I want to kiss you," I answered honestly.
 
 Hearing that, she lifted her face towards mine and kissed me, just like
 that, like it was the obvious thing to do, not overthinking it. I
@@ -53,7 +52,7 @@ couldn't believe it! I just had to ask and she just obliged. Keep in
 mind the only other girl I ever kissed at that point was Ioana, and
 she just left me a few weeks earlier. "Thank you, Corina!", I was
 thinking, "I really needed this." Now, I can't say either of us was
-"in love" at this point, but by now I knew better to not assume
+"in love" at this point, but by now I knew better than to assume
 anything and just go with the flow.
 
 In the days that followed we met a few more times, and then Raluca
