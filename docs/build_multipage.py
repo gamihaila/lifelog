@@ -14,6 +14,7 @@ Usage:
 import datetime
 import html
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -432,6 +433,23 @@ def chapter_filename(i, file):
     return f"{i:02d}-{stem}.html"
 
 
+def remove_stale_chapters(out_dir, keep):
+    """Delete old numbered chapter pages (NN-name.html) not written this run.
+
+    Chapter filenames embed the chapter's position, so reordering or renaming
+    chapters in contents.yaml would otherwise leave the old files behind and
+    produce several pages with the same number prefix. Only files matching
+    the chapter pattern are touched; index.html and back-matter pages stay.
+    """
+    pattern = re.compile(r"^\d{2,}-.+\.html$")
+    removed = []
+    for name in sorted(os.listdir(out_dir)):
+        if pattern.match(name) and name not in keep:
+            os.remove(os.path.join(out_dir, name))
+            removed.append(name)
+    return removed
+
+
 def pagenav(pages, i, position):
     """Prev/contents/next navigation bar for chapter i (0-based)."""
     prev_link = next_link = ""
@@ -544,6 +562,10 @@ def build(contents_path="contents.yaml", out_dir="html"):
         )
         with open(os.path.join(out_dir, p["out"]), "w", encoding="utf-8") as f:
             f.write(doc)
+
+    removed = remove_stale_chapters(out_dir, {p["out"] for p in pages})
+    if removed:
+        print(f"Removed {len(removed)} stale chapter file(s)")
 
     # Back-matter pages: standalone, outside the Contents, with a
     # contents-only navigation bar instead of prev/next.
