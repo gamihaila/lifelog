@@ -60,32 +60,71 @@ suggested we take a trip to Sinaia and another one to Mamaia
 together. Ioana's father was super nice and lent me his car, he still
 considered me family even after Ioana left.
 
-So I took my ex-father-in-law's old Oltcit car and drove Raluca to the
-mountains and to the beach, overjoyed to have her by my side, and
-eager to get to know her better. Now, in case you're wondering,
-nothing happened, she made it clear that she didn't want to rush into
-anything just yet and I respected that. I did introduce her to my
+So I took my ex-father-in-law's old Oltcit car and we drove to Sinaia
+for a day trip. We took the cable car up the mountain and took a few
+pictures together, all the while trying to find out if we had enough
+in common: she was quite a bit younger than me, but that wasn't the
+main difference. She grew up in a different environment than me, not
+as interested in litterature or classical music. Also, whenever we
+kissed I felt she wasn't fully there. I'm not sure how to best
+describe the feeling, but it seemed like she was not letting herself
+go. Not even a little. Her voice was totally calm afterwards and she
+would continue whatever conversation we were having like nothing
+happened. It was an eerie feeling, like in Solaris.
+
+Regardless, after we got back to Bucharest we continued to go out. One
+time I got us tickets to a play, and we went together, but I could
+tell she was rather bored, although it was a well-known play and the
+acting was exceptional. She told me afterwards she could understand
+why I liked this kind of entertainment but it wasn't her thing.
+
+Despite these minor red flags, I did introduce her to my
 parents and my mom even thanked her for helping me "get over this
-difficult period". I invited her to come with me to Paris, but she
-declined:
+difficult period".
+
+The next day, on our drive to the beach, I tried to play some cassette
+tapes I had brought with me from Toronto, tapes that I had recorded
+myself from the radio, an old time Artie Shaw concert, quite lovely,
+in my opinion. She didn't appreciate it, and we switched to the
+Fugees, which I also liked. One detail after another, we were
+discovering and mentally filing differences in our tastes.
+
+Once we reached Mamaia, we checked into our hotel, and went out for
+dinner and then we went dancing in a club. I remember very vividly how
+we danced on Madonna's Isla Bonita, while my mind was racing with
+nervousness about spending our first night together. However, as soon
+as we got back to our room, Raluca put on a face mask and asked me to
+stay away. With her face mask she was the opposite of enticing. She
+made it quite clear that she didn't want to rush into anything just
+yet, and I respected that. We just went to sleep in separate beds.
+
+The next morning we went to the beach, but even there we didn't
+actually have much to say to each other. When lunch time came, she
+said she wasn't hungry and I just went to a restaurant by myself. 
+
+We spent one more night in separate beds and then we drove back to
+Bucharest. Before leaving Romania, I invited her to come with me to
+Paris, but she declined:
 
 "Thank you, but no, I'm afraid I can't do that. What would my family
 say?"
 
-Of course not. What was I thinking?
+Of course not. What was I thinking? She was still living with her
+parents, and she couldn't just up and follow some guy to Paris for a
+month. For our short escapades she made up some story about going with
+her friends, but asking for more was pushing it.
 
-Later, when I was in Paris I received a very long letter from her in
-which she was thanking me for the wonderful time we had together, and
-also explaining the reason for her reticence, which took me by
-surprise:
+A couple of weeks after, in Paris, I received a very long letter from
+her in which she was thanking me for the wonderful time we had
+together, and also explaining the reason for her reticence, which took
+me by surprise:
 
 "George, there is one more thing I feel I need to tell you. Back then,
 in our hotel room in Mamaia, the reason I didn't go all the way is not
-because I didn't want you. I did, you know I did. But, after meeting
-your mom and finding out how she raised you I didn't want you to feel
-that you had an obligation to marry me. We don't know each other well
-enough for that, not yet, anyway. I am very much still thinking of
-you, and if you want to, I do want to see you again."
+because I didn't like you. But, after meeting your family I didn't
+want you to feel that you had an obligation to marry me. We don't know
+each other well enough for that, not yet, anyway. I am still thinking
+of you, and, if you also want to, I do want to see you again."
 
 I remember having mixed feelings about that letter, reading it over
 and over again in my dorm room in Paris. Raluca was a nice girl, and
