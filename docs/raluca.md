@@ -56,21 +56,20 @@ thinking, "I really needed this." Now, I can't say either of us was
 anything and just go with the flow.
 
 In the days that followed we met a few more times, and then Raluca
-suggested we take a trip to Sinaia and another one to Mamaia
+suggested we have a little vacation 
 together. Ioana's father was super nice and lent me his car, he still
-considered me family even after Ioana left.
+considered me family even after Ioana left. I was excited to spend more time with her instead of wallowing in self pity. She was funny, easy-going, and cute, reminding me of Elena. Most importantly, she wanted to get to know me too. 
 
 So I took my ex-father-in-law's old Oltcit car and we drove to Sinaia
 for a day trip. We took the cable car up the mountain and took a few
-pictures together, all the while trying to find out if we had enough
-in common: she was quite a bit younger than me, but that wasn't the
-main difference. She grew up in a different environment than me, not
-as interested in litterature or classical music. Also, whenever we
+pictures together, all the while trying to figure out if we had enough chemistry. We had very little time. I was due in Paris in three weeks. 
+
+Little warning signs started showing up right away: whenever we
 kissed I felt she wasn't fully there. I'm not sure how to best
 describe the feeling, but it seemed like she was not letting herself
 go. Not even a little. Her voice was totally calm afterwards and she
 would continue whatever conversation we were having like nothing
-happened. It was an eerie feeling, like in Solaris.
+happened. It was an eerie feeling, like in Solaris. 
 
 Regardless, after we got back to Bucharest we continued to go out. One
 time I got us tickets to a play, and we went together, but I could
@@ -96,7 +95,7 @@ nervousness about spending our first night together. However, as soon
 as we got back to our room, Raluca put on a face mask and asked me to
 stay away. With her face mask she was the opposite of enticing. She
 made it quite clear that she didn't want to rush into anything just
-yet, and I respected that. We just went to sleep in separate beds.
+yet, and I didn't insist much, part of me relieved of the pressure. We just went to sleep in separate beds.
 
 The next morning we went to the beach, but even there we didn't
 actually have much to say to each other. When lunch time came, she
@@ -104,7 +103,8 @@ said she wasn't hungry and I just went to a restaurant by myself.
 
 We spent one more night in separate beds and then we drove back to
 Bucharest. Before leaving Romania, I invited her to come with me to
-Paris, but she declined:
+Paris, to buy more time. Despite everything, I liked her and I was still hoping we could work out. 
+She declined:
 
 "Thank you, but no, I'm afraid I can't do that. What would my family
 say?"
