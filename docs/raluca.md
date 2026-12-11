@@ -130,7 +130,4 @@ I remember having mixed feelings about that letter, reading it over
 and over again in my dorm room in Paris. Raluca was a nice girl, and
 we did have some good moments together, but I didn't really feel too
 strong of a connection, and I didn't want to give her false hopes. I
-sent her a polite reply without making any promises. The next summer,
-when I went back to Romania, I did meet with her once, but now I was
-even less into her and she was feeling the same way. We stayed
-friends, no hard feelings.
+sent her a polite reply without making any promises. 
