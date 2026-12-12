@@ -1,4 +1,4 @@
-Back at IBM Research I had this teammate, Roxana, who joined at the
+Back at IBM Research I had a teammate, Roxana, who joined at the
 same time. We used to go for long walks after lunch talking about
 anything and everything, including her vision of wearable computing
 (this was before the iPhone). She moved to IBM Almaden at some point
@@ -143,7 +143,7 @@ suggestions?"
 nominated the best senior engineer in my team, who was the de facto
 architect of the new system.
 
-So it was, that after about three years of management, I went back to
+So it was that, after about three years of management, I went back to
 doing what I love! It wasn't easy, but it was the best decision. It
 took a while to figure things out, but after trying to be a
 researcher, then college professor, then software engineer, then

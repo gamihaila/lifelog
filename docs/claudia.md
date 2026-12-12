@@ -63,8 +63,7 @@ Tiffany's, Audrey Hepburn's character reminded me of her. She had the
 same energy and sophistication.
 
 After Ioana and I got married, sometime around 1992, Ioana went abroad
-to Italy for a week, I believe for some professional training on
-Education. It so happened that my birthday fell during that week. I
+to Italy for a week, I believe for some professional training in education. It so happened that my birthday fell during that week. I
 was alone at our place, when the doorbell rang: it was Claudia, with a
 bottle of Kiwi Schweppes, my favorite. She knew it was my birthday and
 didn't want me to be alone. It was a completely unexpected visit.
@@ -96,7 +95,7 @@ pastries and a lot of wine. At one point, just before the end of that
 party, Claudia pulled me into a room and closed the door. We were
 alone for a few minutes in that room and we were both a bit tipsy from
 all the wine. She got pretty emotional and started telling me between
-sobs how sorry she was we have to leave the country, and how she was
+sobs how sorry she was that we had to leave the country, and how she was
 going to miss us, not knowing when or even if we will ever see each
 other again.
 
@@ -140,8 +139,7 @@ thought about that lovely night out many times after that, alone in my
 Toronto student apartment, wondering if I gave up on Romania too soon.
 
 Another time I borrowed a VCR from my friend Marian and I took it to
-her place so we can watch together a tape with Woody Allen's Bananas
-movie. I remember I was translating the more difficult parts for her
+her place so we can watch together a tape of Woody Allen's movie Bananas. I remember I was translating the more difficult parts for her
 (she was learning English at the time). It was a magical night,
 snuggled next to each other on her bed, our hands touching, sharing a
 moment together, neither of us wanting to be anywhere else, wishing
@@ -153,14 +151,12 @@ movie.
 "I don't have anything planned," I confessed.
 
 "Why don't you come with us to the beach? My former roommate and I
-were planning to drive to Eforie Nord in his car and spend a few days
-there.," she said.
+were planning to drive to Eforie Nord in his car and spend a few days there." she said.
 
 "Oh, I wouldn't want to impose," I politely objected even though I was
 really happy she thought to invite me.
 
-"No, no, it's fine, we could all go, the three of us, as old friends
-do.," she insisted.
+"No, no, it's fine, we could all go, the three of us, as old friends do." she insisted.
 
 "Sure, then, I'll come with you," I enthusiastically agreed, really
 hoping this will give us a chance to get closer to each other. I
@@ -238,7 +234,7 @@ dinner at a nice outdoor terrace by the lake, and then we rented a
 rowboat and I took her on a lovely boat ride under the willow branches
 perched over the lake. After we got back on land, she took my hand and
 we walked like that for a long time. I was so happy I was afraid it
-was all a dream, one that I didn't ever want to wake up from.
+was all a dream, one that I never wanted to wake up from.
 
 Eventually, we went back to her apartment and she invited me in.
 Everything had been so wonderful, I couldn't believe it.

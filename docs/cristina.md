@@ -15,8 +15,7 @@ de Gaulle Airport all the way to the terminus point, Hotel Meridien,
 which was close to where she was staying. She was going to meet me in
 front of the hotel. I thanked her and told her how excited I was to
 see her again. I knew she was engaged to Luis, a well-known Romanian
-Math Olympiad winner, and that their wedding was scheduled the
-following week after my arrival, so my excitement was strictly
+Math Olympiad winner, and that their wedding was scheduled for the week after my arrival, so my excitement was strictly
 platonic.
 
 So, on the next Monday my parents accompanied me to the airport, and

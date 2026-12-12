@@ -1,4 +1,4 @@
-At work, the project was going well, we were still meeting with my
+At work, the project was going well. We were still meeting with my
 former teammates regularly over videoconference, with me working
 inside the Research team this time. It seemed to be everything I ever
 wanted from a Research position, but with actual product impact. That

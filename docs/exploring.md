@@ -69,7 +69,7 @@ to sign up for your service.", I said, and closed the door.
 I was deeply offended by her words. Who did she think she was to make
 assumptions about my ability to find a partner? I was now more
 determined than ever to find the love of my life, no matter how long
-it takes, and how many rejections I have to face along the way.
+it takes, and how many rejections I would have to face along the way.
 
 I thought of Jenny. Let me remind you that the only reason I
 approached Lara was because I had mistaken her for Jenny, from a
@@ -178,13 +178,13 @@ times in the past. It wasn't fun, but it was the right thing to do,
 and I should have done it earlier except that I actually did enjoy her
 company too, in a friendly way.
 
-She was precisely the age I had been when I met Ioana, convinced that
+She was precisely the age I was when I met Ioana, convinced that
 love was just around the corner. It felt like someone placed a mirror
 in front of my 20-year-old face. I realized now just how much I wanted
 to fall in love with someone, anyone, back then. Walking around on the
 streets of Bucharest I was surrounded by couples kissing in public and
 caressing each other openly. Add to that the inevitable hormones and
-you have the perfect recipe for jumping head first in a relationship
+you have the perfect recipe for jumping headfirst into a relationship
 and then regretting that I committed too soon when I was painfully
 attracted to several other girls, each of them beautiful in her own
 way. Ioana was right to challenge me after our first kiss: "Love me?

@@ -1,7 +1,7 @@
 It was at some point during spring 1999 when a visiting researcher
 from SRC came over to U of T to meet with people from the CS
 department. I'm not sure why, but my PhD advisor sent him to my office
-to talk to me. He asked me what my research was currently, and what I
+to talk to me. He asked me what my current research was, and what I
 was working on during my undergraduate research. He got excited
 hearing me talk about my early work on using abstract algebra to model
 recursive flowcharts, even though he pointed out the disconnect with
@@ -13,7 +13,7 @@ in the West before the Cold War ended."
 Regardless, he invited me to apply to an internship opportunity at his
 lab, the Systems Research Center in Palo Alto, California.
 
-I did, and a few weeks later I received the official offer by FedEx.
+I did, and a few weeks later I received the official offer via FedEx.
 The salary was much more than my U of T stipend, and they were
 offering subsidized housing in a corporate housing complex in Mountain
 View. Naturally, I invited Lara to come with me for the three months
@@ -21,7 +21,7 @@ in California, but she declined, citing her attacks. Not only that,
 but she said I should consider myself free to date other women,
 because she was not the marrying type. I was sad about that but I
 respected her decision. We didn't formally break up, though; we just
-put the relationship on hold. She asked though to be kept updated if
+put the relationship on hold. She asked, though, to be kept updated if
 someone else came into the picture and promised to do the same. I was
 still emotionally attached to her, but was beginning to realize we
 didn't have a future together.

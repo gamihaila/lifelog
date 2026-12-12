@@ -112,7 +112,7 @@ would be built around your schedule", said Dana. "We would pay you a
 fixed $10K/month for this"
 
 I wasn't comfortable with that: who knows what Dana thinks could be
-done in ten hours, what if it would take me twenty or thirty, and it
+done in ten hours, what if it took me twenty or thirty, and it
 would still not be done to Dana's satisfaction? And what if there will
 be tight deadlines for investor presentations? How would I squeeze
 that extra time around my full-time job at Google?

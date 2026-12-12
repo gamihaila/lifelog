@@ -1,6 +1,5 @@
 I started my new job at Google in December 2010, ten years after I
-rejected their first offer. After actually experiencing the day to day
-life of a researcher, I was now going full circle to an engineering
+rejected their first offer. After actually experiencing the day-to-day life of a researcher, I was now going full circle to an engineering
 position, the very same role I snubbed for so many years. A few words
 of explanation are in order: why now, what had changed? Many things,
 but most importantly my own attitude. You see, throughout college and
@@ -20,8 +19,7 @@ irrelevant, removed as I was from production.
 This was what made the Google offer so attractive: I was finally going
 to directly contribute to a product used every day by so many people.
 
-And Google understood how to curate an exciting and fun on-boarding
-experience for the new hires, which in turn allowed people to become
+And Google understood how to curate an exciting and fun onboarding experience for the new hires, which in turn allowed people to become
 productive faster. Let me explain: on the first day we were given a
 tour of the office, complete with gourmet breakfast and coffee, and
 for the first two weeks we had no work assignments, other than
@@ -53,11 +51,10 @@ system to also handle questions where the answer was a list, like
 implement a program to extract lists from the Web and associate them
 with entity-attribute pairs (e.g. Casablanca-cast). I implemented a
 first solution using what I had just learned from the introductory
-MapReduce class and it was time to test it. I asked a teammate if I
-can test it on some sample data, and he looked at me surprised and
+MapReduce class and it was time to test it. I asked a teammate if I could test it on some sample data, and he looked at me surprised and
 said:
 
-"Why bother with sample data, just run it on the whole Web corpus.".
+"Why bother with sample data, just run it on the whole web corpus.".
 
 "Wouldn't that take a long time?", I asked.
 
@@ -97,7 +94,7 @@ query on my Android phone "Who are the four Beatles?" on google.com
 and I saw the results prominently shown on the top of the results
 page!
 
-After that initial launch euphoria passed though, I was confronted
+After that initial launch euphoria passed, though, I was confronted
 with an unexpected bump in the road: my manager told me that the level
 I had been hired at was provisional, as all new hires need to go
 through a "leveling process" which is the same as a regular promotion

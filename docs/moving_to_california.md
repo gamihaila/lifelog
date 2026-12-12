@@ -11,7 +11,7 @@ looking to leave Google, but I figured an interview in California
 could be fun. Especially if I could combine the trip with a visit to
 the Google office.
 
-I told my manager I'm going to California to visit a friend (which was
+I told my manager I was going to California to visit a friend (which was
 true, we visited Roxana too), and while I'm there I could meet with
 the researchers we were working with for our project. So, one rainy
 day in early May 2012, I took Grațiela and our nine-month-old daughter
