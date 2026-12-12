@@ -4,7 +4,7 @@ kind". At first I didn't believe her, and I kept trying to convince
 her. Looking back now, she was right to push back, marriage was the
 opposite of her carefree attitude that I loved so much in her.
 
-I, on the other hand, was determined to not end up alone and I was
+I, on the other hand, was determined not to end up alone and I was
 running out of time.
 
 One day, while sorting the junk mail I was constantly getting, in
@@ -13,7 +13,7 @@ saw a colorful card advertising a matchmaking service "for busy
 professionals". The initial consultation was free, so I thought "why
 not, what do I have to lose?". I called the number on the card and
 made an appointment. On the agreed day I got on the subway and went to
-the furthest station North, somewhere close to Markham, I believe. The
+the furthest station north, somewhere close to Markham, I believe. The
 agency was located in an elegant, expensive-looking office building. I
 checked in with their receptionist and, after a few minutes, an
 elegant woman invited me into her office for our meeting. Once there,
@@ -144,7 +144,7 @@ friends' party. I didn't mean anything by it, Luiza being barely
 twenty at that point, while I was thirty. Eager to escape another New
 Year's party with her parents at home, Luiza jumped at my invitation.
 I came to pick her up from her parents' home, we took the subway and
-we went to the party. We danced on ABBA the whole night and I asked
+we went to the party. We danced to ABBA the whole night and I asked
 her if she heard about them.
 
 "Yes, I'm pretty sure my parents had already met when ABBA was
@@ -212,7 +212,7 @@ way, but I do have a spare room in my apartment, and you're welcome to
 stay there until you find a place of your own". It was true, when
 Ioana left, I continued to rent our one-bedroom apartment in the
 graduate students' family housing high rise on Charles Street, just
-minutes walking distance from campus (why would I give that up, just
+a few minutes' walk from campus (why would I give that up, just
 because I wasn't married anymore, it was a great deal!). In my mind I
 was sure Laura would decline, but to my surprise she gladly accepted
 my offer. She had her luggage with her and we walked together to my
