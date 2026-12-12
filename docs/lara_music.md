@@ -19,9 +19,9 @@ like that could ever be mine. The first non-Romanian girl I ever
 dated. And the last, come to think of it.
 
 In my Toronto years with Lara, we were constantly listening to
-Classical FM 96.3 Toronto in my apartment. On more than one occasion
-while lying down in my bed after lunch together we were listening to
-the beautiful Romantic Era pieces and tearing up together in each
+Classical FM 96.3 Toronto in my apartment. On more than one
+occasion, we would lie in bed after lunch together,
+listening to the beautiful Romantic-era pieces and tearing up in each
 other's arms. It was so beautiful. I'm tearing up just remembering it.
 
 She would often play for me on her grand piano after she moved it to
@@ -40,8 +40,9 @@ I would gradually find out the struggles she's been through in her
 life. Like many Native American people, she explained to me, she had
 extra challenges around alcohol, since her people did not build up a
 resistance like the Europeans did. Her entire family had struggled
-with addiction at one point or another, and was at different stages of
-recovery. Lara herself had given up alcohol just a few years before I
+with addiction at one point or another, and its members were at
+different stages of recovery. Lara herself had given up alcohol just
+a few years before I
 met her, and was regularly attending AA meetings ever since. She also
 attended other addiction recovery support meetings, as addiction never
 seemed to be confined to one single aspect. Most often she would
@@ -81,7 +82,7 @@ long as you still enjoy it." This simple advice stayed with me after
 all these years, and I heed it every time I go to the gym.
 Surprisingly, this has never caused me to be late for anything: I
 simply allow myself plenty of time to never feel rushed. I find that
-it is never a waste of time, on the contrary, it feels like I'm
+it is never a waste of time. On the contrary, it feels like I'm
 actually spending negative time, if that makes sense. I take long
 showers at the gym and I find that I've had my best ideas there,
 rather than in my office at work, for example. It is an underrated

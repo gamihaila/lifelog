@@ -41,13 +41,13 @@ these were my friends and later schoolmates, and yes, they were dark
 skinned. They came from poor families, but I remember my best friend's
 father was very happy we were friends and was always pushing his son
 to study and me to grill him on the multiplication tables. We had a
-care-free childhood, sharing ice-cream from the same cup, playing
+carefree childhood, sharing ice-cream from the same cup, playing
 games, and going to the movies in the summer. One time, on an
 especially hot day we were playing in our shorts without our shirts on
 and decided to go to see a movie. Later in the evening I got scolded
 by my sister who was told by a friend that she saw me and my
-dark-skinned friends sitting shirt-less in the movie theater!
-Scandalous! Another time, me and the same group of friends were
+dark-skinned friends sitting shirtless in the movie theater!
+Scandalous! Another time, the same group of friends and I were
 offered a small job at one of the families' businesses, helping to
 shear wool for making wool quilts. I remember I was eagerly collecting
 the wool as soon as it fell from the shearing machine when my friend's
@@ -122,7 +122,7 @@ building farther away from downtown, in Drumul Taberei, a neighborhood
 consisting entirely of high rise apartment buildings. Initially I had
 no friends and missed Corina so I refused to go outside to find new
 friends, but after school started I slowly made new friends. The
-school building was a five minute walk from our new home and all my
+school building was a five-minute walk from our new home and all my
 new schoolmates were my neighbors. In my old school I had started
 learning English in second grade and Russian in fifth grade. I
 enrolled in English in the new school too, but Russian wasn't offered
@@ -322,7 +322,7 @@ all times.
 When her birthday came, she had a party at her place and invited most
 of our schoolmates, including another boy who liked her. But when the
 music started she came to me and put her arms around my neck inviting
-me to slow dance with her on ABBA's *Chiquitita*. Seeing this the
+me to slow dance with her to ABBA's *Chiquitita*. Seeing this the
 other boy promptly left the party. I was officially her boyfriend at
 that point!
 

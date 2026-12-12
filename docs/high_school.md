@@ -105,7 +105,7 @@ Otopeni, looking down at the corn fields.
 The last year of high school came soon enough, and with it the looming
 university admissions exam. By now I was used to preparing for Math
 exams, after the high school admission and another exam before 11th
-grade, the so called "Treaptă" (threshold) exam which I had passed
+grade, the so-called "Treaptă" (threshold) exam which I had passed
 with a perfect score. In fact, that last exam gave me so much
 confidence that I told my parents that I no longer needed a tutor,
 especially since my previous tutor was specialized in lower grades
@@ -218,7 +218,7 @@ middle school.
 
 A few weeks after, I had my first trip out of the country. My dad had
 been invited by the University of Sofia for some summer program, and
-me and my mom accompanied him. We went there by train, in a sleeper
+my mom and I accompanied him. We went there by train, in a sleeper
 car. I remember that we crossed the border at night, and we spent
 quite a bit of time there for the customs control. The border looked
 and sounded positively terrifying: strange commands were called from

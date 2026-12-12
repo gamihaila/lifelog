@@ -153,7 +153,7 @@ had sprung up were competing for the relatively few engineers on the
 market. Of course, it was all very hush-hush, we were just paid in
 cash with no paper trail, and we were not supposed to talk about it.
 At first, I thought that was quite sketchy and I was afraid that the
-shadow payments will dry up eventually, but they kept coming, month
+shadow payments would dry up eventually, but they kept coming, month
 after month, each month more than the previous one. They weren't large
 amounts, in absolute terms, on the order of a hundred dollars a month,
 but they were more dollars than I had ever seen in my life, and the
@@ -164,7 +164,7 @@ more money than my parents combined.
 At Omnis Group is where I first saw a graphical operating system, the
 new Microsoft Windows 3.1, in 1991. I learned how to write programs
 for Windows from the Charles Petzold book, Programming Windows. At the
-time, the programs were single threaded, and the book taught us to
+time, the programs were single-threaded, and the book taught us to
 write event handlers that returned control quickly because otherwise
 the operating system would be frozen. These were interactive programs:
 a user would push a button on the UI, or select a menu item, something
@@ -188,7 +188,7 @@ our LAN was not permanently connected to any external network. There
 was an occasional connection through a modem and a leased telephone
 line, I heard, but that wasn't part of my day-to-day work.
 
-I was working two jobs at this point: full time software engineer at
+I was working two jobs at this point: full-time software engineer at
 Omnis Group and part-time teaching assistant at the University. I was
 also supposedly continuing my collaboration with prof. Căzănescu, with
 the understanding that I would eventually work towards a doctoral
@@ -262,12 +262,12 @@ leave, thinking that now I would finally have enough time for my
 research work.
 
 I was wrong! My in-laws started to ask me to run errands for them the
-moment I was out from my full-time job: I apparently had too much time
-on my hands. Also, the savings from my high paying gig eventually
+moment I was out of my full-time job: I apparently had too much time
+on my hands. Also, the savings from my high-paying gig eventually
 dried up and we could no longer afford the nice life we had just
 started getting used to, on Ioana's teacher salary and my TA stipend.
-I remember clearly one time I was walking with Ioana on our way to
-home, and we passed by a nice pastry shop with tables outside and we
+I remember clearly one time I was walking with Ioana on our way home,
+and we passed by a nice pastry shop with tables outside and we
 wanted to stop by and have a treat. At the last moment, though, I
 realized I didn't have enough cash with me, and also probably not
 enough at home either. This was way before credit cards became
@@ -287,7 +287,7 @@ science experiment". So we walked away from that movie with a deep
 distrust in banks. Now, this is not to say that nobody had any
 deposits, we did, but the only institution that was available was the
 state-owned Savings House, which offered an interest rate so low that
-one would effectively lose money to inflation on any longterm deposit.
+one would effectively lose money to inflation on any long-term deposit.
 So everyone was hoarding cash instead.
 
 I clearly needed another full-time job, and fast. Hearing me say that,
@@ -303,7 +303,7 @@ weeks to work on various construction sites each year).
 Anyway, I got to the manager's office and he showed me the company
 software suite on his PC. It was a comprehensive set of accounting
 applications they were adapting for the Romanian small businesses, all
-running in text mode, with drop down menus and text-based input forms.
+running in text mode, with drop-down menus and text-based input forms.
 I looked at him and said: "This is good, but nowadays the competition
 has modern GUIs running inside Microsoft Windows. Give me six months
 and I will rewrite one of these applications completely from scratch
