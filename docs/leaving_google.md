@@ -1,4 +1,4 @@
-After we got back from Switzerland, at the end of summer in 2016, our
+After we got back from Switzerland, at the end of the summer of 2016, our
 team went out to celebrate our recent launch of the improved question
 answering system at Cascal, an upscale Spanish cuisine restaurant
 downtown Mountain View. We got seated at a long table in the back of
@@ -61,7 +61,7 @@ were still renting, four years after we sold our house, and the way
 the Bay Area real estate market was trending, we were never going to
 catch up.
 
-So I called Alon and told him I'm in. Now I had the delicate task of
+So I called Alon and told him I was in. Now I had the delicate task of
 announcing my resignation. I grabbed my manager, we went for a walk in
 the beautiful Google campus, and I explained my reasoning. He asked me
 if there was anything he could do to make me stay. There wasn't.
