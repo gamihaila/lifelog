@@ -87,15 +87,14 @@ already on track for Medical School or Law School.
 No honest account about high school could be complete without the
 inevitable crushes. This one is no exception. There were many pretty
 girls in my class and I was admiring several of them from a
-distance. There was one, though, with which I shared the daily commute
-by bus. Her name was Anca, and I was using any opportunity I had to
+distance. There was one, though, who shared my daily bus commute. Her name was Anca, and I was using any opportunity I had to
 talk to her. We would often take the same bus back from school and I
 had her undivided attention. We had enough to talk about without ever
 being awkward: our teachers, class work, exams, the usual topics
 classmates talk about. I was feeling quite at ease around her, she was
 friendly and laughing at my jokes, clearly noticing that I liked
-her. One winter day, after the first snow we lingered in the Cișmigiu
-Garden in a larger group, and has a playful snowball fight. I was
+her. One winter day, after the first snow, we lingered in the Cișmigiu
+Garden in a larger group and had a playful snowball fight. I was
 trying really hard to tackle her with snow, craving any form of
 contact. She was not interested, and shot me an angry look. Another
 girl was pursuing me, laughing and throwing snow at me, but I only had
@@ -105,20 +104,20 @@ Sofia and discovered that their kids had been in the same class in
 high school (we were in college by then). At the time, I was
 completely oblivious.
 
-One of the highlights of the high school life were the birthday
+One of the highlights of high school life was the birthday
 parties: aside from great food and plentiful juices, all of these
-featured dancing in the livingroom, with dim lighting, on slow songs
+featured dancing in the living room, with dim lighting, on slow songs
 known as "blues" (they weren't limited to the proper blues genre, it
 was just a generic name for "slow dance" for us). For me, as for all
 the other unattached boys (the majority), this was the only
-opportunity to hold a girl into my arms for long, blissfull
+opportunity to hold a girl in my arms for long, blissful
 minutes. At one of these parties, I remember I danced the most with a
 former classmate named Mirela, who had transferred to another class in
 eleventh grade. After that party, I couldn't get her out of my mind,
 especially since Anca was still uninterested. I kept obsessing about
 calling her on the phone, except I didn't know her number. Why not
 just talk to her at school, during break, you ask? Well, I didn't have
-the courage to go and approach her on the hallway, I figured I could
+the courage to go and approach her in the hallway, I figured I could
 more easily talk to her on the phone. I knew her last name and, since
 it was an unusual one, I took the phone book at our post office and
 started searching. Luckily, there was only one single entry with her
@@ -128,11 +127,11 @@ and I went straight into my spiel:
 "Hi, Mirela, it's me, George. Hey, I was thinking, would you like to
 go skating with me at the Floreasca Skate Ring?"
 
-"Oh, George, thanks for the invitation, but no, I don't think so.",
+"Oh, George, thanks for the invitation, but no, I don't think so,"
 she replied and continued with a story about having a lot of homework
 or some other excuse, but in a way that left no opening for another
 "date". Having gotten the message, I thanked her and left her alone. I
-was bluffing about the skating, I didn't even know how to skate. Good
+was bluffing about the skating; I didn't even know how to skate. Good
 thing she declined, I would have made a fool of myself on the skate
 ring. I only ever went to the skate ring a few times as a child with
 my cousins in Buzău, holding on to the wall the entire time.
