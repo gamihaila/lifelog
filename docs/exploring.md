@@ -113,7 +113,7 @@ am happy with our friendship the way it is", she said.
 "Oh, George", she said, looking into my eyes, "You aren't anybody's
 second choice. Trust me, you'll find the one you're looking for."
 
-"Thank you, Jenny! Now we can be friends and not worry about it.", I
+"Thank you, Jenny! Now we can be friends and not worry about it," I
 said, and meant it.
 
 Although I was obviously disappointed by her rejection, I appreciated
