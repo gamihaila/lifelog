@@ -1,3 +1,10 @@
+> "Se souviennent-ils de mon passage
+> Les amis de mes tout premiers jours ?
+> Où sont-ils ces enfants de mon âge ?
+> Est-ce qu'ils ont fait un bon voyage ?
+> Que sont devenues mes amours ?"
+>        - Joe Dassin
+
 I was born in Bucharest in June 1967, the second child of the family,
 eight years after my sister Ileana. My father was a university
 professor and my mother was working at a large publishing house as an
