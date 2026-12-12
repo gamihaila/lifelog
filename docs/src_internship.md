@@ -1,7 +1,7 @@
 It was at some point during spring 1999 when a visiting researcher
 from SRC came over to U of T to meet with people from the CS
 department. I'm not sure why, but my PhD advisor sent him to my office
-to talk to me. He asked me what my research was currently, and what I
+to talk to me. He asked me what my current research was, and what I
 was working on during my undergraduate research. He got excited
 hearing me talk about my early work on using abstract algebra to model
 recursive flowcharts, even though he pointed out the disconnect with
