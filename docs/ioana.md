@@ -79,7 +79,7 @@ After the long days in the vineyard, we would congregate in the girls'
 dorm, listen to Alphaville's "Forever Young" on repeat, and just hang
 out, our bond getting stronger every day, despite or rather because of
 all the hardships of communal farm living. In the mornings, one of the
-few performative politically-aligned professors, would wake us up with
+few performative politically-aligned professors would wake us up with
 his portable radio blasting the Radio Romania One news on the
 harvest's wonderful accomplishments as well as the straggler counties,
 ours being one of the latter.
@@ -248,12 +248,27 @@ luck. Anca was always laughing at my jokes, and was clearly aware I
 liked her, but she had never given me much attention. Not wanting her
 to feel left out, I went next to her by the window and started
 talking, asking her about her college, innocent chit-chat. She was
-much more friendly and open to me now, I was noticing. I would find
-out later that someone saw us together and told Ioana. At the time we
-were just having a good time, oblivious to any drama. After a few
-minutes of reminiscing about high school, we left the window and I
-continued my rounds in the apartment, alone. Eventually I made it to
-my parents' bedroom (they had left us alone for the party), and
+much more friendly and open to me now, I was noticing. Eventually, we
+finished talking and left that window.
+
+I went to my room and I sat down on the couch, next to Ioana and took
+her hand with my left hand. Anca followed me, sat down next to
+me. Before long, while laughing and talking animatedely, she took my
+right hand into hers. Now I was sitting between them, and counting the
+seconds before Ioana would notice. It didn't take long. Ioana kept the
+appearances for a few more minutes, pretending nothing happened, then
+got up and left, composed. I lingered a few more minutes with Anca,
+flattered by her sudden attention, while everyone else was busy
+playing computer games on my Spectrum. Anca continued to flirt with me
+openly. To this day, I don't understand why. My best attempt of an
+explanation is that now that she saw me with a girlfriend I became
+much more interesting to her than before. Or maybe she just enjoyed
+the thrill of pulling me away from Ioana, for fun, just because she
+could. 
+
+After a few more minutes of reminiscing about high school, I got up
+and continued my rounds in the apartment, alone. Eventually I made it
+to my parents' bedroom (they had left us alone for the party), and
 towards their balcony. In the balcony, Marius, one of my close friends
 from high school was kissing Ioana! When they saw me, they stopped,
 and Ioana started making excuses, how she saw me with my former crush,
@@ -268,3 +283,7 @@ was angry at him in the moment, but after some more thinking I started
 to consider that he may be onto something, especially since I knew he
 had had a lot more experience with girls than me.
 
+I was hurt, and when I told my mom, she was outraged. It goes without
+saying that nothing came of Anca's brief flirtation with me. After the
+party she went on vacation with her parents and I never saw her
+again. I don't even think I tried to call her.
