@@ -57,7 +57,7 @@ MapReduce class and it was time to test it. I asked a teammate if I
 can test it on some sample data, and he looked at me surprised and
 said:
 
-"Why bother with sample data, just run it on the whole Web corpus.".
+"Why bother with sample data, just run it on the whole web corpus.".
 
 "Wouldn't that take a long time?", I asked.
 
@@ -97,7 +97,7 @@ query on my Android phone "Who are the four Beatles?" on google.com
 and I saw the results prominently shown on the top of the results
 page!
 
-After that initial launch euphoria passed though, I was confronted
+After that initial launch euphoria passed, though, I was confronted
 with an unexpected bump in the road: my manager told me that the level
 I had been hired at was provisional, as all new hires need to go
 through a "leveling process" which is the same as a regular promotion
