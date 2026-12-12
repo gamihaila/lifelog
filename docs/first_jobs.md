@@ -266,7 +266,8 @@ moment I was out of my full-time job: I apparently had too much time
 on my hands. Also, the savings from my high-paying gig eventually
 dried up and we could no longer afford the nice life we had just
 started getting used to, on Ioana's teacher salary and my TA stipend.
-I remember clearly one time I was walking with Ioana on our way home, and we passed by a nice pastry shop with tables outside and we
+I remember clearly one time I was walking with Ioana on our way home,
+and we passed by a nice pastry shop with tables outside and we
 wanted to stop by and have a treat. At the last moment, though, I
 realized I didn't have enough cash with me, and also probably not
 enough at home either. This was way before credit cards became
