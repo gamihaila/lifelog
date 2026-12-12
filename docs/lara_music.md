@@ -19,7 +19,8 @@ like that could ever be mine. The first non-Romanian girl I ever
 dated. And the last, come to think of it.
 
 In my Toronto years with Lara, we were constantly listening to
-Classical FM 96.3 Toronto in my apartment. On more than one occasion, we would lie in bed after lunch together,
+Classical FM 96.3 Toronto in my apartment. On more than one
+occasion, we would lie in bed after lunch together,
 listening to the beautiful Romantic-era pieces and tearing up in each
 other's arms. It was so beautiful. I'm tearing up just remembering it.
 
@@ -39,7 +40,9 @@ I would gradually find out the struggles she's been through in her
 life. Like many Native American people, she explained to me, she had
 extra challenges around alcohol, since her people did not build up a
 resistance like the Europeans did. Her entire family had struggled
-with addiction at one point or another, and its members were at different stages of recovery. Lara herself had given up alcohol just a few years before I
+with addiction at one point or another, and its members were at
+different stages of recovery. Lara herself had given up alcohol just
+a few years before I
 met her, and was regularly attending AA meetings ever since. She also
 attended other addiction recovery support meetings, as addiction never
 seemed to be confined to one single aspect. Most often she would
