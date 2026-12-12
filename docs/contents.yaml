@@ -17,6 +17,9 @@ chapters:
   - file: childhood.md
     title: Childhood
 
+  - file: middle_school.md
+    title: Middle School
+
   - file: high_school.md
     title: High School 
 
