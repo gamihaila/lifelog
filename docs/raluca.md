@@ -58,7 +58,7 @@ anything and just go with the flow.
 In the days that followed we met a few more times, and then Raluca
 suggested we have a little vacation 
 together. Ioana's father was super nice and lent me his car, he still
-considered me family even after Ioana left. I was excited to spend more time with her instead of wallowing in self pity. She was funny, easy-going, and cute, reminding me of Elena. Most importantly, she wanted to get to know me too. 
+considered me family even after Ioana left. I was excited to spend more time with her instead of wallowing in self-pity. She was funny, easy-going, and cute, reminding me of Elena. Most importantly, she wanted to get to know me too. 
 
 So I took my ex-father-in-law's old Oltcit car and we drove to Sinaia
 for a day trip. We took the cable car up the mountain and took a few
@@ -90,7 +90,7 @@ discovering and mentally filing differences in our tastes.
 
 Once we reached Mamaia, we checked into our hotel, and went out for
 dinner and then we went dancing in a club. I remember very vividly how
-we danced on Madonna's Isla Bonita, while my mind was racing with
+we danced to Madonna's *La Isla Bonita*, while my mind was racing with
 nervousness about spending our first night together. However, as soon
 as we got back to our room, Raluca put on a face mask and asked me to
 stay away. With her face mask she was the opposite of enticing. She
@@ -98,7 +98,7 @@ made it quite clear that she didn't want to rush into anything just
 yet, and I didn't insist much, part of me relieved of the pressure. We just went to sleep in separate beds.
 
 The next morning we went to the beach, but even there we didn't
-actually have much to say to each other. When lunch time came, she
+actually have much to say to each other. When lunchtime came, she
 said she wasn't hungry and I just went to a restaurant by myself. 
 
 We spent one more night in separate beds and then we drove back to
