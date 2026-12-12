@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 12, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>University &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  /* Markdown blockquotes in chapters are rendered as epigraphs. */
+  .chapter blockquote {
+    max-width: 82%;
+    margin: 2.2em auto 2.5em;
+    padding: 0;
+    border: 0;
+    color: var(--muted);
+    font-size: .9em;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .chapter blockquote p {
+    margin: 0 0 .35em;
+    text-align: center;
+    hyphens: none;
+  }
+  .chapter blockquote p:last-child { margin-bottom: 0; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="05-army.html">&larr; Military Service<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="07-ioana.html">Meeting Ioana &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>University</h1>
+<p>Finally, after spending nine months in the Army, it was time to start
+college, an Informatics (Computer Science) major in the Mathematics
+department of the University of Bucharest.</p>
+<p>I, of course, didn&rsquo;t have the faintest idea what kind of work I would
+be doing after graduating—perhaps some coding in a state-run data
+center, still better than being sent to teach math in some remote
+village. This was 1986 Romania, and I still hadn&rsquo;t seen an actual
+computer, much less run any code on it. All the programs I had written
+so far were handwritten on paper and &ldquo;executed&rdquo; by hand, by tracing
+them.</p>
+<p>My first contact with an actual computer was in my freshman year at
+university, by typing my Fortran programs on a punch card machine and
+submitting a stack of cards to an operator, then waiting for a
+printout the next day. That really forced one to think hard before
+writing any code. Around junior year, we finally got access to VT100
+terminals where we could actually edit and execute our programs. We
+were also introduced to the C programming language around the same
+time. What kinds of problems were we coding? Mostly math-inspired:
+linear algebra, graph algorithms, recursive algorithms—standard stuff.
+Nothing related to any real-world problems. Still, for me it was fun,
+and a definite improvement over punch cards.</p>
+<p>Then came the opportunity to buy a personal computer. ZX Spectrum
+computers were being sold on the black market in the dorms for 15,000
+lei, which was a lot of money (about four months&rsquo; salary for my
+parents). It came without a monitor, so we bought a cheap TV and
+installed it in my bedroom. External storage was on cassette tapes, so
+I could use my radio-cassette recorder to save and load my programs.
+It came preloaded with a BASIC interpreter, and it was also possible
+to load a Pascal compiler from a tape. It also had games. I spent many
+hours playing the games but also trying to replicate some with my own
+BASIC programs. For example, I implemented Slippery Sid (aka Snake)
+using the queue data structure that we had just learned, and Tetris,
+using the matrix that represents rotation by 90 degrees. I also
+implemented a Pentomino tiling program using recursion for a radio
+challenge to find the most ways to fill a P-pentomino scaled 3× with
+unique pentominoes. When we were taught the Simplex algorithm for
+linear programming problems in the Operations Research course, I
+implemented it on my Spectrum and submitted it. My professor liked it
+so much that he exempted me from the midterm!</p>
+<p>In the first semester of junior year we had a class on theoretical
+computer science taught by a very non-conformist professor. His name
+was Virgil Căzănescu. He was quite a character, chain smoking in class
+(was that allowed, probably not, but he didn&rsquo;t seem to care). His
+general demeanor was exactly like what you&rsquo;d imagine an eccentric
+mathematician to be, a figure larger than life. Not only was he
+brilliant, he had an uncanny ability to explain complicated concepts
+in a very accessible manner. His love for mathematics was deeply
+contagious, you could tell right away he really cared about his
+subject, more than anyone else. A few weeks into the class, we had an
+intersession for practical training, which was meant to give us
+unstructured time to experiment with programming on the mainframe
+computer in the lab. He used this opportunity to recruit potential
+students for undergraduate research projects. He was very open about
+it: at the beginning of the intersession period, he asked out loud
+from his desk:</p>
+<p>&ldquo;Who are the top three students in order of the university admission
+score?&rdquo;</p>
+<p>We all knew exactly the order of the top scores in the class, so three
+of us raised our hands.</p>
+<p>&ldquo;Come over here, I want to show you what I&rsquo;m working on.&rdquo;</p>
+<p>And just like that, we took three chairs next to him at his desk and
+he proceeded to introduce us into his research on expressing logical
+flowcharts using algebraic expressions which could be rewritten and
+reasoned about in a formal way. We all listened to his first few
+private lectures, but after a couple of weeks the other two students
+had lost interest and I was left alone with him. I have to be
+perfectly honest that I didn&rsquo;t completely understand all the technical
+details of his formalism, but I got enough of the intuition of what he
+was attempting to be able to ask good questions. After a few such
+interactions, he started inviting me to his home to work together on a
+paper.</p>
+<p>He lived in a high-rise apartment building, just like everyone else,
+in a pretty cramped three-bedroom apartment with his wife and two
+young sons. He had turned one of the bedrooms into his office, with a
+large desk in the middle of the room, and bookshelves all around,
+chock full of math books, on the shelves and his desk, and many stacks
+of books on the floor. I didn&rsquo;t find that particularly unusual, it was
+just like my dad&rsquo;s desk area. His wife would drop in and bring us
+coffee and home-baked cookies, and then retreat in silence. We would
+sit hunched over papers for hours, with me trying to follow what we
+were doing, mostly serving as a sounding board for him, forcing him to
+spell out any parts that were not sufficiently justified in the
+proofs. It was quite thrilling for me to be taken seriously as an
+apprentice researcher, even if I didn&rsquo;t have the full background
+needed to advance the theory. It was in his crammed office I first
+heard of Category Theory and how it could be used as a common
+framework for many areas of Mathematics, including the formal study of
+computer programs. It really felt like he was holding my hand into a
+wonderful hidden world lying behind the everyday reality.</p>
+<p>You can imagine my reaction when, a few months later, prof. Căzănescu
+walked into the classroom and emphatically dropped a bound preprint
+paper onto my desk, in front of the entire class, with our names on
+the cover, entitled &ldquo;Infinite Flowchart Schemes&rdquo;. It was my very first
+publication. Actually, not quite a peer-reviewed publication, a
+preprint published by the Mathematics Institute of the Romanian
+Academy of Sciences, but still. We immediately submitted it to a
+journal and a few months later it was published<sup id="fnref:8-1"><a class="footnote-ref" href="#fn:8-1">1</a></sup>.</p>
+<p>At the time it was incredibly motivating for me, and building into my
+fantasy of one day working as a computer scientist, and possibly
+pursuing an academic career. I was conflicted though, simultaneously
+pulled into more practical software engineering and theoretical
+computer science. It was a time of figuring out what I wanted to do,
+and it was confusing.</p>
+<p>On the one hand I truly enjoyed the thrill of seeing my programs come
+to life: I would type words and my words would literally give birth to
+whatever world I imagined.</p>
+<p>&ldquo;In the beginning was the Word, and the Word was with God, and the
+Word was God&rdquo;<sup id="fnref:8-2"><a class="footnote-ref" href="#fn:8-2">2</a></sup></p>
+<p>It is hard to describe this feeling to anyone who hasn&rsquo;t ever written
+a computer program from scratch. Alone in front of the blank TV screen
+with just a blinking cursor, I could build whatever I wanted and it
+would materialize in front of my eyes, I could interact with it,
+refine it, improve it, perfect it! Having instant feedback for my
+attempts was intoxicating, after struggling with a deck of punched
+cards and waiting to get the printout the next day from the computer
+lab operator.</p>
+<p>On the other hand, imagining the abstract mathematical objects of
+category theory and trying to build an intuition starting from
+incomplete information was a different kind of fun: less immediate,
+more vague, more challenging. I had a clear realization that in order
+to get good at this I would have to immerse myself completely in an
+endless pit of mathematical knowledge, and I didn&rsquo;t have the
+confidence I could do it. I wasn&rsquo;t even sure I wanted to give up
+everything else to get good at this.</p>
+<p>There is, of course, a bit of similarity between a Math article and a
+computer program. Let me explain what I mean: both are structured in a
+modular way, each piece becoming a building block for the next. In a
+Math article, one starts from axioms, then gives some definitions,
+proves some lemmas and propositions, and finally uses all the
+preliminary results in the proof of the main theorem. In a computer
+program one starts from the basic constructs of the programming
+language, numbers, variables, and the specific syntax and semantics of
+the language; then introduces some definitions of data structures,
+implements some helper functions for simple operations, then
+references these functions in the implementation of more complex
+procedures, and finally assembles all that into a main program which
+calls the complex procedures to achieve the desired computation. In a
+math paper one can refer to existing theorems proven by others in
+other papers; in a computer program one can refer to existing
+procedures and data structures implemented by others and made
+available in programming libraries. We all stand on the shoulders of
+giants, rarely building anything truly from scratch. The difference is
+that when implementing a computer program one can see immediately if
+the program works or not, or where it fails, and can iterate on fixes
+until one is reasonably sure the program is correct. When writing a
+math article, the mathematician doesn&rsquo;t have this luxury. Nobody
+spells out every single step down to the axioms, and it is easy to
+skip steps that appear obviously true but are actually incorrect.
+Happens to the best of them, even to Andrew Wiles when he proved
+Fermat&rsquo;s Last Theorem. I find that deeply unsettling and in retrospect
+it seems to have played a big role in my career choices.</p>
+<p>I would only fully resolve this conflict some twenty years later, but
+let&rsquo;s not jump ahead.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:8-1">
+<p>Virgil E. Cazanescu, George A. Mihaila. Partial flowchart
+schemes, In Studii si Cercetari Matematice, 43, 1-2, pp.11-23, 1991&#160;<a class="footnote-backref" href="#fnref:8-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8-2">
+<p>John 1:1.&#160;<a class="footnote-backref" href="#fnref:8-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="05-army.html">&larr; Military Service<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="07-ioana.html">Meeting Ioana &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 12, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>

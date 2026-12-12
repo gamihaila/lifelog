@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 12, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>High School &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  /* Markdown blockquotes in chapters are rendered as epigraphs. */
+  .chapter blockquote {
+    max-width: 82%;
+    margin: 2.2em auto 2.5em;
+    padding: 0;
+    border: 0;
+    color: var(--muted);
+    font-size: .9em;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .chapter blockquote p {
+    margin: 0 0 .35em;
+    text-align: center;
+    hyphens: none;
+  }
+  .chapter blockquote p:last-child { margin-bottom: 0; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="03-middle_school.html">&larr; Middle School<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="05-army.html">Military Service &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>High School</h1>
+<p>My first encounter with Computer Science was in high school, in my
+junior year, if I&rsquo;m not mistaken, so around 1983. It was during a
+class called Mathematics Applied to Computing Technology. It was there
+that I first learned about flowcharts as a way of designing an
+algorithm. I remember what attracted me was the possibility of
+teaching a machine how to solve math homework problems like finding
+the solutions of a quadratic equation: how to systematically treat
+each case and always find the solutions or determine that no solution
+existed. This was one of the types of exercises I had to do so many
+times for homework in the past, and it was great to see an algorithm
+that automatically solved this problem for all possible cases.</p>
+<p>Later, I remember, we were given an assignment to come up with an
+algorithm for sorting a list of numbers, without actually being shown
+any in class. Needless to say, my &ldquo;algorithm&rdquo; was a complete mess that
+probably didn&rsquo;t do the job, but it was so convoluted that it was hard
+for anyone to reason their way through it and decide what it did!
+After struggling through this assignment on our own, we were of course
+shown a few of the easy and inefficient solutions, and I believe we
+even proved their correctness formally, with invariants, using
+induction!</p>
+<p>I remember that before this class, I was quite unsure which path to
+take, oscillating between electronics, theoretical physics, and pure
+mathematics. The electronics path was quickly dismissed after I tried
+(and failed) to build a radio receiver from a kit. In my defense, the
+instructions were in Russian, but still. Theoretical physics would
+probably involve working at a nuclear reactor research facility, and I
+was not sure how safe that was. So pure mathematics stayed as an
+option, but I didn&rsquo;t see myself becoming a professional mathematician
+and I wasn&rsquo;t fond of teaching.</p>
+<p>After this Applied Math class, though, my interest was piqued and I
+started seeing how I could maybe pursue a degree in computing. At the
+time, there were three options for computing degrees in Romania:
+Electronics and Automatics (in the Polytechnics University) — with a
+heavy focus on hardware; Cybernetics (in the Economics Academy); and
+Mathematics-Informatics (in the Mathematics department of the
+University of Bucharest). Out of the three, I felt closest to
+Informatics: as the radio receiver failure showed, I should stay away
+from hardware; I despised Economics; and I liked Math. Plus, I was
+reasoning that mistakes in programming can always be fixed, unlike
+frying electronic components.</p>
+<p>It wasn&rsquo;t easy to pick between Mathematics and Physics, though. I had
+a very good private tutor for Physics, a full professor at the
+Polytechnics Institute, who was coming to our apartment twice a week
+for a two-hour session each time. We would both sit down at the table
+in my bedroom and go over various topics from the high school
+curriculum, each time getting considerably beyond the textbook. He had
+a talent to appeal to my intuition analyzing everyday situations. He
+would dictate to me problems he invented on the spot, and I remember
+eagerly extracting the essential components of each problem. His
+favorites were scaffolding structures for which I had to calculate how
+gravity was decomposed over the various beams. As we were
+simultaneously covering vector spaces in Math, I found these problems
+particularly engaging. When we got to Electricity and modeling cathode
+tubes, he asked me to draw the curve that would be described by the
+electron beam with a sine signal of period T on the x axis and another
+sine signal with period T/2 on the y axis. A beautiful figure-eight
+shape emerged. He then told me that this was one of the many Lissajous
+figures. Later on, in the lab I was able to actually generate those on
+the school oscilloscope and show them to my classmates. Enormously
+satisfying to see these figures in real life.</p>
+<p>Around the same time, I had another obsession running in parallel:
+photography. I had an old Russian camera, and what fascinated me was
+the developing process. My father had a Soviet-made enlarger sitting
+around, and I claimed it along with the only room in the apartment
+that could be made completely dark: the bathroom. Black and white
+materials were all I worked with; the paper and chemicals were
+affordable and easy to find in stores. Developing the film, letting it
+dry, then projecting the image on photographic paper, watching it
+appear in the developer tray. It was fascinating.</p>
+<p>My subjects were mostly schoolmates, especially the girls in our
+class. I was handing out prints for free until our homeroom teacher
+noticed and suggested I charge enough to cover my costs. It had not
+occurred to me, but sure, why not. I set the price at one leu per
+print, roughly twenty-five cents today. Not much, but it added up. I
+still have many of those prints in a box somewhere.</p>
+<p>I did not feel bad about charging them. They were mostly from well-off
+families, already on track for Medical School or Law School.</p>
+<p>Every year we were taken off of regular classes for &ldquo;volunteering&rdquo;,
+the quotes are needed because it was mandatory. The official term for
+it was &ldquo;patriotic labor&rdquo;. Some of it was working on a construction
+site, helping to clear construction debris or move bricks. One of
+these sites was the new Bucharest Hotel which was being built right
+next to our high school building, on Calea Victoriei. In the fall
+periods we had to go help with the harvest, in one of the villages
+surrounding the capital. I remember one of these vividly, when we were
+picking corn in the Otopeni village, right next to the international
+airport. The corn was a black variety used for popcorn. Of course we
+all brought some home and made delicious popcorn. But the most
+interesting part was watching the planes take off and land right over
+our heads, at very low altitude. None of us had ever flown on a plane
+anywhere, much less to the far countries we knew these planes were
+coming from. &ldquo;One day, I will be in a plane, going to a far land,
+too&rdquo;, I clearly remember thinking. That memory stayed with me after
+all these years, resurfacing every time I fly back to Bucharest
+Otopeni, looking down at the corn fields.</p>
+<p>The last year of high school came soon enough, and with it the looming
+university admissions exam. By now I was used to preparing for Math
+exams, after the high school admission and another exam before 11th
+grade, the so-called &ldquo;Treaptă&rdquo; (threshold) exam which I had passed
+with a perfect score. In fact, that last exam gave me so much
+confidence that I told my parents that I no longer needed a tutor,
+especially since my previous tutor was specialized in lower grades
+math only. Bad mistake! In eleventh grade we got a new Math teacher, a
+recent graduate from the University of Bucharest, a brilliant
+mathematician but a terrible instructor. Bad timing because
+eleventh-grade math was Introduction to Analysis, a markedly harder
+subject than any of the preceding ones. With my teacher&rsquo;s inexperience
+and my own overconfidence the net result was that I failed the first
+midterm exam. Seeing this, my parents immediately hired a new tutor
+for me, a researcher from the Math Institute, no less.</p>
+<p>With his help I got over that bump and started an intensive exam
+preparation, consisting in working through each and every exercise in
+all the high school text books, from 9th grade Algebra, 10th grade
+Trigonometry, 11th grade Intro to Analysis, and 12th grade Elements of
+Abstract Algebra! On top of that, my parents bought all the Ministry
+of Education official publications with the past twenty years
+university admission exams, and every Saturday and Sunday morning I
+would sit down at my desk with a clock for exactly three hours and
+work through one exam at a time, carefully writing each solution with
+formal explanations of my work in the format expected at the exam,
+simulating the exam conditions faithfully. No breaks, no distractions,
+no rushing through the easy problems, nothing. My tutor would then
+grade each of my complete exams paying extra attention to the format,
+guiding me through the proper conventions for math prose. Finally, in
+the last few months before the exam, the Math Department in the
+University of Bucharest was offering free exam preparation every
+Sunday morning, in a large amphitheater, led by the same university
+professors who were going to grade our written admission tests. I
+registered for those and attended regularly, never missing any. The
+professors would write typical exam problems on the huge blackboards
+and invite us to solve them in front of our peers, guiding us whenever
+we needed help and helping us polish the solutions. As an ambitious
+high school student, eager to prove myself, I volunteered to solve
+problems on the blackboard almost every time. It was wonderful!</p>
+<p>Finally, the admission exam days came. For the Mathematics-Informatics
+major the exam was the same as for pure Mathematics, a three-day
+affair, each one with a three-hour exam, for Algebra, Analysis, and
+Trigonometry. I was ready! However, just a few days before the exam I
+caught a cold, so I walked into the first exam with a fever and brain
+fog. That didn&rsquo;t matter, as soon as I opened the sealed envelope with
+the problems I forgot all about the fever and I proceeded to write
+down the solutions in the manner I had prepared for all the past
+months. Same for the second day. By the third day, the fever had
+subsided significantly, and so had the brain fog, so it was a breeze
+going through the exam, which consisted of problems of the exact same
+kind as the ones I had been drilling all this time, no surprises.</p>
+<p>Once the exam was over, I went home and waited for the results. It
+took about a week for the grading to be complete. Every day, anxious
+students, parents and relatives would go to the poster board outside
+the University to check if the results were ready, even though we were
+told to wait at least a week. I didn&rsquo;t go, I figured I&rsquo;d find out when
+the results became available, no point going too early. However, one
+day one of my aunts went there and fought her way close to the freshly
+posted results, in a sea of anxious people. When she got close enough
+to read, she started reading from the bottom of the list (the list was
+in descending order by score), read the entire list, and after
+finishing the entire list she started crying. The nice people close to
+her thought to console her: &ldquo;Don&rsquo;t cry, lady, it&rsquo;s OK, your kid can
+try again and will eventually get in, don&rsquo;t lose hope!&rdquo;. To which my
+dear aunt managed to answer, sobbing profusely: &ldquo;No, it&rsquo;s not that,
+he&rsquo;s in the first position on the list!&rdquo; Turns out I had passed the
+exam with a perfect score, which placed me at the top of the list,
+despite the fever.</p>
+<p>That summer, after the admission results came, I was basking in the
+glory of my new status, as a college-bound kid. My childhood best
+friend Marian had also been admitted at the Polytechnics Institute,
+and we were both oozing confidence. I remember we went together to the
+beach, with my dad, the three of us sharing a hotel room. One late
+afternoon, at the beach, we spotted two girls our age that were
+walking together. Marian, being the braver one, pointed to them and
+suggested we go talk to them. We briefly agreed which one each of us
+to go after, and then he went first and started talking to &ldquo;his girl&rdquo;.
+The other girl stayed behind a few steps, and I approached her,
+affecting a genuine curiosity:</p>
+<p>&ldquo;I wonder where do they know each other from, what do you think? Which
+high school do you go to?&rdquo;</p>
+<p>&ldquo;Oh, we&rsquo;re from Bucharest, from a small high school at the outskirts
+of town&rdquo;, she said, friendly enough.</p>
+<p>As the ice was officially broken, I started bragging to her how we
+just passed the university admission exam and which majors we were
+pursuing.</p>
+<p>&ldquo;Oh, we&rsquo;re just going into the twelfth grade&rdquo;, she said sheepishly.</p>
+<p>&ldquo;Do you girls want to go with us to Luna Park and try the roller
+coasters there?&rdquo;, Marian offered.</p>
+<p>&ldquo;Sure, that sounds like fun!&rdquo;, they both agreed in unison.</p>
+<p>So, after dinner we went to their hotel to pick them up. They were
+waiting in the lobby for us at the agreed time. We were brimming with
+confidence.</p>
+<p>We spent the whole evening together at the amusement park, going in
+all the rides, eating cotton candy, holding each other tight during
+the scary roller coaster ride, and just having a good time together. I
+was anxiously waiting to see &ldquo;my girl&rdquo; again the next days, but they
+didn&rsquo;t show up anymore, perhaps their parents didn&rsquo;t let them hang out
+with strangers, who knows. Even though nothing came out of this
+encounter, I still have fond memories of my first &ldquo;conquest&rdquo; since
+middle school.</p>
+<p>A few weeks after, I had my first trip out of the country. My dad had
+been invited by the University of Sofia for some summer program, and
+my mom and I accompanied him. We went there by train, in a sleeper
+car. I remember that we crossed the border at night, and we spent
+quite a bit of time there for the customs control. The border looked
+and sounded positively terrifying: strange commands were called from
+the loudspeakers, in Bulgarian, and armed soldiers were watching the
+train. At one point, a Bulgarian customs officer came into our
+compartment to inspect our papers and ask about what we were bringing
+over the border.</p>
+<p>&ldquo;Nothing to declare&rdquo;, my father said, in perfect Bulgarian.</p>
+<p>&ldquo;What&rsquo;s this?&rdquo;, the officer said, pointing at the Sony Walkman my mom
+bought for me from a colleague at work with relatives abroad.</p>
+<p>&ldquo;It&rsquo;s my son&rsquo;s cassette player&rdquo;, my dad answered.</p>
+<p>&ldquo;Can I try it?&rdquo;, the officer asked, clearly impressed.</p>
+<p>&ldquo;Sure!&rdquo;, my father said and gave it to him.</p>
+<p>The officer pressed Play and listened for a few minutes to my Michael
+Jackson pirated cassette my friend Marian copied for me from an
+original tape smuggled into the country by a friend of a friend. Then
+he wrote an official document attesting that we had crossed the border
+with this and that we were expected to have it on our way back.</p>
+<p>&ldquo;No worries&rdquo;, I was thinking, &ldquo;there&rsquo;s no way I&rsquo;m parting with my
+Walkman&rdquo;.</p>
+<p>The visit to Bulgaria was an eye opener: even though this was a
+socialist country just like ours, it was way more developed and
+modernized, with well maintained freeways, clean restaurants and
+better stores. I remember seeing Western music in the state music
+stores, something that was unheard of in Romania. I even bought a
+couple of Rod Stewart LPs there. The apartment we were staying in was
+very nice, it was a university-owned place for visiting researchers,
+and had access to a closed-circuit grocery store, just like the
+Communist leaders had in Romania. I quickly discovered a new favorite
+drink, Orange Schweppes. On the streets, though, try as I might, I
+never saw any good-looking Bulgarian girl, none as pretty as my
+compatriots.</p>
+<p>In the apartment I found a copy of Goethe&rsquo;s &ldquo;Sorrows of Young
+Werther&rdquo;, and I read the whole book while I was there. I was also
+killing time by playing with a typewriter that was installed there,
+even though it had Slavonic letters. I was somehow fascinated with
+keyboards from childhood, typing on them every chance I got whenever I
+found one in my parents&rsquo; friends&rsquo; apartments. By then I had already
+learned Fortran and I was trying to type programs on that Bulgarian
+typewriter, for fun.</p>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="03-middle_school.html">&larr; Middle School<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="05-army.html">Military Service &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 12, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>

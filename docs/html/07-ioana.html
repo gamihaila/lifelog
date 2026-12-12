@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  try {
+    var p = JSON.parse(localStorage.getItem("lifelog-prefs") || "{}");
+    var d = document.documentElement;
+    ["theme", "font", "size", "width", "leading", "align"].forEach(function (k) {
+      if (p[k]) d.setAttribute("data-" + k, p[k]);
+    });
+  } catch (e) {}
+})();
+</script>
+<meta name="author" content="George A. Mihaila">
+<meta name="dcterms.date" content="June 18, 2026">
+<meta name="dcterms.modified" content="December 12, 2026">
+<meta name="copyright" content="George Andrei Mihaila">
+<title>Meeting Ioana &mdash; From Bucharest to California</title>
+<style>
+  :root {
+    --bg: #f6efd8;
+    --paper: #f6efd8;
+    --ink: #3a3226;
+    --muted: #9c8f74;
+    --accent: #7c5c3b;
+    --rule: #e8dfc4;
+    --font: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+    --size: 22px;
+    --width: 720px;
+    --leading: 1.5;
+  }
+  /* Reader display options. The defaults above are the original design;
+     a small script (see PREFS_SCRIPT / SETTINGS below) sets these
+     data-* attributes on <html> from the reader's saved choices. */
+  html[data-theme="paper"] {
+    --bg: #fdfdf8; --paper: #fdfdf8; --ink: #2e2c26;
+    --muted: #8a8574; --accent: #7c5c3b; --rule: #e4dfcd;
+  }
+  html[data-theme="sepia"] {
+    --bg: #eee1c6; --paper: #eee1c6; --ink: #46351d;
+    --muted: #a1895e; --accent: #8a5a2b; --rule: #dcc99e;
+  }
+  html[data-theme="dark"] {
+    --bg: #201d18; --paper: #201d18; --ink: #e7ddc8;
+    --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
+    color-scheme: dark;
+  }
+  html[data-font="palatino"] {
+    --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  }
+  html[data-font="sans"] {
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-size="s"] { --size: 19px; }
+  html[data-size="l"] { --size: 25px; }
+  html[data-size="xl"] { --size: 28px; }
+  html[data-width="narrow"] { --width: 620px; }
+  html[data-width="wide"] { --width: 880px; }
+  html[data-leading="compact"] { --leading: 1.4; }
+  html[data-leading="relaxed"] { --leading: 1.75; }
+  html[data-align="left"] .chapter p { text-align: left; hyphens: none; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    line-height: var(--leading);
+    font-size: var(--size);
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 28px 6vh;
+  }
+
+  header.title-page {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 12vh 32px 8vh;
+    text-align: center;
+  }
+  header.title-page .cover {
+    max-width: 320px;
+    width: 60%;
+    height: auto;
+    border-radius: 4px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.28);
+    margin-bottom: 40px;
+  }
+  header.title-page h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin: 0 0 .4em;
+    font-weight: 600;
+    letter-spacing: .5px;
+  }
+  header.title-page .author {
+    font-size: 1.2rem;
+    color: var(--muted);
+    font-style: italic;
+    margin: 0;
+  }
+  header.title-page .cover-credit {
+    font-size: .8rem;
+    color: var(--muted);
+    margin: -32px 0 40px;
+  }
+
+  section.dedication {
+    max-width: var(--width);
+    margin: 0 auto;
+    padding: 4vh 32px 8vh;
+    text-align: center;
+    font-style: italic;
+    color: var(--muted);
+  }
+
+  nav.toc h2 {
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--rule);
+    padding-bottom: 16px;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  nav.toc ol { list-style: none; margin: 0; padding: 0; }
+  nav.toc li a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 11px 8px;
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+  }
+  nav.toc li a:hover { background: rgba(124,92,59,.06); text-decoration: none; }
+  nav.toc .toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    min-width: 1.8em;
+    text-align: right;
+    font-size: .95rem;
+  }
+  nav.toc .toc-title { flex: 1; }
+
+  nav.backmatter {
+    text-align: center;
+    margin-top: 2.5em;
+    padding-top: 1.4em;
+    border-top: 1px solid var(--rule);
+  }
+  nav.backmatter a { margin: 0 14px; white-space: nowrap; }
+
+  .chapter h1 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin: 0 0 .9em;
+  }
+  .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
+
+  /* Markdown blockquotes in chapters are rendered as epigraphs. */
+  .chapter blockquote {
+    max-width: 82%;
+    margin: 2.2em auto 2.5em;
+    padding: 0;
+    border: 0;
+    color: var(--muted);
+    font-size: .9em;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .chapter blockquote p {
+    margin: 0 0 .35em;
+    text-align: center;
+    hyphens: none;
+  }
+  .chapter blockquote p:last-child { margin-bottom: 0; }
+
+  nav.pagenav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    margin-bottom: 2em;
+    border-bottom: 1px solid var(--rule);
+    font-size: .9rem;
+  }
+  nav.pagenav.bottom {
+    border-bottom: none;
+    border-top: 1px solid var(--rule);
+    margin: 3em 0 0;
+  }
+  nav.pagenav .prev { text-align: left; }
+  nav.pagenav .home { text-align: center; white-space: nowrap; }
+  nav.pagenav .next { text-align: right; }
+  nav.pagenav .disabled { color: var(--muted); opacity: .5; }
+  nav.pagenav small { display: block; color: var(--muted); font-size: .8rem; }
+
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: .8rem;
+    padding: 4vh 32px 8vh;
+  }
+  footer .revision { margin-top: .4em; }
+
+  @media (max-width: 600px) {
+    :root { --size: 21px; }
+    html[data-size="s"] { --size: 18px; }
+    html[data-size="l"] { --size: 24px; }
+    html[data-size="xl"] { --size: 27px; }
+    header.title-page h1 { font-size: 2rem; }
+    .page { padding-left: 22px; padding-right: 22px; }
+    .chapter h1 { font-size: 1.8rem; }
+  }
+
+  /* Reading-settings control (see SETTINGS below). */
+  .reader-settings {
+    position: fixed; right: 18px; bottom: 18px; z-index: 50;
+    font-size: 15px; line-height: 1.35;
+  }
+  .rs-toggle {
+    width: 46px; height: 46px; border-radius: 50%;
+    border: 1px solid var(--rule); background: var(--bg);
+    color: var(--accent); font-family: var(--font); font-size: 17px;
+    cursor: pointer; box-shadow: 0 4px 18px rgba(0,0,0,.18);
+  }
+  .rs-panel {
+    position: absolute; right: 0; bottom: 56px; width: 248px;
+    background: var(--bg); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 10px;
+    box-shadow: 0 12px 40px rgba(0,0,0,.25); padding: 14px 16px;
+  }
+  .rs-panel h2 {
+    font-size: .78rem; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 10px; font-weight: 600;
+  }
+  .rs-group { margin-bottom: 12px; }
+  .rs-group .rs-label { display: block; color: var(--muted);
+    font-size: .8rem; margin-bottom: 5px; }
+  .rs-opts { display: flex; flex-wrap: wrap; gap: 6px; }
+  .rs-opts button {
+    border: 1px solid var(--rule); background: transparent;
+    color: var(--ink); border-radius: 999px; padding: 4px 11px;
+    font: inherit; font-size: .85rem; cursor: pointer;
+  }
+  .rs-opts button[aria-pressed="true"] {
+    background: var(--accent); border-color: var(--accent); color: var(--bg);
+  }
+  .rs-reset {
+    border: none; background: none; color: var(--accent);
+    font: inherit; font-size: .85rem; cursor: pointer; padding: 0;
+    text-decoration: underline;
+  }
+
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="pagenav">
+  <span class="prev"><a href="06-college.html">&larr; University<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="08-back_and_forth.html">Back and Forth &rarr;<small>Next chapter</small></a></span>
+</nav>
+<article class="chapter">
+<h1>Meeting Ioana</h1>
+<p>I met my first wife, Ioana, in the first week of classes at the
+university. I took a seat in the first row by habit and she did too
+because she didn&rsquo;t see that well from the back with her glasses. I was
+19 and she was 18. I can&rsquo;t say it was love at first sight, but we were
+definitely open to each other. It also helped that we shared most of
+our route home by bus, which provided more time to talk.</p>
+<p>Funny anecdote I heard later from her: She had told her sister that
+two guys were interested in her, and she asked for advice on whom to
+pick: one is tall and not that funny (me), and the other (my friend
+Radu) is sparklingly funny but shorter than her. &ldquo;Pick the tall one,&rdquo;
+her sister said. So that was that.</p>
+<p>Two weeks after school started, all students were sent to help with
+the harvest. The government needed cheap labor, especially after most
+of the able-bodied people in the villages migrated to the cities
+following the Communist Party&rsquo;s push for large-scale
+industrialization. We were assigned to a vineyard next to a village
+called Nazarcea, in Dobrogea County, close to the Black Sea coast.</p>
+<p>We were taken there by some surprisingly comfortable buses, but once
+there we had to put up with communal dormitories, bad food, and long
+hours in the vineyard, picking grapes all day for very little pay. No
+matter; we were young and happy to be with each other, away from home.
+We were also finding ways to cut corners on fulfilling the quotas,
+filling up the buckets with branches on the bottom so we could
+increase our tallies faster and finish early. The problem was, the
+tallies were growing but the wagons weren&rsquo;t filling up, so our little
+scheme didn&rsquo;t last!</p>
+<p>It is perhaps not too surprising that this work camp situation played
+an essential role in accelerating our relationship. I was naive and
+eager to find love, especially since I haven&rsquo;t had any luck with girls
+recently: my last &ldquo;girlfriend&rdquo; was Elena in seventh grade. One
+evening, when we were walking back from the dining hall together, we
+had a longer walk holding hands. In the distance, someone was playing
+the guitar. At one point Ioana found a nice spot on a stone bench and
+suggested we could sit down and listen to the music. So we did, and
+she was gazing into my eyes and smiling in such a way that even I
+understood and kissed her. This was my very first kiss, and I got so
+carried away that I blurted &ldquo;I love you, Ioana!&rdquo;. She started laughing
+and pointed out: &ldquo;Love me? You barely know me&rdquo;. I was mortified and
+could not speak another word for the rest of our walk back to the
+dorms. She seemed confused about my sudden silence, but didn&rsquo;t say
+anything.</p>
+<p>The next day, however, we were back together, this time even more
+obviously a couple. In fact, when we were having breakfast in the
+cafeteria, Radu noticed Ioana and I shared a glass of water and he
+exclaimed, feigning surprise: &ldquo;What, George, you&rsquo;re abdicating from
+your steadfast hygiene principles?&rdquo;. He was right to be surprised
+because all through our military service together I was always
+squeamish when it came to sharing anything. I replied, with subtext,
+&ldquo;That would be rather pointless now&rdquo;.</p>
+<p>The weekend came, and we were allowed to go off the farm. So we took a
+bus to Mamaia, the largest and best known resort on the Romanian Black
+Sea coast. We went to a public bath house by the beach, where there
+were co-ed showers. Ioana asked me to wash her back and I was beyond
+thrilled. Then we walked around the resort some more, and again sat on
+a bench, and I wanted to kiss her, but she lifted her turtle neck
+sweater over her mouth, quietly refusing.</p>
+<p>In the evening we were due on the farm so we went to the bus terminal
+and waited for the last bus, close to midnight. We were sitting on the
+floor, in the cold, among strangers, and I seriously dreaded what
+would happen if someone were to make a pass at her and I had to defend
+her. Luckily, nothing happened, and we got on the bus safely. At the
+next station, in Constanța, more students from the farm got on, and we
+arrived at our stop. Now, because it was night, the bus didn&rsquo;t go all
+the way to the farm, we got dropped off at the closest stop, about a
+mile away. We all got off the bus, and walked to the farm together.
+Once we got away from the main road, we experienced the darkest night
+sky I have ever seen, either before or since that night. It was a
+clear sky too and I think we saw the Milky Way. It was a truly amazing
+experience!</p>
+<p>After the long days in the vineyard, we would congregate in the girls&rsquo;
+dorm, listen to Alphaville&rsquo;s &ldquo;Forever Young&rdquo; on repeat, and just hang
+out, our bond getting stronger every day, despite or rather because of
+all the hardships of communal farm living. In the mornings, one of the
+few performative politically-aligned professors would wake us up with
+his portable radio blasting the Radio Romania One news on the
+harvest&rsquo;s wonderful accomplishments as well as the straggler counties,
+ours being one of the latter.</p>
+<p>Eventually, the grape harvesting camp came to an end and we got back
+to Bucharest. I remember clearly that even though we had some
+beautiful first moments together, I was considering this a summer
+fling, especially after the mixed messages I was getting from Ioana.</p>
+<p>&ldquo;Time to move on and explore&rdquo;, I was telling myself, don&rsquo;t settle for
+the very first girl that gave you the slightest attention. College
+just started and our cohort was full of pretty girls.</p>
+<p>However, that turned out to be easier said than done, with Ioana by my
+side at all times. Everybody was already considering us an official
+couple: we were always sitting next to each other in all the classes
+and we were always going home together on the same bus.</p>
+<p>That didn&rsquo;t stop me from secretly liking other girls in our class. One
+of them in particular stood out. Her name was Dana and she was the
+prettiest, smartest, and most sophisticated girl in our class. No
+question about it. She was from a very highly placed family, her
+father was a member of the Communist Party Central Committee, and they
+were living in a very large downtown apartment, just steps from the
+University building, just behind the Central Committee headquarters,
+in fact. So, even though her father was a highly ranked official in
+the totalitarian regime, nobody held that against Dana. She was just
+too gorgeous and just perfect in every possible way. Alas, she also
+had an official boyfriend, from another college. So I quickly resigned
+myself that she was out of my league.</p>
+<p>However, in the summer vacation after our second year there was a
+summer camp in Sinaia, the best known resort in the Carpathian
+Mountains. The camp was completely free of charge, but many students
+from the whole country applied to go and the spots were given in the
+order of the GPAs. Dana and I got in, Ioana didn&rsquo;t. No matter, a lot
+of students would sneak in their friends in the cabins, and the
+organizers were known to silently tolerate this, as long as people
+were discreet about it. So, since we were all friends, Dana offered to
+sneak Ioana in so we can be together, especially since she was
+planning to go back to Bucharest for a few days to spend time with her
+boyfriend. However, the students who were officially on the campers
+list would be the ones who needed to go in the first day and check in,
+obviously.</p>
+<p>So, Dana and I took the train together in the morning and checked in
+our respective cabins, while Ioana took a later train. We had a few
+hours to kill until her arrival, so we went to the city park and sat
+on a bench, with Dana resting her head on my lap. You see, she was
+fully aware I liked her, so she started taunting me: &ldquo;Say, George,
+what if we don&rsquo;t wait for Ioana at the train station, she won&rsquo;t know
+where to find the camp cabins, and she&rsquo;s not officially a camper, so
+she couldn&rsquo;t go ask anyone&rdquo;. I was suffering. I knew she wasn&rsquo;t
+serious, of course, but she was so beautiful, and seemed so playful
+and approachable, more than she ever was with me, that for a split
+second I really wanted to believe she liked me. But I didn&rsquo;t say
+anything. Eventually, the magic was gone, we got up, and got Ioana
+from the train.</p>
+<p>The camp schedule was pretty relaxed, other than the fixed times for
+meals we were free to do whatever we wanted. As we were the only ones
+from our school and we didn&rsquo;t know anyone else we naturally hung out
+together, the three of us. We ate together at the camp&rsquo;s cafeteria a
+few times, but the food was pretty uninspiring.</p>
+<p>&ldquo;Come with me&rdquo;, Dana said one day, after a hike, &ldquo;let me take you guys
+to a place where we can eat some actual food&rdquo;.</p>
+<p>The thing is, at that time all restaurants had pretty basic menus, and
+in any case they were above our budget. So Ioana and I followed Dana
+somewhat reluctantly, not quite knowing what to expect. To our
+surprise, she led us to a very elegant, recently renovated building,
+that looked like an inn, but was completely unmarked and it didn&rsquo;t
+look like it was open to the public. She knocked on the door, someone
+opened, she told them who she was, and we were all invited inside, in
+a cozy wood-paneled hall with nice tables. Seeing our bewildered
+faces, Dana explained to us discreetly that this was a secret
+restaurant that was only serving the Communist Party leadership and
+their families. The menu was first-class, and the prices were much
+lower than anything we ever saw in a public restaurant for low quality
+meals! We ate a copious dinner together and we paid very little. We
+were grateful to Dana for including us, of course, but I couldn&rsquo;t stop
+thinking to myself: &ldquo;so this is how the Party leadership is living, no
+wonder they are so loyal to the regime&rdquo;.</p>
+<p>After that memorable meal, we went for a stroll in the city park and
+eventually sat down on a bench, all three of us, with me in the
+middle. We must have looked peculiar, because at one point, an
+American tourist with a wide cowboy hat and a heavy Texan accent,
+after walking past us, turned around and asked me: &ldquo;Do you love them
+both?&rdquo;. Taken by surprise I mumbled something about all of us being
+friends, but deep inside I wasn&rsquo;t so sure.</p>
+<p>Eventually, the camp came to an end. On the train ride back, when I
+stepped out of the compartment for a bit, Dana came after me and said:
+&ldquo;Hey, what if we got off at the next station and left Ioana in the
+train, what do you say?&rdquo;. Aarrghhh!</p>
+<p>After that summer camp, Ioana and I went camping at the beach in a
+larger group, for plausible deniability reasons, and her parents
+pretended not to figure this out.</p>
+<p>I remember we got to the camping site late in the evening, after the
+office was closed, so we couldn&rsquo;t register properly until the office
+opened again in the morning. Since it was late and we couldn&rsquo;t go
+anywhere we found an empty spot and we pitched our tents: me and Ioana
+in one tent, her sister Ruxandra and another girl, Claudia, in a
+second tent, and two other students in the third. In the early morning
+hours, we got awakened by a loud call: &ldquo;Hello?&rdquo;. It was an inspection
+of camping permits going around to all the tents. Ruxandra, half
+asleep, when hearing this, mumbled &ldquo;Ioana, can you pick up the phone,
+please?&rdquo;. The officer started laughing and didn&rsquo;t fine us for the
+unpaid night. We just paid for the camping permit for the remaining
+days.</p>
+<p>Then we went to the beach and later walked around the town (a Black
+Sea resort called Neptun). As we were walking we bumped into Dana, who
+was staying at a fancy hotel with her sister. Again, she invited us to
+have lunch with her at the hotel&rsquo;s restaurant, and again we noticed
+the food was exceptional. &ldquo;This is the Party&rsquo;s hotel&rdquo;, explained Dana,
+&ldquo;See those blonde girls? Their father is the Minister of Interior&rdquo;. We
+enjoyed the subsidized feast and didn&rsquo;t ask any more questions.</p>
+<p>In retrospect, I should have realized that after this camping trip
+with Ioana there was no turning back. At the time, though, I was just
+a carefree teenager, not giving any consideration to society
+conventions and expectations. In my mind, I was still free, after all,
+I didn&rsquo;t formally commit to anyone just yet. I could secretly like as
+many other girls as I wanted and potentially find a better partner.
+Except that I wasn&rsquo;t.</p>
+<p>It&rsquo;s not that I didn&rsquo;t love Ioana, I just wasn&rsquo;t sure she&rsquo;s &ldquo;the one&rdquo;
+yet. In all honesty, I could be myself around her, we could talk for
+hours, and we would never get tired of each other. On the way home
+from school we had our favorite park, behind the bus station where our
+ways separated, and we lingered there every day, letting bus after bus
+pass by. Ioana was fun to be around: an intelligent and cultured girl,
+she read the same books as me and more, liked the same music as me,
+and she was clearly into me. That felt good. Everything was settling
+into a quiet familiarity and we started seeing each other every day.</p>
+<p>After a few more months of this I basically gave up on the idea of
+ever pursuing anyone else, even though I was still longing for Dana.
+Ioana kept going out with me and pretended she didn&rsquo;t know or she
+wasn&rsquo;t bothered by my interest in other girls. We kept seeing each
+other all the time, and going on trips together to the mountains or
+the sea, always in a larger group. Eventually, on one of our trips to
+the beach I asked her if she wanted to be my wife. She agreed without
+the slightest hesitation, it was the obvious direction we were
+heading. I was sure nothing could possibly go wrong now. I was
+mistaken.</p>
+<p>On my twentieth birthday, my parents organized a big party for me. I
+invited many of our schoolmates from college and some of my former
+high school friends. I had just bought my first computer, the ZX
+Spectrum, and I had it powered on in my bedroom, loaded with games
+(including the ones I implemented myself). A lot of the guests were
+clamoring around the computer, cheering for the players, who took
+turns to play.</p>
+<p>I was walking around the apartment, checking on the other guests. When
+I got to my sister&rsquo;s bedroom I saw there an old high school crush of
+mine, Anca: she was staring out the window, alone. Oh, how many times
+I had tried to sweet talk her on our bus rides home, without much
+luck. Anca was always laughing at my jokes, and was clearly aware I
+liked her, but she had never given me much attention. Not wanting her
+to feel left out, I went next to her by the window and started
+talking, asking her about her college, innocent chit-chat. She was
+much more friendly and open to me now, I was noticing. Eventually, we
+finished talking and left that window, going our separate ways.</p>
+<p>I went to my room and saw Ioana sitting on the couch alone, so I sat
+down next to her and took her hand into mine.  After a while, Anca
+came too and sat on my right side. Before long, while laughing and
+talking animatedly, she took my other hand into hers. Now I was
+sitting between them, and counting the seconds before Ioana would
+notice. It didn&rsquo;t take long. Ioana kept the appearances for a few more
+minutes, pretending nothing happened, then got up and left,
+composed. I lingered a few more minutes with Anca, flattered by her
+sudden attention, while everyone else was busy playing computer games
+on my Spectrum. Anca continued to flirt with me openly. To this day, I
+don&rsquo;t understand why. My best attempt of an explanation is that now
+that she saw me with a girlfriend I became much more interesting to
+her than before. Or maybe she just enjoyed the thrill of pulling me
+away from Ioana, for fun, just because she could.</p>
+<p>After a bit more reminiscing about high school, I got up and continued
+my rounds in the apartment, alone. Eventually I made it to my parents&rsquo;
+bedroom (they had left us alone for the party), and towards their
+balcony. In the balcony, Marius, one of my close friends from high
+school was kissing Ioana! When they saw me, they stopped, and Ioana
+started making excuses, how she saw me with my former crush, got
+upset, and went to the balcony, and then Marius tried to console her
+and then they got carried away.</p>
+<p>Marius left the party soon after that, but made sure to take me aside
+before leaving to tell me his side of the story: namely, that Ioana
+fell into his lap without much effort. &ldquo;Beware&rdquo;, he said, &ldquo;I&rsquo;m telling
+you as a friend, Ioana is not someone you can trust for marriage&rdquo;. I
+was angry at him in the moment, but after some more thinking I started
+to consider that he may be onto something, especially since I knew he
+had had a lot more experience with girls than me.</p>
+<p>I was hurt, and when I told my mom, she was outraged. It goes without
+saying that nothing came of Anca&rsquo;s brief flirtation with me. After the
+party she went on vacation with her parents and I never saw her
+again. I don&rsquo;t even think I tried to call her.</p>
+</article>
+<nav class="pagenav bottom">
+  <span class="prev"><a href="06-college.html">&larr; University<small>Previous chapter</small></a></span>
+  <span class="home"><a href="index.html">Contents</a></span>
+  <span class="next"><a href="08-back_and_forth.html">Back and Forth &rarr;<small>Next chapter</small></a></span>
+</nav>
+</div>
+<footer>
+  <p>&copy; George Andrei Mihaila</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 12, 2026</p>
+</footer>
+<div class="reader-settings">
+  <div class="rs-panel" id="rs-panel" hidden>
+    <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Background</span>
+      <div class="rs-opts">
+        <button type="button" data-key="theme" data-value="cream">Cream</button>
+        <button type="button" data-key="theme" data-value="paper">Paper</button>
+        <button type="button" data-key="theme" data-value="sepia">Sepia</button>
+        <button type="button" data-key="theme" data-value="dark">Dark</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Font</span>
+      <div class="rs-opts">
+        <button type="button" data-key="font" data-value="serif">Serif</button>
+        <button type="button" data-key="font" data-value="palatino">Palatino</button>
+        <button type="button" data-key="font" data-value="sans">Sans</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Text size</span>
+      <div class="rs-opts">
+        <button type="button" data-key="size" data-value="s">Small</button>
+        <button type="button" data-key="size" data-value="m">Medium</button>
+        <button type="button" data-key="size" data-value="l">Large</button>
+        <button type="button" data-key="size" data-value="xl">Extra large</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Column</span>
+      <div class="rs-opts">
+        <button type="button" data-key="width" data-value="narrow">Narrow</button>
+        <button type="button" data-key="width" data-value="normal">Normal</button>
+        <button type="button" data-key="width" data-value="wide">Wide</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Spacing</span>
+      <div class="rs-opts">
+        <button type="button" data-key="leading" data-value="compact">Compact</button>
+        <button type="button" data-key="leading" data-value="normal">Normal</button>
+        <button type="button" data-key="leading" data-value="relaxed">Relaxed</button>
+      </div></div>
+    <div class="rs-group"><span class="rs-label">Paragraphs</span>
+      <div class="rs-opts">
+        <button type="button" data-key="align" data-value="justify">Justified</button>
+        <button type="button" data-key="align" data-value="left">Left-aligned</button>
+      </div></div>
+    <button type="button" class="rs-reset" id="rs-reset">Reset to defaults</button>
+  </div>
+  <button type="button" class="rs-toggle" id="rs-toggle" aria-haspopup="true" aria-expanded="false" title="Reading settings">Aa</button>
+</div>
+<script>
+(function () {
+  var KEY = "lifelog-prefs";
+  var DEFAULTS = { theme: "cream", font: "serif", size: "m",
+                   width: "normal", leading: "normal", align: "justify" };
+  function load() {
+    try { return JSON.parse(localStorage.getItem(KEY) || "{}"); }
+    catch (e) { return {}; }
+  }
+  function save(p) {
+    try { localStorage.setItem(KEY, JSON.stringify(p)); } catch (e) {}
+  }
+  function apply(p) {
+    var d = document.documentElement;
+    Object.keys(DEFAULTS).forEach(function (k) {
+      if (p[k] && p[k] !== DEFAULTS[k]) d.setAttribute("data-" + k, p[k]);
+      else d.removeAttribute("data-" + k);
+    });
+  }
+  var prefs = load();
+  var panel = document.getElementById("rs-panel");
+  var toggle = document.getElementById("rs-toggle");
+  function syncButtons() {
+    document.querySelectorAll(".rs-opts button").forEach(function (b) {
+      var k = b.getAttribute("data-key");
+      var cur = prefs[k] || DEFAULTS[k];
+      b.setAttribute("aria-pressed",
+                     b.getAttribute("data-value") === cur ? "true" : "false");
+    });
+  }
+  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
+      save(prefs); apply(prefs); syncButtons();
+    });
+  });
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+  toggle.addEventListener("click", function () { setOpen(panel.hidden); });
+  document.addEventListener("click", function (e) {
+    if (!panel.hidden && !e.target.closest(".reader-settings")) setOpen(false);
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") setOpen(false);
+  });
+  document.getElementById("rs-reset").addEventListener("click", function () {
+    prefs = {}; save(prefs); apply(prefs); syncButtons();
+  });
+  syncButtons();
+})();
+</script>
+</body>
+</html>
