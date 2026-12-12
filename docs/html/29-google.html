@@ -168,6 +168,25 @@
   }
   .chapter p { margin: 0 0 .9em; text-align: justify; hyphens: auto; }
 
+  /* Markdown blockquotes in chapters are rendered as epigraphs. */
+  .chapter blockquote {
+    max-width: 82%;
+    margin: 2.2em auto 2.5em;
+    padding: 0;
+    border: 0;
+    color: var(--muted);
+    font-size: .9em;
+    font-style: italic;
+    line-height: 1.5;
+    text-align: center;
+  }
+  .chapter blockquote p {
+    margin: 0 0 .35em;
+    text-align: center;
+    hyphens: none;
+  }
+  .chapter blockquote p:last-child { margin-bottom: 0; }
+
   nav.pagenav {
     display: flex;
     justify-content: space-between;
