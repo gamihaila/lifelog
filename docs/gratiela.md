@@ -22,7 +22,7 @@ owned the moving truck. To my surprise, who should I see there among
 the Romanian friends, you guessed it, Grațiela! It turns out they had
 met through a U of T mentorship program to which they had both
 independently signed up, and they had become friends. Grațiela was
-looking radiant this time, looking on her side and smiling. I followed
+looking radiant this time, looking in her direction and smiling. I followed
 her glance and saw the Czech mover was also smiling shyly in her
 direction! Oh, no, I can't let that happen, I thought to myself, so I
 started talking to her, keeping her away from the Czech guy. This time
