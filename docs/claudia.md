@@ -96,7 +96,7 @@ pastries and a lot of wine. At one point, just before the end of that
 party, Claudia pulled me into a room and closed the door. We were
 alone for a few minutes in that room and we were both a bit tipsy from
 all the wine. She got pretty emotional and started telling me between
-sobs how sorry she was we have to leave the country, and how she was
+sobs how sorry she was that we had to leave the country, and how she was
 going to miss us, not knowing when or even if we will ever see each
 other again.
 
@@ -238,7 +238,7 @@ dinner at a nice outdoor terrace by the lake, and then we rented a
 rowboat and I took her on a lovely boat ride under the willow branches
 perched over the lake. After we got back on land, she took my hand and
 we walked like that for a long time. I was so happy I was afraid it
-was all a dream, one that I didn't ever want to wake up from.
+was all a dream, one that I never wanted to wake up from.
 
 Eventually, we went back to her apartment and she invited me in.
 Everything had been so wonderful, I couldn't believe it.
