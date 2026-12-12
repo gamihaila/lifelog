@@ -32,7 +32,7 @@ period; this way, since they would be swapping houses, I argued, they
 would trust each other to not damage their homes. The decision factors
 at SRC turned it down because of the trust and liability issues.
 
-I did a quick search on MoMa, the Google Intranet, and wouldn't you
+I did a quick search on MoMa, the Google intranet, and wouldn't you
 know it, there was an internal website that did exactly that, for
 Googlers looking to swap homes on a temporary basis. Since this was
 internal, only available to Googlers, the trust problem would be even
