@@ -75,7 +75,39 @@ us security footage taken during the incident, with timestamps. Then,
 she showed us timestamped surveillance footage from the defendant's
 residence seven minutes after the crime. Finally, she showed a
 screenshot of Google Maps with the route and timing from the two
-locations, with an ETA of seven minutes.
+locations, with an ETA of seven minutes. Goodness, they could have
+just as easily used Apple Maps ETA computation, which uses the data my
+Maps Traffic team produces. I never thought the results of our work
+could be admitted as evidence by a judge, but here we were.
+
+Then the judge instructed us that our task is not to find the truth,
+but rather to establish whether the defendant was innocent or guilty
+beyond reasonable doubt. In this task we were only allowed to use the
+admitted evidence and the testimony of the witnesses, nothing else. In
+particular, we were not allowed to come up with far-fetched
+explanations that were not backed by the available evidence.
+
+In the subsequent days, several witnesses were called to the bench and
+were cross-examined by both attorneys: co-workers of the defendant,
+his former manager, the owner of the damaged car, the police officer,
+and a fellow tenant from the defendant's housing complex who had
+supplied the surveillance footage to police.
+
+One of the co-workers of the defendant, when asked if he was friends
+with him, responded:
+
+"Friends? No, I never make friends at work: a friend today, a stab in
+the back tomorrow"
+
+The defense attorney objected and asked for this answer to be stricken
+from the record. The judge granted his request. Then, he asked him if
+they were teammates he gave an answer that floored everyone in the
+audience:
+
+"A rose by any other name is still a rose"
+
+Boy, never judge a man by his appearance. I guess he took advantage of
+his long night shifts to read to bush up on his Shakespeare.
 
 Without going more into of the specifics of the case, I can say that I
 thoroughly enjoyed both the prosecution and the defense attorneys'
