@@ -81,7 +81,7 @@ Maps Traffic team produces. I never thought the results of our work
 could be admitted as evidence by a judge, but here we were.
 
 Then the judge instructed us that our task is not to find the truth,
-but rather to establish whether the defendant was innocent or guilty
+but rather to establish whether the defendant's guilt had been proven
 beyond reasonable doubt. In this task we were only allowed to use the
 admitted evidence and the testimony of the witnesses, nothing else. In
 particular, we were not allowed to come up with far-fetched
@@ -107,7 +107,7 @@ audience:
 "A rose by any other name is still a rose"
 
 Boy, never judge a man by his appearance. I guess he took advantage of
-his long night shifts to read to bush up on his Shakespeare.
+his long night shifts to read to brush up on his Shakespeare.
 
 Without going more into of the specifics of the case, I can say that I
 thoroughly enjoyed both the prosecution and the defense attorneys'
