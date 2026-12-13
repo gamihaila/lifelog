@@ -50,7 +50,34 @@ out that I would continue to be paid as a full-time employee for the
 entire duration of the proceedings. Not all companies are this
 generous, I would find out later when chatting with my fellow jurors.
 
-Without going into any of the specifics of the case, I can say that I
+Only after the jury selection was finalized did we get to hear what
+the case was: the defendant was a former security guard at a
+semiconductor company who was accused of damaging a car in the
+company's parking lot. The case had not been brought on by the owner
+of the car; rather, it was the People of the State of California, with
+an accusation of vandalism. What made it puzzling was that, as a
+former security guard at that very site, the defendant was intimately
+familiar with all the security cameras installed around the building,
+including those that had a direct unobstructed view of the car in
+question.
+
+The defense attorney first made us aware that everybody is assumed
+innocent and as such they are not required to speak in their own
+defence if they so choose. He also made it clear to us that we cannot
+use this fact to make any inferences about his guilt, despite our
+understandable desire to hear his side of the story.
+In his opening statement he claimed that this was a blatant case of
+confirmation bias: the security guard working that day knew the
+defendant and sent the police straight to his home.
+
+Then the prosecution attorney made her opening statement. She showed
+us security footage taken during the incident, with timestamps. Then,
+she showed us timestamped surveillance footage from the defendant's
+residence seven minutes after the crime. Finally, she showed a
+screenshot of Google Maps with the route and timing from the two
+locations, with an ETA of seven minutes.
+
+Without going more into of the specifics of the case, I can say that I
 thoroughly enjoyed both the prosecution and the defense attorneys'
 speeches, the objections, whether sustained or overruled by the judge,
 the long sequence of witnesses and their testimonies, and our own
