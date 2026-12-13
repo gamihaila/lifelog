@@ -6,7 +6,7 @@
 >
 >        - Joe Dassin
 
-So we moved into a smaller apartment in a newly built ten story
+Halfway through fifth grade we moved into a smaller apartment in a newly built ten story
 building farther away from downtown, in Drumul Taberei, a neighborhood
 consisting entirely of high rise apartment buildings. Initially I had
 no friends and missed Corina so I refused to go outside to find new
