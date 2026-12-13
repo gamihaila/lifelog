@@ -74,7 +74,7 @@ Then the prosecution attorney made her opening statement. She showed
 us security footage taken during the incident: a stocky man on a
 scooter was shown coming into the parking lot, pulling a metal rod
 from his jacket, smashing the car's windows, windshield and mirrors,
-then leaving on his scooter. Then, she showed us timestamped
+then leaving on his scooter. Then she showed us timestamped
 surveillance footage from the defendant's residence seven minutes
 after the crime. Finally, she showed a screenshot of Google Maps with
 the route between the two locations labeled with a cycling ETA of
@@ -103,9 +103,7 @@ with him, responded:
 the back tomorrow"
 
 The defense attorney objected and asked for this answer to be stricken
-from the record. The judge granted his request. Then, he asked him if
-they were teammates he gave an answer that floored everyone in the
-audience:
+from the record. The judge granted his request. Then he asked him if they were teammates. His answer floored everyone in the audience:
 
 "A rose by any other name is still a rose"
 
@@ -121,41 +119,36 @@ home. The next morning, we reconvened and started our discussions. It
 was finally our time to speak. We went around the room and everyone
 had to say what they thought about it. Everybody agreed that the
 prosecution had built a solid case. Everything matched: the timing,
-the clothing, the body type and size. Keeping in mind the standard of
-reasonable doubt we tried to estimate the probability of all these
-pieces of circumstantial evidence lining up by chance: what if there
+the clothing, the body type and size. Keeping in mind the standard of reasonable doubt, we tried to assess how likely it was that all these pieces of circumstantial evidence could line up by chance: what if there
 was somebody else who smashed the car that looked and dressed exactly
 as the defendant down to his sneakers, and used the same type of
 scooter to get away, exactly seven minutes before the defendant was
 filmed coming home on his scooter dressed the same way. Was it
-possible? Yes. Was it probable? Not unless somebody deliberatelly
-tried to frame him. Somebody who know his morning routine and attire,
+possible? Yes. Was it probable? Not unless somebody deliberately
+tried to frame him. Somebody who knew his morning routine and attire,
 and planned this to the minute just to get him into trouble. Highly
 unlikely. Also, it was precisely the kind of far-fetched explanation
 we were warned against by the judge. If something like that happened,
 it would have been the job of the defense attorney to find evidence to
 back it up, not of the jury to imagine it. So, yes, there was always
 going to be some doubt, that was unavoidable since none of us was
-there to witness the facts. But we were all in the end convinced that
-the guilt was proven beyond *reasonable* doubt.
+there to witness the facts. But we were all in the end convinced that the guilt was proven beyond *reasonable* doubt. After all, that's why the law requires proof beyond reasonable doubt, not absolute certainty.
 
 We called the bailiff on the phone in the room, and got called back
 into the courtroom. The judge asked:
 
 "Have you reached a verdict?"
 
-"We have, your Honor. We find the defendant guilty of vandalism.",
+"We have, Your Honor. We find the defendant guilty of vandalism,"
 said our appointed speaker, then each of us was asked one by one how
-we ruled. We all concurred. It was hard to watch the defendant in the
-eyes and pronunce the verdict, but we had to do it. Justice was
+we ruled. We all concurred. It was hard to look the defendant in the eye and pronounce the verdict, but we had to do it. Justice was
 served.
 
 The judge thanked us and directed the bailiff to escort us out of the
 room before reading the sentence. We were not allowed to know what
 that was.
 
-Looking back at it, I thoroughly appreciated the thouroughness of the
-entire process: both the prosecution and the defense attorneys'
+Looking back, I appreciated how thorough the entire process had been: both the prosecution and the defense attorneys'
 speeches, the long sequence of witnesses and their testimonies, and
 our own deliberations, at the end. It was just like watching a
 carefully choreographed and rehearsed play, but better, because it had
