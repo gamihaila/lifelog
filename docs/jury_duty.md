@@ -3,7 +3,8 @@ small postcard entitled Jury Duty. My first thought was "Ah, the one
 card everyone dreads, one of the many unwanted pieces of mail the
 Grinch was gleefully putting in people's mailboxes." But then I
 thought, "Wait, this could be interesting, a chance to break the
-routine". Don't get me wrong, I love my job, but that's not to say I
+routine". 
+Don't get me wrong, I love my job, but that's not to say I
 wouldn't appreciate a change of scenery once in a while.
 
 So I immediately registered on the online portal of the Superior Court
