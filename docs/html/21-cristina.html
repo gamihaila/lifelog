@@ -187,6 +187,21 @@
   }
   .chapter blockquote p:last-child { margin-bottom: 0; }
 
+  /* Markdown treats the indented epigraph attribution as a code block.
+     Reset its defaults so it matches the rest of the blockquote. */
+  .chapter blockquote pre {
+    margin: 0 0 .35em;
+    padding: 0;
+    background: none;
+    font: inherit;
+    text-align: center;
+    white-space: normal;
+  }
+  .chapter blockquote code {
+    font: inherit;
+    white-space: normal;
+  }
+
   nav.pagenav {
     display: flex;
     justify-content: space-between;
