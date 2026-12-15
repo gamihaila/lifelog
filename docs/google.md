@@ -42,7 +42,7 @@ engineer, already configured to work out-of-the-box with one's work
 account.
 
 I was assigned to a team working on a question-answering system
-whimsically called Porky Pig, after the beloved Loony Tunes character.
+whimsically called Porky Pig, after the beloved Looney Tunes character.
 The system was designed to provide short answers to factual
 entity-attribute type questions, like "What is the height of the
 Empire State Building?".
@@ -169,21 +169,21 @@ long and the bug was found and fixed. Phew, we could now sleep without
 fear of getting paged at night!
 
 It was a period of exciting new developments for our team and the
-other teams we were closely interacting with. Each Thurday afternoon
-we had a department-wide informaal demo session called "Beer and
+other teams we were closely interacting with. Each Thursday afternoon
+we had a department-wide informal demo session called "Beer and
 Demos". We would gather around in a common area, take a seat on one of
 the many bean-bags, grab a bottle, and take turns to present what we
 were working on and give each other early feedback. I presented early
 versions of my list extraction work there too. But one of the most
-consequential presentation I watched was from another team who was
+consequential presentations I watched was from another team who was
 using the entity-attribute data our team was extracting as well as
 other curated sources to assemble what became later known as the
-Google Knowldge Graph. At that beer and demos session I saw for the
+Google Knowledge Graph. At that beer and demos session I saw for the
 first time a working system that presented curated information about
 an entity at the right of the search results page in a panel, dubbed
-"knowledge panel". It was a different way to surface the data Google
-had about an entity and it was the first time the research ideas about
-ontologies was made widely available.
+"knowledge panel". This was the first time I saw ideas from the
+research field of knowledge representation and ontologies come to life
+in everyday search.
 
 Another year had passed. In the meantime we started working with
 another team from the Mountain View office who had developed a
@@ -198,7 +198,7 @@ the ensemble but it was clear which one was better.
 
 Of course, any system that relied on extracting data from Web pages
 was prone to inaccuracies, and Porky Pig was no exception. I remember
-someone had set up a weekly email report with the most embarrasing
+someone had set up a weekly email report with the most embarrassing
 answers. One day, as I was reading this report on the train coming
 into work, I saw that we had answered "Where was Obama born?"
 correctly ("Hawaii"), but the slightly different question "Where was
