@@ -19,7 +19,8 @@ irrelevant, removed as I was from production.
 This was what made the Google offer so attractive: I was finally going
 to directly contribute to a product used every day by so many people.
 
-And Google understood how to curate an exciting and fun onboarding experience for the new hires, which in turn allowed people to become
+And Google understood how to curate an exciting and fun onboarding
+experience for the new hires, which in turn allowed people to become
 productive faster. Let me explain: on the first day we were given a
 tour of the office, complete with gourmet breakfast and coffee, and
 for the first two weeks we had no work assignments, other than
@@ -40,19 +41,35 @@ available on the intranet, each one of them personalized for each
 engineer, already configured to work out-of-the-box with one's work
 account.
 
-But the thing that shocked me the most was the availability of
-seemingly unlimited computing resources. Let me explain. For my
-starter project I was assigned a new feature for an experimental
-question-answering system. The system was designed to provide short
-answers to factual entity-attribute type questions, like "What is the
-height of the Empire State Building?". My task was to extend this
-system to also handle questions where the answer was a list, like
-"What is the cast of Casablanca?". In order to do that, I had to
-implement a program to extract lists from the Web and associate them
-with entity-attribute pairs (e.g. Casablanca-cast). I implemented a
-first solution using what I had just learned from the introductory
-MapReduce class and it was time to test it. I asked a teammate if I could test it on some sample data, and he looked at me surprised and
-said:
+I was assigned to a team working on a question-answering system
+whimsically called Porky Pig, after the beloved Loony Tunes character.
+The system was designed to provide short answers to factual
+entity-attribute type questions, like "What is the height of the
+Empire State Building?".
+
+"Why Porky Pig?", I asked.
+
+"Well, because Porky Pig is smarter than Daffy Duck", one of the
+senior engineers said.
+
+Seeing the persistent confusion on my face, he went on to explain:
+
+"See, the previous system was code-named DAFFIE, which stands for
+Database of All Fact, Fiction, Information and Exaggeration."
+
+To construct this database, the system relied on extracting
+entity-attribute-value triples from public Web pages, and combining
+the evidence from multiple sources to increase the confidence in the
+candidate answers.
+
+My starter project was to extend this system to also handle questions
+where the answer was a list, like "What is the cast of Casablanca?".
+In order to do that, I had to implement a program to extract lists
+from the Web and associate them with entity-attribute pairs
+(e.g. Casablanca-cast).  I implemented a first solution using what I
+had just learned from the introductory MapReduce class and it was time
+to test it. I asked a teammate if I could test it on some sample data,
+and he looked at me surprised and said:
 
 "Why bother with sample data, just run it on the whole web corpus.".
 
@@ -151,6 +168,23 @@ profiling tools to narrow down the list of suspects. It didn't take
 long and the bug was found and fixed. Phew, we could now sleep without
 fear of getting paged at night!
 
+It was a period of exciting new developments for our team and the
+other teams we were closely interacting with. Each Thurday afternoon
+we had a department-wide informaal demo session called "Beer and
+Demos". We would gather around in a common area, take a seat on one of
+the many bean-bags, grab a bottle, and take turns to present what we
+were working on and give each other early feedback. I presented early
+versions of my list extraction work there too. But one of the most
+consequential presentation I watched was from another team who was
+using the entity-attribute data our team was extracting as well as
+other curated sources to assemble what became later known as the
+Google Knowldge Graph. At that beer and demos session I saw for the
+first time a working system that presented curated information about
+an entity at the right of the search results page in a panel, dubbed
+"knowledge panel". It was a different way to surface the data Google
+had about an entity and it was the first time the research ideas about
+ontologies was made widely available.
+
 Another year had passed. In the meantime we started working with
 another team from the Mountain View office who had developed a
 research prototype for scoring answer candidates using signals from
@@ -161,6 +195,23 @@ analysis on our internal benchmark of factual short-answer queries.
 The results were striking: their system alone was close to the
 combined performance, ours was not. It was still better to use both in
 the ensemble but it was clear which one was better.
+
+Of course, any system that relied on extracting data from Web pages
+was prone to inaccuracies, and Porky Pig was no exception. I remember
+someone had set up a weekly email report with the most embarrasing
+answers. One day, as I was reading this report on the train coming
+into work, I saw that we had answered "Where was Obama born?"
+correctly ("Hawaii"), but the slightly different question "Where was
+Obama really born?" got the answer "Kenya". Since the answer was
+extracted automatically from the top Web results, the system was
+pulling it from a bunch of conspiracy theory pages. Something needed
+to be done. Changing the scoring algorithm was a complicated and
+lengthy process, involving many iterations and evaluation cycles, so,
+in the meantime I was asked to implement a blacklisting
+capability. Designing a query blacklisting system that works at the
+Google query volume is not as easy as it sounds, but I had a first
+version ready relatively quickly. We launched that right away and then
+I iterated on it to make it more efficient and more flexible.
 
 Everything was going great, except the commute: I had tried all the
 combinations of car, train, subway, buses and every single one was
