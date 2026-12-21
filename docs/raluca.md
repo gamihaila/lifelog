@@ -8,7 +8,7 @@ friends despite everything that happened. It was a weird time, our
 common friends were trying hard to not take sides, but inevitably they
 split up into camps. Anyway, Răzvan's wife, Corina, was feeling
 particularly bad about the circumstances of my divorce and told me she
-has a girl friend in Bucharest she would be happy to introduce me to,
+has a girlfriend in Bucharest she would be happy to introduce me to,
 a 24-year-old girl named Raluca. I wasn't very thrilled at being set
 up but Corina came up with an idea to make it less awkward:
 
@@ -121,7 +121,7 @@ me by surprise:
 
 "George, there is one more thing I feel I need to tell you. Back then,
 in our hotel room in Mamaia, the reason I didn't go all the way is not
-because I didn't like you. But, after meeting your family I didn't
+because I didn't like you. It’s just that after meeting your family I didn't
 want you to feel that you had an obligation to marry me. We don't know
 each other well enough for that, not yet, anyway. I am still thinking
 of you, and, if you also want to, I do want to see you again."
