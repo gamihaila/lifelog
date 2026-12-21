@@ -16,7 +16,7 @@
 </script>
 <meta name="author" content="George A. Mihaila">
 <meta name="dcterms.date" content="June 18, 2026">
-<meta name="dcterms.modified" content="December 12, 2026">
+<meta name="dcterms.modified" content="December 15, 2026">
 <meta name="copyright" content="George Andrei Mihaila">
 <title>Google New York &mdash; From Bucharest to California</title>
 <style>
@@ -187,6 +187,21 @@
   }
   .chapter blockquote p:last-child { margin-bottom: 0; }
 
+  /* Markdown treats the indented epigraph attribution as a code block.
+     Reset its defaults so it matches the rest of the blockquote. */
+  .chapter blockquote pre {
+    margin: 0 0 .35em;
+    padding: 0;
+    background: none;
+    font: inherit;
+    text-align: center;
+    white-space: normal;
+  }
+  .chapter blockquote code {
+    font: inherit;
+    white-space: normal;
+  }
+
   nav.pagenav {
     display: flex;
     justify-content: space-between;
@@ -294,7 +309,8 @@ many. You see, I had this nagging feeling that my effort was largely
 irrelevant, removed as I was from production.</p>
 <p>This was what made the Google offer so attractive: I was finally going
 to directly contribute to a product used every day by so many people.</p>
-<p>And Google understood how to curate an exciting and fun onboarding experience for the new hires, which in turn allowed people to become
+<p>And Google understood how to curate an exciting and fun onboarding
+experience for the new hires, which in turn allowed people to become
 productive faster. Let me explain: on the first day we were given a
 tour of the office, complete with gourmet breakfast and coffee, and
 for the first two weeks we had no work assignments, other than
@@ -314,19 +330,29 @@ end after the first two weeks, there were lots more hands-on &ldquo;labs&rdquo;
 available on the intranet, each one of them personalized for each
 engineer, already configured to work out-of-the-box with one&rsquo;s work
 account.</p>
-<p>But the thing that shocked me the most was the availability of
-seemingly unlimited computing resources. Let me explain. For my
-starter project I was assigned a new feature for an experimental
-question-answering system. The system was designed to provide short
-answers to factual entity-attribute type questions, like &ldquo;What is the
-height of the Empire State Building?&rdquo;. My task was to extend this
-system to also handle questions where the answer was a list, like
-&ldquo;What is the cast of Casablanca?&rdquo;. In order to do that, I had to
-implement a program to extract lists from the Web and associate them
-with entity-attribute pairs (e.g. Casablanca-cast). I implemented a
-first solution using what I had just learned from the introductory
-MapReduce class and it was time to test it. I asked a teammate if I could test it on some sample data, and he looked at me surprised and
-said:</p>
+<p>I was assigned to a team working on a question-answering system
+whimsically called Porky Pig, after the beloved Looney Tunes character.
+The system was designed to provide short answers to factual
+entity-attribute type questions, like &ldquo;What is the height of the
+Empire State Building?&rdquo;.</p>
+<p>&ldquo;Why Porky Pig?&rdquo;, I asked.</p>
+<p>&ldquo;Well, because Porky Pig is smarter than Daffy Duck&rdquo;, one of the
+senior engineers said.</p>
+<p>Seeing the persistent confusion on my face, he went on to explain:</p>
+<p>&ldquo;See, the previous system was code-named DAFFIE, which stands for
+Database of All Fact, Fiction, Information and Exaggeration.&rdquo;</p>
+<p>To construct this database, the system relied on extracting
+entity-attribute-value triples from public Web pages, and combining
+the evidence from multiple sources to increase the confidence in the
+candidate answers.</p>
+<p>My starter project was to extend this system to also handle questions
+where the answer was a list, like &ldquo;What is the cast of Casablanca?&rdquo;.
+In order to do that, I had to implement a program to extract lists
+from the Web and associate them with entity-attribute pairs
+(e.g. Casablanca-cast).  I implemented a first solution using what I
+had just learned from the introductory MapReduce class and it was time
+to test it. I asked a teammate if I could test it on some sample data,
+and he looked at me surprised and said:</p>
 <p>&ldquo;Why bother with sample data, just run it on the whole web corpus.&rdquo;.</p>
 <p>&ldquo;Wouldn&rsquo;t that take a long time?&rdquo;, I asked.</p>
 <p>&ldquo;No, just submit it to Borg and ask for 5,000 machines. It will be
@@ -412,6 +438,22 @@ days: our code had a memory leak somewhere. Luckily we also had the
 profiling tools to narrow down the list of suspects. It didn&rsquo;t take
 long and the bug was found and fixed. Phew, we could now sleep without
 fear of getting paged at night!</p>
+<p>It was a period of exciting new developments for our team and the
+other teams we were closely interacting with. Each Thursday afternoon
+we had a department-wide informal demo session called &ldquo;Beer and
+Demos&rdquo;. We would gather around in a common area, take a seat on one of
+the many bean-bags, grab a bottle, and take turns to present what we
+were working on and give each other early feedback. I presented early
+versions of my list extraction work there too. But one of the most
+consequential presentations I watched was from another team who was
+using the entity-attribute data our team was extracting as well as
+other curated sources to assemble what became later known as the
+Google Knowledge Graph. At that beer and demos session I saw for the
+first time a working system that presented curated information about
+an entity at the right of the search results page in a panel, dubbed
+&ldquo;knowledge panel&rdquo;. This was the first time I saw ideas from the
+research field of knowledge representation and ontologies come to life
+in everyday search.</p>
 <p>Another year had passed. In the meantime we started working with
 another team from the Mountain View office who had developed a
 research prototype for scoring answer candidates using signals from
@@ -422,6 +464,22 @@ analysis on our internal benchmark of factual short-answer queries.
 The results were striking: their system alone was close to the
 combined performance, ours was not. It was still better to use both in
 the ensemble but it was clear which one was better.</p>
+<p>Of course, any system that relied on extracting data from Web pages
+was prone to inaccuracies, and Porky Pig was no exception. I remember
+someone had set up a weekly email report with the most embarrassing
+answers. One day, as I was reading this report on the train coming
+into work, I saw that we had answered &ldquo;Where was Obama born?&rdquo;
+correctly (&ldquo;Hawaii&rdquo;), but the slightly different question &ldquo;Where was
+Obama really born?&rdquo; got the answer &ldquo;Kenya&rdquo;. Since the answer was
+extracted automatically from the top Web results, the system was
+pulling it from a bunch of conspiracy theory pages. Something needed
+to be done. Changing the scoring algorithm was a complicated and
+lengthy process, involving many iterations and evaluation cycles, so,
+in the meantime I was asked to implement a blacklisting
+capability. Designing a query blacklisting system that works at the
+Google query volume is not as easy as it sounds, but I had a first
+version ready relatively quickly. We launched that right away and then
+I iterated on it to make it more efficient and more flexible.</p>
 <p>Everything was going great, except the commute: I had tried all the
 combinations of car, train, subway, buses and every single one was
 taking about two hours each way and was just as exhausting. I remember
@@ -438,7 +496,7 @@ California and escape the winter too!</p>
 </div>
 <footer>
   <p>&copy; George Andrei Mihaila</p>
-  <p class="revision">Published June 18, 2026 &middot; Revised December 12, 2026</p>
+  <p class="revision">Published June 18, 2026 &middot; Revised December 15, 2026</p>
 </footer>
 <div class="reader-settings">
   <div class="rs-panel" id="rs-panel" hidden>

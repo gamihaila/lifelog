@@ -1,34 +1,34 @@
-> Se souviennent-ils de mon passage
-> Les amis de mes tout premiers jours?
-> Où sont-ils ces enfants de mon âge?
-> Est-ce qu'ils ont fait un bon voyage?
-> Que sont devenues mes amours?
+> Se souviennent-ils de mon passage  
+> Les amis de mes tout premiers jours?  
+> Où sont-ils ces enfants de mon âge?  
+> Est-ce qu'ils ont fait un bon voyage?  
+> Que sont devenues mes amours?  
 >
->        - Joe Dassin
+>     - Joe Dassin, Claude Lemesle and Pierre Delanoë  
 
-Halfway through fifth grade we moved into a smaller apartment in a newly built ten story
-building farther away from downtown, in Drumul Taberei, a neighborhood
-consisting entirely of high rise apartment buildings. Initially I had
-no friends and missed Corina so I refused to go outside to find new
-friends, but after school started I slowly made new friends. The
-school building was a five-minute walk from our new home and all my
-new schoolmates were my neighbors. In my old school I had started
-learning English in second grade and Russian in fifth grade. I
-enrolled in English in the new school too, but Russian wasn't offered
-there so I had to switch to French in the third trimester. It was
-quite disorienting because all my schoolmates had already gone through
-two trimesters and I knew absolutely zero words in French. Every word
-looked so strange to me, with all the accents! Thankfully my parents
-hired a private tutor for me, an old Jewish woman who was already
-teaching me English before we moved and was willing to travel to our
-new place and add French to our sessions. My Dad had bought a desktop
-tanning machine with UV/IR lamps and my languages tutor loved using it
-while listening to me reciting the irregular verbs in both languages.
-One day, when she came for our lessons, she saw a book I was reading
-and was pleasantly surprised: it was Anne Frank's diary, translated
-into Romanian. I didn't understand why she was surprised, it was a
-very popular book, but I guess she thought that only Jews were
-interested.
+Halfway through fifth grade we moved into a smaller apartment in a
+newly built ten story building farther away from downtown, in Drumul
+Taberei, a neighborhood consisting entirely of high rise apartment
+buildings. Initially I had no friends and missed Corina so I refused
+to go outside to find new friends, but after school started I slowly
+made new friends. The school building was a five-minute walk from our
+new home and all my new schoolmates were my neighbors. In my old
+school I had started learning English in second grade and Russian in
+fifth grade. I enrolled in English in the new school too, but Russian
+wasn't offered there so I had to switch to French in the third
+trimester. It was quite disorienting because all my schoolmates had
+already gone through two trimesters and I knew absolutely zero words
+in French. Every word looked so strange to me, with all the accents!
+Thankfully my parents hired a private tutor for me, an old Jewish
+woman who was already teaching me English before we moved and was
+willing to travel to our new place and add French to our sessions. My
+Dad had bought a desktop tanning machine with UV/IR lamps and my
+languages tutor loved using it while listening to me reciting the
+irregular verbs in both languages.  One day, when she came for our
+lessons, she saw a book I was reading and was pleasantly surprised: it
+was Anne Frank's diary, translated into Romanian. I didn't understand
+why she was surprised, it was a very popular book, but I guess she
+thought that only Jews were interested.
 
 ...
 
