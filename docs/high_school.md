@@ -133,7 +133,7 @@ or some other excuse, but in a way that left no opening for another
 "date". Having gotten the message, I thanked her and left her alone. I
 was bluffing about the skating; I didn't even know how to skate. Good
 thing she declined, I would have made a fool of myself on the skate
-rink. I only ever went to the skate ring a few times as a child with
+rink. I only ever went to the skate rink a few times as a child with
 my cousins in Buzău, holding on to the wall the entire time.
 
 ...
