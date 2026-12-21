@@ -125,7 +125,7 @@ last name. I put a coin in the payphone and called her. She picked up
 and I went straight into my spiel:
 
 "Hi, Mirela, it's me, George. Hey, I was thinking, would you like to
-go skating with me at the Floreasca Skate Ring?"
+go skating with me at the Floreasca Skate Rink?"
 
 "Oh, George, thanks for the invitation, but no, I don't think so,"
 she replied and continued with a story about having a lot of homework
@@ -133,7 +133,7 @@ or some other excuse, but in a way that left no opening for another
 "date". Having gotten the message, I thanked her and left her alone. I
 was bluffing about the skating; I didn't even know how to skate. Good
 thing she declined, I would have made a fool of myself on the skate
-ring. I only ever went to the skate ring a few times as a child with
+rink. I only ever went to the skate ring a few times as a child with
 my cousins in Buzău, holding on to the wall the entire time.
 
 ...
