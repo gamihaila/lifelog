@@ -1,5 +1,7 @@
 # George, Interviewed by Ileana
 
+*Recorded in spring 2026, for a UCSC school project. Ileana is George and Grațiela's daughter.*
+
 ---
 
 **Ileana:** Walk me through a completely normal day when you were like eight years old. Start from waking up.
