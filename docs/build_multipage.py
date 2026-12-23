@@ -156,6 +156,8 @@ STYLE = """
   }
   nav.toc .toc-title { flex: 1; }
 
+  nav.toc.interviews { margin-top: 2.5em; }
+
   nav.backmatter {
     text-align: center;
     margin-top: 2.5em;
@@ -452,7 +454,7 @@ INDEX_TMPL = """<!DOCTYPE html>
 {toc}
   </ol>
 </nav>
-{backmatter_html}</div>
+{interviews_html}{backmatter_html}</div>
 <footer>
   <p>&copy; {copyright_holder}</p>
 {revision_line}</footer>
@@ -507,6 +509,34 @@ def pagenav(pages, i, position):
             f'</nav>')
 
 
+# Interviews live outside docs/, in ../misc/. They are rendered as
+# standalone pages after the chapters and linked from their own
+# "Interviews" section on the contents page.
+INTERVIEWS = [
+    {"file": "../misc/interview.md",
+     "title": "George, Interviewed by Ileana"},
+    {"file": "../misc/maria-math2b-interview.md",
+     "title": "Maria Mihaila: Math 2B Interview"},
+]
+
+
+def interview_body(md, fname):
+    """Render an interview transcript to HTML.
+
+    Transcripts may open with their own "# Title" heading, which would
+    duplicate the page title, so drop it. Plain "Name:" speaker labels
+    at the start of a paragraph are bolded, newspaper style; labels
+    already written as **Name:** are left alone.
+    """
+    with open(fname, encoding="utf-8") as f:
+        text = f.read()
+    text = re.sub(r"\A#\s+[^\n]*\n", "", text, count=1)
+    text = re.sub(r"(?m)^([A-Z][\w'’.-]*(?: [A-Z][\w'’.-]*)?): ",
+                  r"**\1:** ", text)
+    md.reset()
+    return md.convert(text)
+
+
 def backnav(position):
     """Contents-only navigation bar for back-matter pages."""
     cls = "pagenav" + (" bottom" if position == "bottom" else "")
@@ -547,6 +577,14 @@ def build(contents_path="contents.yaml", out_dir="html"):
             md.reset()
             body = md.convert(f.read())
         pages.append({"num": i, "title": ctitle, "out": out, "body": body})
+
+    interview_pages = []
+    for ch in INTERVIEWS:
+        fname = ch["file"]
+        out = os.path.splitext(os.path.basename(fname))[0] + ".html"
+        interview_pages.append(
+            {"title": ch["title"], "out": out,
+             "body": interview_body(md, fname)})
 
     back_pages = []
     for ch in back_matter:
@@ -601,9 +639,9 @@ def build(contents_path="contents.yaml", out_dir="html"):
     if removed:
         print(f"Removed {len(removed)} stale chapter file(s)")
 
-    # Back-matter pages: standalone, outside the Contents, with a
-    # contents-only navigation bar instead of prev/next.
-    for p in back_pages:
+    # Interview and back-matter pages: standalone, outside the numbered
+    # chapters, with a contents-only navigation bar instead of prev/next.
+    for p in interview_pages + back_pages:
         doc = PAGE_TMPL.format(
             lang=html.escape(lang),
             meta_tags=meta_tags,
@@ -643,6 +681,16 @@ def build(contents_path="contents.yaml", out_dir="html"):
                            f'  <p>{html.escape(dedication)}</p>\n'
                            f'</section>\n')
 
+    interviews_html = ""
+    if interview_pages:
+        items = "\n".join(
+            f'      <li><a href="{p["out"]}">'
+            f'<span class="toc-title">{html.escape(p["title"])}</span></a></li>'
+            for p in interview_pages)
+        interviews_html = (f'<nav class="toc interviews">\n'
+                           f'  <h2>Interviews</h2>\n  <ol>\n{items}\n'
+                           f'  </ol>\n</nav>\n')
+
     backmatter_html = ""
     if back_pages:
         links = "\n".join(
@@ -661,6 +709,7 @@ def build(contents_path="contents.yaml", out_dir="html"):
         author=html.escape(author),
         dedication_html=dedication_html,
         toc="\n".join(toc_items),
+        interviews_html=interviews_html,
         backmatter_html=backmatter_html,
         copyright_holder=html.escape(copyright_holder),
         revision_line=revision_line,
@@ -669,6 +718,7 @@ def build(contents_path="contents.yaml", out_dir="html"):
         f.write(index_doc)
 
     print(f"Wrote {out_dir}/ — {len(pages)} chapters + index"
+          f" + {len(interview_pages)} interviews"
           f" + {len(back_pages)} back-matter, "
           f"{sum(os.path.getsize(os.path.join(out_dir, p['out'])) for p in pages)} bytes")
 
