@@ -124,6 +124,10 @@ chapters:
 
   - file: jury_duty.md
     title: Jury Duty
+    
+  - file: fort_alto.md
+    title: Fort Alto
+  
 
 back_matter:
   - file: about.md
