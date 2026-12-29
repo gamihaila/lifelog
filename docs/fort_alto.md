@@ -4,7 +4,7 @@
 
 
 
-Sometime during the fall of 2026, as I was busy writing my life story, I thought of sharing the early drafts with some of the main characters. Some of them I had completely lost contact with, some others I had just not spoken to in years. Dana belonged in the second category, even since she had moved to Napa with her husband. Even when she was still living in Palo Alto we haven’t been seeing each other all that often, busy as we both were with our jobs and families. Come to think of it, I think the last time we met was when I was still working at Megagon Labs: she came one day to visit the lab as she knew several people there, most notably Alon, and we had lunch. But now, after writing the chapter on our university years, I sent her an early draft by e-mail. She didn’t reply for about a week, and I was curious to hear her reaction. On an impulse, I sent her a short message on WhatsApp:
+Sometime during the fall of 2026, as I was busy writing my life story, I thought of sharing the early drafts with some of the main characters. Some of them I had completely lost contact with, some others I had just not spoken to in years. Dana belonged in the second category, ever since she had moved to Napa with her husband. Even when she was still living in Palo Alto we hadn’t been seeing each other all that often, busy as we both were with our jobs and families. Come to think of it, I think the last time we met was when I was still working at Megagon Labs: she came one day to visit the lab as she knew several people there, most notably Alon, and we had lunch. But now, after writing the chapter on our university years, I sent her an early draft by e-mail. She didn’t reply for about a week, and I was curious to hear her reaction. On an impulse, I sent her a short message on WhatsApp:
 
 “How are you, Dana? What have you been up to lately?”
 
@@ -18,7 +18,7 @@ In the following days I read the papers and started thinking about possible feed
 
 Dana’s reply came within an hour: “George, this is the best feedback I’ve had on this work. Thank you and also send my thanks to your agent! Let’s get together by Zoom so I can give you a demo of the system.”
 
-Not only that, but the next day Dana sent a detailed response to each and every one of the points we raised, and shared a new paper that was partly shaped by this feedback.
+Not only that, but three days later Dana sent a detailed response to each and every one of the points we raised, and shared a new paper that was partly shaped by this feedback.
 
 We had gone full circle: in high school I was simulating a computer by tracing a Fortran program on paper, and now a computer was simulating me: Muse had incorporated all my publications, had read my resume, proofread this memoir, and gradually became better than me at writing down my thoughts, in my own voice. All this in a span of forty years, while we had grown together, going from punch cards to my Sinclair Spectrum, Windows PCs, Linux servers, Google Borg, Kubernetes on Amazon AWS, and now a small app on my iPhone backed by a dedicated virtual machine running in a cloud somewhere.
 
