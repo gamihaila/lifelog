@@ -4,7 +4,7 @@ Sometime during the fall of 2026, as I was busy writing my life story, I thought
 
 This time, her reply was immediate:
 
-“Sorry I didn’t reply to your email, I have been very busy. In fact, I’m busier than when I was working full-time. I’m working on a mathematical formalism for applications, I think you’d like that.”
+“Sorry I didn’t reply to your email, I have been very busy. In fact, I’m busier now than when I was working full-time. I’m working on a mathematical formalism for applications, I think you’d like that.”
 
 Rather than continuing by text, I just called her from my car on the way to my office. She told me about the work she’s doing in the Internet of Things (IoT) domain. She also said she read my chapter and chuckled remembering the antics of her youth: “Boy, I had all but forgotten the silly things we were up to at that age”. I didn’t press on it, it was all ancient history now, after nearly forty years.
 
