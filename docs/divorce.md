@@ -1,3 +1,10 @@
+> Ça va pas changer le monde
+> Que tu changes de maison
+> Il va continuer, le monde
+> Et il aura bien raison
+>
+>     Joe Dassin
+
 It was the spring of 1996. One sunny weekend day, as I was strolling
 with my wife in Lakeshore Park in Toronto, I asked her, for the
 millionth time, if there was anything going on between her and our

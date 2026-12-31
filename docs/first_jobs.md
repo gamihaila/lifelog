@@ -106,6 +106,41 @@ upper division students decipher the same Abstract Algebra and
 Category Theory topics I had been plowing through when working with
 him in his small apartment the years before.
 
+As the youngest member of the department I was also assigned the task
+of tabulating the hours and computing the additional pay for
+all the part-time instruction activities. You see, the department
+didn't have the budget for actually hiring all the full-time
+instructors that would have been necessary to cover all the teaching
+hours in the plan. Instead, as undoubtedly in many other universities,
+they were relying on part-time work. I myself had taken some of these
+hours to round up my income and so did many of my peers. So many, in
+fact, that keeping track of all their worked hours in each month was
+an actual ordeal: no computerized system recorded it, it was all
+self-reported on scraps of paper which I had to consolidate and
+tabulate against the official timetable.
+
+Not only that, but it was common practice for full professors to put
+their name on the official papers while the work was actually done
+some younger assistant professor so they can charge higher rates. I
+had the pleasure of keeping this double accounting accurate and in the
+end generate an official ledger for the University Payroll department
+as well as the actual list of how the money were to be distributed to
+the people who actually did the work. I was an actual nightmare, one
+that repeated each and every end of month. I rememeber sitting at our
+foldable living room table until late into the night, sorting it all
+out, afraid I'd introduce mistakes. Mistakes would mean actual money
+going to the wrong people, or worse, hours going unpaid altoghter.
+Once it was all done, I had to go in person to the University cashier
+with the official papers and receive a stash of old banknotes to
+distribute. The cashier was not even in our building, I had to take a
+trolley bus with all the money in a backpack. One time, the cashier
+made a mistake and gave me a lot more money than accounted for in the
+papers. I only realized that once I distributed everything I had on
+the official papers. I went back to the cashier and told her. She
+immediately figured out the issue: she had forgotten to give me one of
+the official lists. Phew! I took the list and went back to the
+department, finally distributing the remaining cash to my peers.
+
 At the time I was still enrolled in the fifth year at the university,
 a sort of masters program. I remember we were in the final week before
 graduation when a young woman came into our classroom during a break
