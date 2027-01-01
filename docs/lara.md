@@ -206,7 +206,7 @@ wanted. We would be together for the whole evening and suddenly she
 felt what she would describe as an "attack" and she had to leave. She
 was back the next day, happy and smiling as if nothing had happened.
 
-One evening, at it was getting very late, I convinced her to stay the
+One evening, as it was getting very late, I convinced her to stay the
 night. Reluctantly, she agreed, so we went to sleep. A couple of hours
 later, deep into the night, I awoke to an unexpected pain;
 Lara was sitting next to me, having just hit me in the back with her fist:
@@ -222,23 +222,23 @@ I was shocked.
 me."
 
 Lara got dressed and left in the middle of the night, got on her bike
-and went home. After that night, I never insisted she spends the night
+and went home. After that night, I never insisted she spend the night
 at my place.
 
 Whenever she was feeling overwhelmed, Lara would retreat by herself in
 my bedroom, put on some electronic music on her headphones and rock
 back and forth in the bed. It was a ritual that calmed her down. She
-didn't want me in the room while "rocking", she was embarrased by this
+didn't want me in the room while "rocking", she was embarrassed by this
 compulsion. She would only do this for fifteen to twenty minutes at a
 time and then she would emerge from the room, with her hair a complete
 tangled mess, but happy. She was telling me that doing this enables
 her to stay longer with me without having to leave right away whenever
 she felt an "attack" was coming. One time, though, she didn't have the
 time to do anything: we were in the middle of a regular conversation
-when all of the sudden she collapsed on the rug and started shaking,
+when all of a sudden she collapsed on the rug and started shaking,
 foaming at the mouth with her eyes rolled up behind her eyelids, only
 the white visible. It was terrifying! I didn't know what to do, I
-tried holding her head so she doesn't hit herself and she was
+tried holding her head so she wouldn't hit herself and she was
 completely unconscious. Luckily the whole thing was over in a couple
 of minutes (that felt like hours). When she regained consciousness she
 didn't remember any of it. I was worried for her and asked her if
@@ -249,13 +249,13 @@ time I witnessed what felt very much like a full-blown epileptic
 seizure. I knew she was under medical supervision and on medication
 but there was nothing I could do to help. I felt powerless. All I
 could do was to accept her as she was, with a more complete
-understanding that her personality quirks was not simple caprices.
+understanding that her personality quirks were not simple caprices.
 
 ...
 
 She was cycling back and forth on a ragged old bike and one day she
 took me to a used bike store and we found a fifty-dollar bike for me.
-It never knew  bicycles can be that cheap; to this day
+It never occurred to me that bicycles can be that cheap; to this day
 I'm not completely sure that store wasn't dealing in stolen bikes,
 bicycle theft being a real widespread operation in Toronto.
 
