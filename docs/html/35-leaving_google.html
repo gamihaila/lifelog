@@ -48,12 +48,23 @@
     --muted: #9c917b; --accent: #d2a95e; --rule: #3b372e;
     color-scheme: dark;
   }
+  /* Indigo ink on warm white, red accent: after a printed book George
+     photographed (blue-violet text, red page number). Pairs with the
+     typewriter font below; the settings panel offers both as one preset. */
+  html[data-theme="indigo"] {
+    --bg: #f7f5ef; --paper: #f7f5ef; --ink: #3d4685;
+    --muted: #8b90b5; --accent: #b3402a; --rule: #ddd8cc;
+  }
   html[data-font="palatino"] {
     --font: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
   }
   html[data-font="sans"] {
     --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
       "Helvetica Neue", Arial, sans-serif;
+  }
+  html[data-font="typewriter"] {
+    --font: "American Typewriter", "Courier Prime", "Courier New",
+      Courier, monospace;
   }
   html[data-size="s"] { --size: 19px; }
   html[data-size="l"] { --size: 25px; }
@@ -365,18 +376,24 @@ as a professional software engineer.</p>
 <div class="reader-settings">
   <div class="rs-panel" id="rs-panel" hidden>
     <h2>Reading settings</h2>
+    <div class="rs-group"><span class="rs-label">Preset</span>
+      <div class="rs-opts">
+        <button type="button" id="rs-preset-indigo">Indigo typewriter</button>
+      </div></div>
     <div class="rs-group"><span class="rs-label">Background</span>
       <div class="rs-opts">
         <button type="button" data-key="theme" data-value="cream">Cream</button>
         <button type="button" data-key="theme" data-value="paper">Paper</button>
         <button type="button" data-key="theme" data-value="sepia">Sepia</button>
         <button type="button" data-key="theme" data-value="dark">Dark</button>
+        <button type="button" data-key="theme" data-value="indigo">Indigo</button>
       </div></div>
     <div class="rs-group"><span class="rs-label">Font</span>
       <div class="rs-opts">
         <button type="button" data-key="font" data-value="serif">Serif</button>
         <button type="button" data-key="font" data-value="palatino">Palatino</button>
         <button type="button" data-key="font" data-value="sans">Sans</button>
+        <button type="button" data-key="font" data-value="typewriter">Typewriter</button>
       </div></div>
     <div class="rs-group"><span class="rs-label">Text size</span>
       <div class="rs-opts">
@@ -436,12 +453,17 @@ as a professional software engineer.</p>
                      b.getAttribute("data-value") === cur ? "true" : "false");
     });
   }
-  document.querySelectorAll(".rs-opts button").forEach(function (b) {
+  document.querySelectorAll(".rs-opts button[data-key]").forEach(function (b) {
     b.addEventListener("click", function () {
       prefs[b.getAttribute("data-key")] = b.getAttribute("data-value");
       save(prefs); apply(prefs); syncButtons();
     });
   });
+  document.getElementById("rs-preset-indigo")
+    .addEventListener("click", function () {
+      prefs.theme = "indigo"; prefs.font = "typewriter";
+      save(prefs); apply(prefs); syncButtons();
+    });
   function setOpen(open) {
     panel.hidden = !open;
     toggle.setAttribute("aria-expanded", open ? "true" : "false");
